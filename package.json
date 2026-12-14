@@ -7,10 +7,13 @@
     "build:css": "npx -y tailwindcss@3 -c tailwind.config.js -i css/tailwind.input.css -o css/tailwind.css --minify",
     "watch:css": "npx -y tailwindcss@3 -c tailwind.config.js -i css/tailwind.input.css -o css/tailwind.css --watch",
     "build:images": "node scripts/optimize-images.mjs",
-    "build": "npm run build:css && npm run build:images"
+    "build": "npm run build:css && npm run build:images && npm run build:case-studies",
+    "build:case-studies": "node scripts/build-case-studies.mjs"
   },
   "devDependencies": {
+    "marked": "^15.0.12",
+    "sharp": "^0.33.0",
     "tailwindcss": "^3.4.0",
-    "sharp": "^0.33.0"
+    "yaml": "^2.9.1"
   }
 }
