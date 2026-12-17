@@ -312,6 +312,11 @@ for (const s of studies) {
 writeFileSync(join(OUT, 'index.html'), listingPage(studies));
 console.log('✓ case-studies/ (listing)');
 
+// Keep the "See all N case studies" buttons on the homepage in step
+const home = join(ROOT, 'index.html');
+const published = studies.filter((s) => s.status === 'published').length;
+writeFileSync(home, readFileSync(home, 'utf8').replace(/(<span data-cs-count>)\d+/g, `$1${published}`));
+
 const today = new Date().toLocaleDateString('en-CA'); // local YYYY-MM-DD
 const urls = [
   { loc: `${SITE}/`, lastmod: today },
