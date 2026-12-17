@@ -1,5 +1,5 @@
 ---
-status: published
+status: draft
 slug: alien-seal-spray
 client: Alien Seal Spray
 url: https://alienspray.com/
