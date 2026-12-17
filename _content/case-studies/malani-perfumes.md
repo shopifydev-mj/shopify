@@ -14,9 +14,10 @@ image: images/website/project/malani.jpg
 image_alt: "Malani Perfumes homepage on Shopify, selling designer fragrances for men and women"
 image_caption: "The Malani Perfumes store."
 accent: "111 brands"
-meta_title: "Shopify Retail and Wholesale in One Store | Malani Perfumes Case Study"
+meta_title: "Shopify Retail and Wholesale Case Study | Malani Perfumes"
 meta_description: "How I built Malani Perfumes' Shopify store: 668 fragrances from 111 brands, a searchable brand page, and wholesale handled with Shopify B2B and custom code."
 card_line: "668 fragrances from 111 brands in one Shopify store, for shoppers and for wholesale buyers."
+related: [future-fans, via-artists, fiesta-furnishings]
 review:
   quote: "Mark was a pleasure to work with. He was professional, responsive, and always willing to make the changes I requested. He helped build our Shopify store, implemented custom features, and communicated well throughout the project. I'm very happy with the final result and look forward to working with him again on future Shopify projects. I highly recommend Mark to anyone looking for a reliable Shopify developer."
   name: Malani Perfumes
@@ -79,6 +80,8 @@ The other option is a second store for wholesale. That means keeping 668 product
 3. **Check your plan.** Shopify's main B2B features now come with the cheaper plans, with limits.
 4. **Test logged out.** Look for a trade price in search, in the cart and in "you may also like".
 5. **Keep the door visible but small.** A footer link is enough. Buyers look for it.
+
+If your business buyers want a conversation more than a price list, a separate page can be enough. [Future Fans](../future-fans/) has one for teams and leagues.
 
 ## What I'd improve next
 

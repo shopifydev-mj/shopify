@@ -14,9 +14,10 @@ image: _content/case-studies/images/juno-tenders.png
 image_alt: "JUNO Tenders homepage on Shopify, showing an aluminium yacht tender on the water"
 image_caption: "The JUNO Tenders store. \"Build Yours\" in the menu opens the boat builder."
 accent: "a million possible builds"
-meta_title: "Custom Product Configurator on Shopify | JUNO Tenders Case Study"
+meta_title: "Shopify Product Configurator Case Study | JUNO Tenders"
 meta_description: "How I built a Shopify configurator for JUNO Tenders: 7 boats from CAD 9,644 to CAD 161,908, a running price, and quote requests that carry the full build."
 card_line: "A custom-coded boat builder: 7 models, a running price, and one boat with over a million possible builds."
+related: [gordon-thread-painting, homestead-supplier, dna-packaging]
 ---
 
 # A Shopify configurator for boats with a million possible builds
@@ -82,6 +83,8 @@ Check these before you pay for an app or a developer:
 3. **Mark what can't be priced upfront.** Show it as "quoted separately". Don't leave it out of the page or out of the conversation.
 4. **Decide how it ends.** Use "add to cart" when the price is final, and a quote request when a person has to confirm it.
 5. **Follow one order to the workshop.** If someone has to retype the choices, mistakes will get in.
+
+Two related projects: a [Shopify customizer for framed embroidery](../gordon-thread-painting/), with a live preview, and [add-on pricing for sheds and garages](../homestead-supplier/).
 
 ## What I'd improve next
 

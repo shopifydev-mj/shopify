@@ -14,9 +14,10 @@ image: _content/case-studies/images/noon-chi-skincare.png
 image_alt: "Noon Chi Skincare homepage on Shopify, selling Korean sheet masks in Italian"
 image_caption: "The Noon Chi store, in Italian."
 accent: "six masks and seven kits"
-meta_title: "Product Kits on Shopify | Noon Chi Skincare Case Study"
+meta_title: "Shopify Product Kits Case Study | Noon Chi Skincare"
 meta_description: "How I built Noon Chi's Shopify store: six sheet masks, seven kits, the real price per mask in each, and why a three-mask kit beats buying two."
 card_line: "Six Korean sheet masks sold as seven kits, so customers pick a goal instead of an ingredient."
+related: [traumapet, la-petite-creme, milouie]
 review:
   quote: "I had the pleasure of working with Mark on building our website and couldn't be more satisfied. He was always available, efficient, and extremely professional. His technical expertise and ability to understand client needs make him a reliable and invaluable partner. I highly recommend Mark, a professional you definitely want by your side!"
   name: Noon Chi Skincare
@@ -77,6 +78,8 @@ For anyone still unsure, a button leads to the quiz, which runs on a Shopify qui
 3. **Check your prices against free delivery.** Make the smallest kit clear it.
 4. **Link single products to their kit.** That's where people land from Google and ads.
 5. **Say who shouldn't buy it.** One honest warning makes the rest believable.
+
+[TraumaPet's care sets](../traumapet/) are priced around free delivery in the same way. If you have one product and no kits to make, see [how ROAM sells a single sock four ways](../roam-socks/).
 
 ## What I'd improve next
 

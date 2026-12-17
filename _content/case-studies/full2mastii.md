@@ -14,9 +14,10 @@ image: _content/case-studies/images/full2mastii.png
 image_alt: "Full2Mastii homepage on Shopify, selling Desi card and board games"
 image_caption: "The Full2Mastii store."
 accent: "two languages"
-meta_title: "Custom Product Options on Shopify | Full2Mastii Case Study"
+meta_title: "Custom Shopify Product Options Case Study | Full2Mastii"
 meta_description: "How I built a Shopify store where buyers choose the two languages in their card deck: 9 choices, 6 real decks, and a bundle with four selections."
 card_line: "Card games where the buyer picks the two languages in the deck, with the picker written as custom code."
+related: [gordon-thread-painting, milouie, future-fans]
 review:
   quote: "There are not enough words to describe how wonderful the experience of working with Mark is!!! He is a thorough professional with a lot of experience and skill. Mark is highly collaborative and is incredible at making your vision come to life. Not only would Mark execute the very vague directions I gave, he actually enhanced the site with his strategic and design skillset. Mark goes above and beyond to answer questions, apply feedback, schedule meetings, and more. I cannot recommend Mark enough to those who need any help with anything Shopify related!!! It was a pleasure collaborating with Mark, so kind, communicative, and extremely detailed oriented!"
   name: Full2Mastii
@@ -70,6 +71,8 @@ The owner's review says they gave "very vague directions". They knew how the bra
 3. **Count the real products, not the combinations.** Some of them may be the same item.
 4. **Don't preselect when a mistake is costly.** Make the buyer choose.
 5. **Say whether they can pick the same thing twice.** Someone will want to.
+
+When the options run into the thousands, a picker becomes a customizer. I built one for [framed embroidery](../gordon-thread-painting/) and another for [boats](../juno-tenders/).
 
 ## What I'd improve next
 

@@ -17,6 +17,7 @@ accent: "four ways to buy"
 meta_title: "Shopify Offer Page and Maintenance | ROAM Socks Case Study"
 meta_description: "How ROAM's Shopify store sells one alpaca sock four ways, from €39.99 a pair to €20, plus the checks that keep a store working through a busy sale."
 card_line: "One sock, four ways to buy it, on a store I redesigned and have looked after since 2025."
+related: [homestead-supplier, noon-chi-skincare, traumapet]
 ---
 
 # One sock, four ways to buy, and a store that has to keep up
@@ -77,6 +78,8 @@ The same few things slow down most Shopify stores I work on:
 3. **Measure speed before adding anything.** Then again after, so you know what the new app cost you.
 4. **Compress the sale banner.** It's usually uploaded last, and largest.
 5. **Set an end date on the countdown and the banner.** An expired deadline makes the rest look untrue.
+
+For what maintenance looks like over five years, including theme upgrades, see [Homestead Supplier](../homestead-supplier/).
 
 ## What I'd improve next
 

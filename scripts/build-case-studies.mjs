@@ -131,7 +131,7 @@ const figures = (html, study, root) => html
   .replace(/<table>/g, '<div class="cs-table"><table>').replace(/<\/table>/g, '</table></div>');
 
 /* ---------- shared chrome ---------- */
-const head = ({ title, description, canonical, root, ogImage, ogType = 'website', jsonld, noindex }) => `<!DOCTYPE html>
+const head = ({ title, description, canonical, root, ogImage, ogAlt = '', ogType = 'website', jsonld, noindex }) => `<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -140,18 +140,18 @@ const head = ({ title, description, canonical, root, ogImage, ogType = 'website'
 <meta name="color-scheme" content="dark">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<meta name="author" content="${AUTHOR.name}">${noindex ? '\n<meta name="robots" content="noindex">' : ''}
+<meta name="author" content="${AUTHOR.name}">
+<meta name="robots" content="${noindex ? 'noindex' : 'max-image-preview:large'}">
 <link rel="canonical" href="${canonical}">
 <meta property="og:site_name" content="${AUTHOR.name}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:type" content="${ogType}">
 <meta property="og:url" content="${canonical}">
-${ogImage ? `<meta property="og:image" content="${ogImage}">\n<meta name="twitter:card" content="summary_large_image">` : ''}
+${ogImage ? `<meta property="og:image" content="${ogImage}">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="${esc(ogAlt)}">\n<meta name="twitter:card" content="summary_large_image">` : ''}
 <link rel="icon" type="image/png" href="${root}images/jason_logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300..900;1,400..700&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+<link rel="preload" href="${root}fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${root}fonts/playfair-display-bold-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${root}css/case-study.css">
 <script type="application/ld+json">${JSON.stringify(jsonld)}</script>
 </head>
@@ -190,8 +190,7 @@ function studyPage(s, all) {
   const url = `${SITE}/case-studies/${s.slug}/`;
   const sectionsHtml = figures(s.sections.map((sec) => renderSection(sec, s)).join('\n'), s, root);
   const img = s.img;
-  const related = all.filter((o) => o.slug !== s.slug)
-    .sort((a, b) => (b.category === s.category) - (a.category === s.category)).slice(0, 2);
+  const related = (s.related || []).map((slug) => all.find((o) => o.slug === slug) || console.warn(`! ${s.slug}: related study not published: ${slug}`)).filter(Boolean);
   const services = Array.isArray(s.services) ? s.services : [];
 
   const jsonld = {
@@ -208,10 +207,15 @@ function studyPage(s, all) {
         datePublished: s.published,
         dateModified: s.updated || s.published,
         inLanguage: 'en',
-        image: img ? `${SITE}/images/case-studies/${img.og}` : undefined,
+        isPartOf: { '@type': 'CollectionPage', '@id': `${SITE}/case-studies/#page`, name: 'Shopify case studies', url: `${SITE}/case-studies/` },
+        image: img ? [
+          { '@type': 'ImageObject', url: `${SITE}/images/case-studies/${img.og}`, width: 1200, height: 630 },
+          { '@type': 'ImageObject', url: `${SITE}/images/case-studies/${img[1600].name}`, width: img[1600].width, height: img[1600].height, caption: s.image_alt },
+        ] : undefined,
         author: { '@type': 'Person', '@id': `${SITE}/#person`, name: AUTHOR.name, jobTitle: AUTHOR.role, url: AUTHOR.url, image: AUTHOR.image, sameAs: AUTHOR.sameAs },
         publisher: { '@id': `${SITE}/#person` },
         about: { '@type': 'Organization', name: s.client, url: s.url || undefined },
+        mentions: { '@type': 'SoftwareApplication', name: 'Shopify', applicationCategory: 'BusinessApplication', operatingSystem: 'Web', url: 'https://www.shopify.com/' },
         keywords: [s.category, ...services].join(', '),
       },
       {
@@ -229,7 +233,7 @@ function studyPage(s, all) {
     ].filter(Boolean),
   };
 
-  return head({ title: plain(s.meta_title), description: plain(s.meta_description), canonical: url, root, ogImage: img && `${SITE}/images/case-studies/${img.og}`, ogType: 'article', jsonld, noindex: s.status !== 'published' })
+  return head({ title: plain(s.meta_title), description: plain(s.meta_description), canonical: url, root, ogImage: img && `${SITE}/images/case-studies/${img.og}`, ogAlt: s.image_alt, ogType: 'article', jsonld, noindex: s.status !== 'published' })
 + `<main id="main" class="cs-article">
 <div class="cs-wrap">
 <nav class="cs-crumbs" aria-label="Breadcrumb"><a href="${root}">Home</a><span>/</span><a href="${root}case-studies/">Case studies</a><span>/</span><span aria-current="page">${esc(s.client)}</span></nav>
@@ -275,7 +279,7 @@ function listingPage(all) {
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'CollectionPage', name: 'Shopify case studies', url,
+        '@type': 'CollectionPage', '@id': `${url}#page`, name: 'Shopify case studies', url,
         description: 'Shopify case studies by Mark Jason Nastor, a freelance Shopify developer in the Philippines.',
         author: { '@type': 'Person', '@id': `${SITE}/#person`, name: AUTHOR.name, url: AUTHOR.url, sameAs: AUTHOR.sameAs },
         mainEntity: { '@type': 'ItemList', itemListElement: all.map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/case-studies/${s.slug}/`, name: plain(s.h1) })) },
@@ -294,7 +298,7 @@ function listingPage(all) {
 <span class="cs-card-more">Read case study <span aria-hidden="true">→</span></span>
 </a></li>`;
 
-  return head({ title: 'Shopify Case Studies | Mark Jason Nastor, Freelance Shopify Developer', description: 'Shopify stores I’ve built, redesigned and maintained: the problem, what I did, and what I’d improve next. By Mark Jason Nastor, freelance Shopify developer in the Philippines.', canonical: url, root, ogImage: all[0]?.img && `${SITE}/images/case-studies/${all[0].img.og}`, jsonld })
+  return head({ title: 'Shopify Case Studies | Freelance Developer, Philippines', description: 'Shopify stores I’ve built, redesigned and maintained: the problem, what I did, and what I’d improve next. By Mark Jason Nastor, freelance Shopify developer in the Philippines.', canonical: url, root, ogImage: all[0]?.img && `${SITE}/images/case-studies/${all[0].img.og}`, ogAlt: all[0]?.image_alt, jsonld })
 + `<main id="main" class="cs-list">
 <div class="cs-wrap-wide">
 <nav class="cs-crumbs" aria-label="Breadcrumb"><a href="${root}">Home</a><span>/</span><span aria-current="page">Case studies</span></nav>

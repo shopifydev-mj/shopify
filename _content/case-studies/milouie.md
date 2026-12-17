@@ -14,9 +14,10 @@ image: _content/case-studies/images/milouie.png
 image_alt: "Milouie homepage on Shopify, selling visual schedules and magnetic play walls for children"
 image_caption: "The Milouie store, in Swedish."
 accent: "personalised poster"
-meta_title: "Personalised Products and Kits on Shopify | Milouie Case Study"
+meta_title: "Personalised Products on Shopify | Milouie Case Study"
 meta_description: "How Milouie's Shopify store sells personalised name posters and ready-made kits for families: live preview, up to four names, and bundles saving up to 28%."
 card_line: "A Swedish store for families: name posters with a live preview, and kits that save up to 28%."
+related: [gordon-thread-painting, noon-chi-skincare, full2mastii]
 ---
 
 # From a personalised poster to a full morning routine
@@ -72,6 +73,8 @@ Product pages for the play walls and schedules use photos and short videos of th
 3. **Offer a second name.** Families have more than one child, and the poster is already being printed.
 4. **Name kits after the moment they help with.** Parents know which part of the day is hard.
 5. **Show both prices.** "1,117 kr separately" does more than "17% off".
+
+For a personalised product with far more choices, see the [embroidery customizer I built for Gordon Thread Painting](../gordon-thread-painting/). For more on pricing kits, see [Noon Chi](../noon-chi-skincare/).
 
 ## What I'd improve next
 

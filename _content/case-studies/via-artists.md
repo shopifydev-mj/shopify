@@ -14,14 +14,15 @@ image: images/website/project/via-artist.jpg
 image_alt: "VIA Artists homepage on Shopify, selling artist-collaboration clothing, bags and accessories"
 image_caption: "The VIA Artists store, shown here in Australian dollars."
 accent: "35 artists"
-meta_title: "Custom Collection Filters on Shopify | VIA Artists Case Study"
+meta_title: "Shopify Collection Filters Case Study | VIA Artists"
 meta_description: "How VIA Artists makes a large fashion catalog browsable on Shopify: shop by 35 artists or 19 characters, nine filters, and garment measurements by size."
 card_line: "338 T-shirts, 35 artists and 19 characters, with filters and menus that match how fans shop."
+related: [malani-perfumes, dna-packaging, bubble-hub]
 ---
 
 # A fashion store you can browse by 35 artists
 
-VIA Artists sells clothing and accessories made with Japanese and international artists, online and from stores in Sydney and Melbourne. In 2026 I worked on the theme's architecture and the features that help people find things: navigation by artist and character, collection filters, a photo switcher and garment measurements.
+VIA Artists sells clothing and accessories made with Japanese and international artists, online and from stores in Sydney and Melbourne. In 2026 I worked on their Shopify theme's architecture and the features that help people find things: navigation by artist and character, collection filters, a photo switcher and garment measurements.
 
 This page shows how that works on a collection of 338 T-shirts.
 
@@ -82,6 +83,8 @@ Japanese sizing and oversized cuts make "M" close to meaningless. Centimetres ca
 3. **Use pictures when names won't help.** Especially for new visitors.
 4. **Show the number of results on the button.** It stops people filtering down to nothing.
 5. **Give garment measurements, not only sizes.** Above all if you sell across countries.
+
+Two other large catalogs: [668 fragrances from 111 brands](../malani-perfumes/), and [190 pipe and tank fittings that look almost the same](../dna-packaging/).
 
 ## What I'd improve next
 

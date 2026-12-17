@@ -17,6 +17,7 @@ accent: "28 pet care concerns"
 meta_title: "Shopify CRO for a Pet Care Brand | TraumaPet Case Study"
 meta_description: "How TraumaPet's German and Dutch Shopify stores are set up to convert: a menu with 28 pet care concerns, and care sets that take a €16.95 order to €45."
 card_line: "Two stores, one menu built around 28 pet care concerns, and care sets priced to reach free delivery."
+related: [bubble-hub, noon-chi-skincare, via-artists]
 review:
   quote: "We've been working with Mark for over a year now, and are very happy with the results! He's a reliable partner that thinks in solutions."
   name: TraumaPet Nederland
@@ -81,6 +82,8 @@ The Dutch and German stores have the same structure, with their own language, re
 3. **Build sets around one job.** If you can't say what the set is for, it's a discount.
 4. **Check your own maths.** Add up the separate prices. Customers do.
 5. **Line one set up with free delivery.** It's a better nudge than a message in the cart.
+
+[Bubble Hub](../bubble-hub/) starts from the customer's problem too, with pool water instead of pets. [Noon Chi](../noon-chi-skincare/) has more on what kit prices do.
 
 ## What I'd improve next
 

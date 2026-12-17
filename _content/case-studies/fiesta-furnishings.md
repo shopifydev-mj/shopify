@@ -14,9 +14,10 @@ image: _content/case-studies/images/fiesta-furnishings.png
 image_alt: "Fiesta Furnishings homepage on Shopify: Southwestern and rustic furniture store in Scottsdale, Arizona"
 image_caption: "The Fiesta Furnishings store after the move to Shopify."
 accent: "2,216 products"
-meta_title: "WooCommerce to Shopify Migration | Fiesta Furnishings Case Study"
+meta_title: "WooCommerce to Shopify Migration Case Study | Fiesta"
 meta_description: "How I moved a Scottsdale furniture store with 2,216 products from WooCommerce to Shopify: menus by room and type, redirects, and a checklist to copy."
 card_line: "A WooCommerce to Shopify move for a furniture showroom: 2,216 products, shopped by room, type or collection."
+related: [yin-yang-superfoods, homestead-supplier, malani-perfumes]
 review:
   quote: "Mark has been great to work with. He's professional, communicative, and works quickly on updates and changes. He offers great value for what he does. When you ask for something he gets the job done very efficiently."
   name: Fiesta Furnishings
@@ -84,6 +85,8 @@ Some of these are judgement calls. "Clearance" had no exact match, so it goes to
 4. **Check the 404 report for the first few months.** Old links keep surfacing.
 5. **Tidy the listings while you move them.** You're touching every product anyway.
 6. **Compress the photos.** Furniture needs large images, which makes them the first thing to slow the new store down.
+
+Changing your name or domain as well? The [Yin & Yang Superfoods rebrand](../yin-yang-superfoods/) has a checklist for that part.
 
 ## What I'd improve next
 

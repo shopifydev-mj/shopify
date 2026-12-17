@@ -14,14 +14,15 @@ image: _content/case-studies/images/la-petite-creme.png
 image_alt: "La Petite Crème homepage on Shopify: French-style diaper lotion as an alternative to baby wipes"
 image_caption: "The La Petite Crème store."
 accent: "already own wipes"
-meta_title: "Selling an Unfamiliar Product on Shopify | La Petite Crème Case Study"
+meta_title: "Shopify CRO Case Study | La Petite Crème Baby Care"
 meta_description: "How La Petite Crème sells French diaper lotion to parents who already buy wipes: a menu by need, three sizes from $8.99, a starter kit and subscriptions."
 card_line: "Selling French diaper lotion to parents who already have wipes: a menu by need and a first step from $8.99."
+related: [cowboy-kenny-coffee, noon-chi-skincare, traumapet]
 ---
 
 # Selling diaper lotion to parents who already own wipes
 
-La Petite Crème sells the French way of changing a diaper: a lotion on a cotton pad instead of a wipe. Most American parents have never seen it done. In 2025 I worked on the store's conversion, covering the demos, the product comparison, the trust signals, the starter kits, the subscriptions and the navigation.
+La Petite Crème sells the French way of changing a diaper: a lotion on a cotton pad instead of a wipe. Most American parents have never seen it done. In 2025 I worked on conversion for their Shopify store, covering the demos, the product comparison, the trust signals, the starter kits, the subscriptions and the navigation.
 
 This page shows how the store takes a parent from "what is this?" to a first order.
 
@@ -74,6 +75,8 @@ Lotion, balm and pads can be bought on subscription through Appstle, every two w
 3. **Write down the objection you least want to hear.** Then answer it on the product page.
 4. **Show the routine, step by step.** People need to picture themselves doing it.
 5. **Offer subscriptions on what runs out.** Leave them off the kit.
+
+[Cowboy Kenny Coffee](../cowboy-kenny-coffee/) shows a subscription priced next to the one-time purchase, and [Noon Chi](../noon-chi-skincare/) explains unfamiliar products by selling them as kits.
 
 ## What I'd improve next
 

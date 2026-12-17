@@ -14,9 +14,10 @@ image: images/website/project/cowboy.jpg
 image_alt: "Cowboy Kenny Coffee homepage on Shopify, with the Round-Up Coffee Club subscription offer"
 image_caption: "The Cowboy Kenny Coffee store, with the subscription club on the homepage."
 accent: "16 coffees, five ways each"
-meta_title: "Coffee Subscriptions on Shopify | Cowboy Kenny Coffee Case Study"
+meta_title: "Shopify Coffee Subscription Case Study | Cowboy Kenny Coffee"
 meta_description: "How I set up Cowboy Kenny Coffee's Shopify store: 16 coffees in bags and pods, a monthly club at 10% off, and the pricing that makes each choice clear."
 card_line: "A first store for a new coffee brand: 16 coffees, bags or pods, and a monthly club that saves 10%."
+related: [la-petite-creme, noon-chi-skincare, yin-yang-superfoods]
 review:
   quote: "I was launching a new business; selling coffee online. Mark was referred to me by someone that I have trusted and known for over a decade. He said Mark did good work. He was right. Mark was able to put the site together, as well as find solutions to things like setting up unique landing pages, tracking visitors/customers, create discount codes, and more. I would recommend Mark to anyone."
   name: Cowboy Kenny Coffee
@@ -76,6 +77,8 @@ A first-time founder needs more than pages. Before the store could start selling
 3. **Hide choices that don't apply.** Someone buying pods shouldn't be asked about grind.
 4. **Give a reason beyond the discount.** A free mug is a nicer reason to join than 10% alone.
 5. **Check every product in the club has the subscribe option.** It's set per product, so a new one is easy to miss.
+
+For another product people use up, see [how La Petite Crème handles trial sizes and subscriptions](../la-petite-creme/).
 
 ## What I'd improve next
 

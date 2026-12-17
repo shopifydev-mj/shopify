@@ -17,6 +17,7 @@ accent: "starts with the problem"
 meta_title: "Shopify Store for a Pool and Spa Shop | Bubble Hub Case Study"
 meta_description: "How I rebuilt Bubble Hub's Shopify store in Malta: a menu that starts from the water problem, add-ons on the product page, and delivery times by island."
 card_line: "143 pool and spa products, a menu that starts with the customer's problem, and delivery times for each island."
+related: [traumapet, dna-packaging, la-petite-creme]
 ---
 
 # A pool shop where the menu starts with the problem
@@ -66,6 +67,8 @@ The suggestions are set for each product, so they match what the customer is loo
 3. **Let a product live in two places.** Nobody minds finding it twice. They mind not finding it.
 4. **Suggest what's needed on day one.** Choose the add-ons by hand for your best sellers.
 5. **Give delivery times by area, on the product page.** Use real days, not a range that covers everyone.
+
+The same idea works outside pool supplies. [TraumaPet's menu](../traumapet/) lists 28 pet care concerns, and [DNA Packaging](../dna-packaging/) uses measured drawings to tell 190 similar fittings apart.
 
 ## What I'd improve next
 

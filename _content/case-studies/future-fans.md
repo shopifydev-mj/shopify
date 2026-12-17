@@ -14,9 +14,10 @@ image: _content/case-studies/images/future-fans.png
 image_alt: "Future Fans homepage on Shopify, selling football and soccer activity boxes for kids"
 image_caption: "The Future Fans store."
 accent: "parents and sports teams"
-meta_title: "Shopify Development for Kids' Sports Boxes | Future Fans Case Study"
+meta_title: "Shopify Development Case Study | Future Fans Sports Boxes"
 meta_description: "How the Future Fans Shopify store sells $59.99 sports boxes, $9.99 digital editions and a bundle to parents, with a separate page for teams and leagues."
 card_line: "One store for two buyers: parents choosing a $59.99 activity box, and teams looking for a partner."
+related: [malani-perfumes, roam-socks, milouie]
 review:
   quote: "Mark has deep and broad knowledge of Shopify development. He is very responsive and diligent and will iterate on his work until its completed to meet specifications."
   name: Future Fans
@@ -80,6 +81,8 @@ Most ongoing development is less visible than a new page. For Future Fans it has
 3. **Offer a smaller first step.** A cheap digital version catches the people who can't wait or aren't sure.
 4. **Price the bundle so the maths is obvious.** Two at $59.99 or both for $99.99 needs no explaining.
 5. **State the age, time and contents early.** For anything bought for a child, those are the first three questions.
+
+If your business buyers need trade prices, see how [Malani Perfumes runs retail and wholesale in one Shopify store](../malani-perfumes/).
 
 ## What I'd improve next
 

@@ -14,9 +14,10 @@ image: _content/case-studies/images/homestead-supplier.png
 image_alt: "Homestead Supplier homepage on Shopify, selling sheds, greenhouses and saunas"
 image_caption: "The Homestead Supplier store."
 accent: "1,057 products"
-meta_title: "Ongoing Shopify Development for a Shed Store | Homestead Supplier"
+meta_title: "Ongoing Shopify Development Case Study | Homestead Supplier"
 meta_description: "What five years of Shopify development looks like on a store with 1,057 products: shed size tools, add-on pricing and theme upgrades that keep custom work."
 card_line: "Five years of development on a store with 1,057 products: size tools, add-on pricing and careful theme upgrades."
+related: [juno-tenders, fiesta-furnishings, roam-socks]
 review:
   quote: "Mark has been helping us for years with theme upgrades, customizations to our store, conversion rate optimization, and all sorts of different things we want to do with our website. He has found solutions for all sorts of different things, and been a great help. I highly recommend his services."
   name: Homestead Supplier
@@ -86,6 +87,8 @@ Over five years it has also included a ZIP-code delivery estimate on larger prod
 3. **Default every add-on to none.** Let people build up, not subtract.
 4. **Keep a list of your customizations.** You'll need it for the next theme update, whoever does it.
 5. **Answer delivery on the product page.** How it arrives matters as much as what it costs.
+
+The [JUNO Tenders boat configurator](../juno-tenders/) takes the same idea further, with a running price and a quote request at the end. For a large furniture catalog, see [Fiesta Furnishings](../fiesta-furnishings/).
 
 ## What I'd improve next
 

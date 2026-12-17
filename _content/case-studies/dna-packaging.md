@@ -14,9 +14,10 @@ image: images/website/project/dna.jpg
 image_alt: "DNA Packaging homepage on Shopify, showing stacked IBC containers"
 image_caption: "The DNA Packaging store."
 accent: "190 fittings"
-meta_title: "Shopify Store for an Industrial Supplier | DNA Packaging Case Study"
+meta_title: "Industrial Shopify Store Case Study | DNA Packaging"
 meta_description: "How I designed and built a Shopify store for 190 IBC and hose fittings that look alike: measured drawings, specs, filters and a route to custom parts."
 card_line: "A store for 190 fittings that look almost the same, told apart by photos, measured drawings and specs."
+related: [juno-tenders, bubble-hub, via-artists]
 ---
 
 # A Shopify store for 190 fittings that look almost the same
@@ -75,6 +76,8 @@ I designed the main pages as mockups and agreed them before writing any code. Fo
 3. **Say what it fits, in a sentence.** The spec is for people who know. The sentence is for people who don't.
 4. **Use pictures for categories.** Not everyone knows what a camlock is called.
 5. **Give the odd jobs somewhere to go.** A clear route to a custom quote keeps the buyer your catalog can't serve.
+
+If your customers build a product instead of picking a part, the [JUNO Tenders boat configurator](../juno-tenders/) is the closer example. If they know the problem but not the part, look at [Bubble Hub's menu](../bubble-hub/).
 
 ## What I'd improve next
 

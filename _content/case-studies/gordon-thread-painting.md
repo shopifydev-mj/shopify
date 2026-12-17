@@ -14,9 +14,10 @@ image: images/website/project/gordon.jpg
 image_alt: "Gordon Thread Painting homepage on Shopify, showing framed embroidered thread art"
 image_caption: "The Gordon Thread Painting store."
 accent: "thousands of designs"
-meta_title: "Shopify Product Customizer | Gordon Thread Painting Case Study"
+meta_title: "Shopify Product Customizer Case Study | Gordon Thread Painting"
 meta_description: "How I built a Shopify customizer for framed embroidery: design, words, frame, size and layout with a live preview, and orders the workshop can follow."
 card_line: "A custom-coded customizer for framed embroidery: pick a design, add your words, choose the frame, see it live."
+related: [juno-tenders, full2mastii, milouie]
 review:
   quote: "Mark was handed a serious challenge with our website brief. A fully customised product, Framed Embroidery Thread Painting. Combining a design index with ultimately thousands of designs, a vast selection of quotes, bible verse and proverbs, the function to add custom text and dates, multiple frame types, multiple frame sizes, multiple layout options. He made it work. Truly an awesome job."
   name: Gordon Thread Painting
@@ -83,6 +84,8 @@ The line item properties take care of the third. The preview catches most of the
 3. **Decide what the workshop needs to see.** Design the order slip before the product page.
 4. **Place a test order and make it.** From the packing slip alone. Whatever you have to ask about is missing.
 5. **Show the piece before payment.** Even a simple preview saves arguments later.
+
+For a made-to-order product with a price on each option, see the [JUNO Tenders boat configurator](../juno-tenders/). For a much smaller choice, [Full2Mastii's language picker](../full2mastii/) may be all you need.
 
 ## What I'd improve next
 

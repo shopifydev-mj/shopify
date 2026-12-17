@@ -14,9 +14,10 @@ image: _content/case-studies/images/yin-yang-superfoods.png
 image_alt: "Yin & Yang Superfoods homepage on Shopify, selling superfood powders and supplements"
 image_caption: "The store today, as Yin & Yang Superfoods."
 accent: "old links working"
-meta_title: "Rebranding a Shopify Store | Yin & Yang Superfoods Case Study"
+meta_title: "Shopify Store Rebrand Case Study | Yin & Yang Superfoods"
 meta_description: "How I moved Wholefood Essentials to its new name, Yin & Yang Superfoods, on Shopify: new look, new domain, and old links that still open the right page."
 card_line: "Wholefood Essentials became Yin & Yang Superfoods, with a new look, a new domain and old links that still work."
+related: [fiesta-furnishings, cowboy-kenny-coffee, roam-socks]
 review:
   quote: "Mark did a fantastic job developing our Yin & Yang Superfoods store. The site is clean, easy to navigate, and works smoothly. Very professional and efficient, highly recommend!"
   name: Yin & Yang Superfoods
@@ -73,6 +74,8 @@ The store also sells subscriptions, with one detail worth copying. The delivery 
 4. **Email customers before the switch.** "Same people, new name", with the new logo, so the next email isn't deleted as spam.
 5. **Change the places people forget.** Order emails, sender name, packing slips, social profiles, Google Business Profile.
 6. **Keep paying for the old domain.** If it lapses, somebody else can buy your old customers.
+
+Moving to Shopify from another platform at the same time? Start with the [WooCommerce to Shopify checklist from Fiesta Furnishings](../fiesta-furnishings/).
 
 ## What I'd improve next
 
