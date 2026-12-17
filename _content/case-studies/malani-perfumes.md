@@ -13,48 +13,80 @@ updated: 2026-12-17
 image: images/website/project/malani.jpg
 image_alt: "Malani Perfumes homepage on Shopify, selling designer fragrances for men and women"
 image_caption: "The Malani Perfumes store."
-accent: "retail and wholesale"
-meta_title: "One Shopify Store for Retail and Wholesale | Malani Perfumes B2B Case Study"
-meta_description: "How I designed and built Malani Perfumes' Shopify store: a large fragrance catalog, custom bundles and product pages, and Shopify B2B plus custom code for wholesale."
-card_line: "Built from scratch: one Shopify store selling designer fragrances to shoppers and to wholesale buyers."
+accent: "111 brands"
+meta_title: "Shopify Retail and Wholesale in One Store | Malani Perfumes Case Study"
+meta_description: "How I built Malani Perfumes' Shopify store: 668 fragrances from 111 brands, a searchable brand page, and wholesale handled with Shopify B2B and custom code."
+card_line: "668 fragrances from 111 brands in one Shopify store, for shoppers and for wholesale buyers."
 review:
   quote: "Mark was a pleasure to work with. He was professional, responsive, and always willing to make the changes I requested. He helped build our Shopify store, implemented custom features, and communicated well throughout the project. I'm very happy with the final result and look forward to working with him again on future Shopify projects. I highly recommend Mark to anyone looking for a reliable Shopify developer."
   name: Malani Perfumes
   source: Shopify Partners review, 5/5
 ---
 
-# One Shopify store for retail and wholesale fragrance buyers
+# One perfume store, 111 brands, retail and wholesale
 
-Malani Perfumes sells authentic designer fragrances for men and women, from many brands, online and from its stores in Los Angeles. In 2025 I designed and built their Shopify store from scratch, with custom features and a setup that serves two very different customers: shoppers buying one bottle, and businesses buying stock to resell.
+Malani Perfumes sells designer fragrances online and from two stores in Los Angeles, Van Nuys and Panorama City. In 2025 I designed and built their Shopify store, including custom bundles, the product pages, and the setup that lets wholesale buyers use the same site as shoppers.
 
-## Two kinds of customer, one catalog
+This page shows how 668 fragrances are kept findable, and what to settle before you add wholesale to a retail store.
 
-A shopper wants to find a scent, see the price and buy it. A wholesale buyer wants trade pricing, minimum order rules and the freedom to mix products, and they don't want their prices shown to the public. Malani's wholesale program serves fragrance shops, beauty retailers, gift shops and online resellers, with approval before a business gets access.
+## The problem: everyone arrives knowing something different
 
-The store has to keep those two journeys apart without running two separate sites.
+One customer wants Yves Saint Laurent. One wants "something for my husband". One has a shop and wants thirty bottles. The catalog is the same for all three, and it's too big to scroll.
 
-## What I built
+| How the catalog divides | Products |
+|---|---|
+| Men | 311 |
+| Women | 287 |
+| Unisex | 70 |
+| New arrivals | 160 |
+| Best sellers | 31 |
+| Gift sets | 17 |
 
-- **The store from scratch.** A Shopify storefront for a large catalog of men's, women's and unisex fragrances, organised by brand and by category.
-- **Custom bundles and product pages,** built in Liquid where the theme didn't do what the business needed.
-- **The B2B and B2C setup.** Retail customers shop the public store. Wholesale customers apply, get approved and then see trade pricing and order rules. It runs on Shopify's own B2B features, with custom code for the parts they don't cover.
-- **Wholesale pages and enquiries.** The wholesale pages, an application form and a WhatsApp contact for businesses that want to talk before applying.
+## 111 brands on one page
 
-## Where B2B on Shopify gets tricky
+![The Malani brands page, with a search box, a sort menu and 111 brand names in a grid](malani-brands.png "A search box, A to Z sorting and every brand on one page.")
 
-Most of the difficulty is in what the customer sees, and when:
+Fragrance is bought by brand more than almost anything else. But 111 names don't fit in a menu, and cutting the menu to the famous ones hides the rest.
 
-- **Prices.** Trade prices must only show to approved accounts, everywhere: product pages, collection pages, cart and search.
-- **Rules.** Wholesale orders have minimums, and the first order often has a different minimum from repeat orders. The store has to make that clear before checkout, not reject the order at the end.
-- **Approval.** Someone at the business has to review each application. If approved buyers wait days to hear back, the lead goes cold.
+So brands have their own page, in the main navigation, with a search box and A to Z sorting. Someone who wants Xerjoff gets there as fast as someone who wants Versace.
+
+![Best sellers on the Malani store with a searchable brand filter beside the products](malani-filters.png "The brand filter inside a collection has its own search box too.")
+
+The same idea repeats inside each collection, where the brand filter can be searched instead of scrolled.
+
+## A page for something you can't smell
+
+Online, a perfume page has to describe a scent. Malani's product pages do it with the notes, in the order you'd notice them. For Y Eau de Parfum:
+
+- **Top:** apple, bergamot, ginger
+- **Middle:** sage, juniper berries, geranium
+- **Base:** amberwood, tonka bean, cedarwood, vetiver, olibanum
+
+Around that are the practical details: the size, the brand as a link to everything else it makes, and the saving in dollars ($120 instead of $165, "$45 off").
+
+## The hard part: one product, two prices
+
+A wholesale buyer needs to see trade prices. A shopper must not. That sounds like one rule, but a price shows up on the product page, in collections, in search and in the cart, and it has to be right in all of them.
+
+Malani's wholesale runs on Shopify's own B2B features, with custom code where those stop. Buyers ask for access through a form linked as "Wholesale Access" in the footer, the business reviews them, and approved accounts get trade terms after they log in. Everyone else sees a normal shop.
+
+The other option is a second store for wholesale. That means keeping 668 products, their photos and their stock right in two places.
+
+## Before you add wholesale to a retail store
+
+1. **Decide who approves buyers, and how fast.** A good lead goes cold while it waits.
+2. **Write down the rules.** Minimum order, discount by brand, who pays shipping. The setup depends on them.
+3. **Check your plan.** Shopify's main B2B features now come with the cheaper plans, with limits.
+4. **Test logged out.** Look for a trade price in search, in the cart and in "you may also like".
+5. **Keep the door visible but small.** A footer link is enough. Buyers look for it.
 
 ## What I'd improve next
 
-Recommendations for the store, not finished work.
+My recommendations, not finished work.
 
-- **Quick order for wholesale buyers.** A one-page order form with every product, a quantity box and a running total. Buyers restocking 30 fragrances don't want to open 30 product pages.
-- **Show the minimum as a progress bar in the cart.** "$180 more to reach your wholesale minimum" tells buyers where they stand while they're still adding products.
-- **Scent notes as filters.** Retail shoppers often search by what they like ("woody", "vanilla", "fresh") rather than by brand. Filtering by scent family helps people who don't know the exact name.
+1. **A quick order form for wholesale.** Every product in one list with a quantity box. Nobody restocking 30 fragrances wants to open 30 pages.
+2. **Filter by scent.** The notes are already on the pages. Turning them into filters helps people who know they like vanilla and don't know the brand.
+3. **Ask more on the wholesale form.** Business name, type of shop and expected order size would let the team answer with prices straight away.
 
 ## In the client's words
 
@@ -65,10 +97,17 @@ Recommendations for the store, not finished work.
 ## Questions store owners ask
 
 **Can one Shopify store sell to both retail and wholesale customers?**
-Yes. Since April 2026 Shopify's main B2B features (company accounts, catalogs with trade pricing, quantity rules) are available on the Basic, Grow and Advanced plans as well as Plus. The lower plans have limits, such as three active catalogs, so a store with more complex pricing may still need Plus, custom code or a wholesale app.
+Yes. Since April 2026 Shopify's main B2B features, including company accounts and catalogs with trade pricing, are available on the Basic, Grow and Advanced plans as well as Plus. The lower plans allow three active catalogs, so complex pricing may still need Plus, custom code or an app.
 
 **How do I hide wholesale prices from regular customers?**
-Show trade prices only to logged-in, approved accounts. Everyone else sees retail prices. It has to be checked everywhere a price appears, including search results and the cart.
+Show trade prices only to logged-in, approved accounts, and check every place a price appears, including search results and the cart.
+
+**How do I organise a Shopify store with lots of brands?**
+Set the brand as the vendor on each product, give each brand a collection, and build one brand page with search. Keep the menu for the main categories.
+
+## Where these figures come from
+
+Products, brands, collections and prices were read from the public store at malaniperfumes.com on 17 December 2026. Wholesale pricing isn't public, so this page describes the setup and not the prices.
 
 ---
 

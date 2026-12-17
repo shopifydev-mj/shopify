@@ -13,67 +13,85 @@ updated: 2026-12-17
 image: images/website/project/gordon.jpg
 image_alt: "Gordon Thread Painting homepage on Shopify, showing framed embroidered thread art"
 image_caption: "The Gordon Thread Painting store."
-accent: "framed thread art"
-meta_title: "Shopify Product Customizer for Framed Thread Art | Gordon Thread Painting Case Study"
-meta_description: "How I audited, redesigned and built a Shopify product customizer with live preview for Gordon Thread Painting: thousands of designs, Bible verses, custom text, frames, sizes and layouts."
-card_line: "A product customizer with live preview for made-to-order thread art: pick a design, add your words, choose the frame."
+accent: "thousands of designs"
+meta_title: "Shopify Product Customizer | Gordon Thread Painting Case Study"
+meta_description: "How I built a Shopify customizer for framed embroidery: design, words, frame, size and layout with a live preview, and orders the workshop can follow."
+card_line: "A custom-coded customizer for framed embroidery: pick a design, add your words, choose the frame, see it live."
 review:
   quote: "Mark was handed a serious challenge with our website brief. A fully customised product, Framed Embroidery Thread Painting. Combining a design index with ultimately thousands of designs, a vast selection of quotes, bible verse and proverbs, the function to add custom text and dates, multiple frame types, multiple frame sizes, multiple layout options. He made it work. Truly an awesome job."
   name: Gordon Thread Painting
   source: Shopify Partners review, 5/5
 ---
 
-# A Shopify product customizer for framed thread art
+# A Shopify customizer for embroidery with thousands of designs
 
-Gordon Thread Painting sells framed embroidery thread paintings, each one personalised by the customer. In 2025 I audited their store, redesigned it, and built the product customizer that makes the personalisation possible. A customer picks a design from an index of thousands, adds a quote, Bible verse or proverb, adds their own text and dates, chooses the frame type, size and layout, and sees a live preview of the finished piece as they go.
+Gordon Thread Painting makes framed embroidery, each piece personalised by the customer. In 2025 I audited the store, redesigned it and wrote the customizer: choose a design, add a verse or your own words, pick the frame, size and layout, and watch the piece take shape.
 
-## The brief
+This page explains why a normal product page couldn't do it, how the order reaches the workshop, and what to plan if your product is made to order too.
 
-Every piece Gordon sells is made to order, so the product page had to work like an order form for one-of-a-kind artwork. The owner listed what it needed to handle:
+## The problem: every piece is the only one
+
+The owner's brief had five parts:
 
 - a design index that would grow to thousands of designs
-- a large library of quotes, Bible verses and proverbs
-- custom text and dates written by the customer
-- several frame types and frame sizes
-- several layout options
+- a library of quotes, Bible verses and proverbs
+- the customer's own text and dates
+- several frame types and sizes
+- several layouts
 
-Each of those choices multiplies the others. A standard Shopify product with variants can't cover that many combinations, so the options had to be handled outside the normal variant setup while still reaching the order correctly. I wrote the customizer as custom code rather than using a product options app.
+Shopify products are built from variants, and a product can have 2,048 of them across three options. Now try some modest numbers: 1,000 designs in 3 frames, 3 sizes and 3 layouts is already **27,000 combinations**, before anyone has typed a word. Text can't be a variant at all.
 
-## Audit first, then the redesign
+So only the parts that can be listed are listed, and the rest is collected on the page and attached to the order.
 
-Before building anything I went through the existing store page by page. The redesign came out of that audit, with the artwork given the space and the product page built around the customizer rather than squeezed in under a standard theme layout.
+## What the customer decides, in order
 
-## What I built
+| Step | Choice | Kind of choice |
+|---|---|---|
+| Design | One from the design index | Pick from thousands |
+| Words | A quote, verse or proverb, or their own text and dates | Pick or type |
+| Frame | Frame type, then size | Pick from a few |
+| Layout | How the design and the words sit together | Pick from a few |
 
-The customizer walks the customer through the piece in the order they'd think about it:
+The order matters. The design is the reason someone came, so it's first. The layout is last, because it only means something once there's a design and some words to arrange.
 
-1. **Design.** Browse the design index and pick one.
-2. **Words.** Choose a quote, Bible verse or proverb, or write their own text, and add dates.
-3. **Frame.** Choose the frame type and the frame size.
-4. **Layout.** Choose how the design and text sit together.
+A live preview updates with each step. Without it, the customer would be paying for a list of options and hoping.
 
-A live preview updates with every choice, so the customer sees the piece take shape before they pay instead of picturing it from a list of options.
+## The hard part: the order itself
 
-The trickiest part was the ordering. A custom embroidery isn't a product with a stock number, so every choice the customer made had to travel through the cart and checkout with it. Each one is saved with the order as line item properties. They show up on the order in Shopify admin and on the packing slip, so the workshop knows exactly what to make without anyone retyping them.
+The preview looks like the difficult bit. The ordering was harder.
 
-## Where a product like this goes wrong
+A stocked product has a code, and the workshop picks it off a shelf. A custom embroidery has no code. If the customer chooses a design, types a name and a date, and picks a frame, then every one of those has to survive the cart, the checkout and the payment, and reach the person doing the stitching.
 
-With a normal product, a mistake costs a return. With a personalised one, it costs a piece that can't be sold to anyone else. Most of the risk sits in three places:
+Each choice is saved with the order as a **line item property**, which is Shopify's way of attaching details to one item. They appear on the order in the admin and on the packing slip. Nobody copies anything from an email, so nothing gets copied wrong.
 
-- **The words.** A misspelt name or the wrong wedding date gets stitched exactly as typed.
-- **The combination.** Some layouts suit a long Bible verse and some don't. A customer can pick a pairing that won't look right in the size they chose.
-- **The handover.** The workshop needs every choice in one clear place. If it's split across notes and emails, something gets missed.
+I wrote it as custom code. An options app can collect fields, but a growing design index, a verse library and a live preview had to work as one thing.
 
-The line item properties take care of the handover, and the live preview catches most bad combinations because the customer can see them. Typos are the one that's left, and that's where I'd take it next.
+## Where made-to-order products go wrong
+
+With a normal product, a mistake costs a return. Here it costs a piece nobody else can buy.
+
+- **The words.** A misspelt name gets stitched exactly as typed.
+- **The combination.** A long Bible verse may not suit a small frame.
+- **The handover.** If the details are split between a note and an email, something gets missed.
+
+The line item properties take care of the third. The preview catches most of the second, because the customer can see it. The first is still down to the person typing, and it's what I'd work on next.
+
+## If your product is made to order
+
+1. **Sort your options into lists and free text.** Only short lists can be variants.
+2. **Put the choices in the order people think of them.** The reason they came goes first.
+3. **Decide what the workshop needs to see.** Design the order slip before the product page.
+4. **Place a test order and make it.** From the packing slip alone. Whatever you have to ask about is missing.
+5. **Show the piece before payment.** Even a simple preview saves arguments later.
 
 ## What I'd improve next
 
-These are my recommendations for the store, not work that's been done yet.
+My recommendations, not finished work.
 
-1. Add a proof step before "Add to cart" that shows the customer's text and dates on their own, in large type, with a checkbox: "I've checked the spelling and dates." A preview shows the layout well, but small text in a preview is easy to skim past.
-2. Let customers filter the design index by occasion (wedding, new baby, memorial, faith) and search the verse library by book or keyword. With thousands of designs, browsing alone gets tiring fast.
-3. Show the making time on the product page, next to the price. Customers buying a gift for a date need to know before they order, not after.
-4. Give each finished design a link the customer can share. Gifts are often a joint decision, and a link lets someone check the preview with family before they pay.
+1. **A spelling step before the cart.** The name and dates alone, in large type, with a box to tick: "I've checked this."
+2. **Search in the design index.** By occasion, such as weddings or memorials. With thousands of designs, scrolling won't do.
+3. **The making time next to the price.** Gifts have a date. People need to know before they order.
+4. **A link to share the preview.** Gifts are often decided by two people.
 
 ## In the client's words
 
@@ -84,13 +102,17 @@ These are my recommendations for the store, not work that's been done yet.
 ## Questions store owners ask
 
 **Can Shopify sell a product with thousands of options?**
-Yes, but not through variants alone. Shopify variants are meant for a limited set of fixed options like size and colour. For thousands of designs plus free text, the choices are collected on the product page and attached to the order as line item properties, either with custom code or a product options app.
+Yes, but not through variants alone, which stop at 2,048 for each product. The choices are collected on the product page and attached to the order as line item properties, with custom code or a product options app.
 
 **Can customers see a preview of a personalised product on Shopify?**
-Yes. A live preview can redraw the product as the customer changes the design, text or frame. It needs custom code or an app, since Shopify themes don't include one by default.
+Yes. A preview can redraw the product as the customer changes the design, text or frame. Shopify themes don't include one, so it takes custom code or an app.
 
 **How do I cut down on mistakes with personalised orders?**
-Show the customer exactly what will be made before they pay, and ask them to confirm the text. Most errors in personalised orders are typos the customer didn't notice, not production mistakes.
+Show exactly what will be made before payment, and ask the customer to confirm the text. Most errors are typos they didn't notice.
+
+## Where this comes from
+
+The list of features comes from the project and from the client's public review. The 27,000 figure is an example to show the scale, not a count of the store's designs. The store wasn't open to the public on 17 December 2026, so there are no live prices here and the picture above is from the project.
 
 ---
 

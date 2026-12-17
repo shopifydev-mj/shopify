@@ -13,30 +13,74 @@ updated: 2026-12-17
 image: _content/case-studies/images/yin-yang-superfoods.png
 image_alt: "Yin & Yang Superfoods homepage on Shopify, selling superfood powders and supplements"
 image_caption: "The store today, as Yin & Yang Superfoods."
-accent: "through a rebrand"
-meta_title: "Building a Shopify Store and Taking It Through a Rebrand | Yin & Yang Superfoods Case Study"
-meta_description: "How I built the Wholefood Essentials Shopify store and then moved it to its new name, Yin & Yang Superfoods, keeping the store, customers and search traffic."
-card_line: "Built as Wholefood Essentials, then moved to a new name and domain as Yin & Yang Superfoods."
+accent: "old links working"
+meta_title: "Rebranding a Shopify Store | Yin & Yang Superfoods Case Study"
+meta_description: "How I moved Wholefood Essentials to its new name, Yin & Yang Superfoods, on Shopify: new look, new domain, and old links that still open the right page."
+card_line: "Wholefood Essentials became Yin & Yang Superfoods, with a new look, a new domain and old links that still work."
 review:
   quote: "Mark did a fantastic job developing our Yin & Yang Superfoods store. The site is clean, easy to navigate, and works smoothly. Very professional and efficient, highly recommend!"
   name: Yin & Yang Superfoods
   source: Shopify Partners review, 5/5
 ---
 
-# Building a Shopify store, then taking it through a rebrand
+# Rebranding a Shopify store and keeping the old links working
 
-Yin & Yang Superfoods sells natural nutrition products in the UK: superfood powders, supplements, coffee blends and more. The business started out as Wholefood Essentials. I built the original Wholefood Essentials Shopify store in 2023. When the business rebranded in 2026, I designed the new look and moved the store to its new name and domain, yinyangsuperfoods.com.
+Yin & Yang Superfoods sells superfood powders, supplements and blends in the UK. It used to be called Wholefood Essentials. I built that first Shopify store in 2023, and when the business changed its name in 2026, I designed the new look and moved the store to its new domain.
 
-## What a rebrand puts at risk
+This page covers what a rebrand touches, how the old links are handled, and a checklist for doing the same.
 
-Changing a store's name sounds like a logo swap. In practice it touches everything customers and Google already know: the domain, the emails, the product images, the links in old newsletters and the pages that rank in search. Done badly, a rebrand loses the returning customers and the search traffic the old name built up.
+## The problem: a new name can lose you old customers
 
-## What I did
+A returning customer types the old address, or clicks an email from last year. If that fails, or opens a shop they don't recognise, they assume the business has closed. Google has a similar problem. The old site built up its place in search, and that has to be passed on.
 
-- **Built the original store** as Wholefood Essentials, with a catalog organised into clear categories so customers can find powders, supplements and blends quickly.
-- **Moved it to the new brand.** I designed the new look and moved the store to the new name and domain, with the old wholefoodessentials.co.uk address redirecting to the new store, so old links and bookmarks still work.
-- **Wholesale registration,** a separate route for businesses that want to stock the products.
-- **Product pages that explain the product.** Ingredients, what it's for and how to use it, for customers who are new to an ingredient.
+## What changed and what didn't
+
+| | Before | After |
+|---|---|---|
+| Name | Wholefood Essentials | Yin & Yang Superfoods |
+| Domain | wholefood<wbr>essentials.co.uk | yinyang<wbr>superfoods.com |
+| Design | The 2023 store | New logo, colours and layout |
+| Powders page | /collections/<wbr>powders | /collections/<wbr>powders |
+
+The last row is the important one. Everything after the domain is the same, so an old link only needs a new front half.
+
+## Old links, tested
+
+I opened the old addresses again while writing this page:
+
+| Old link | Where it goes now |
+|---|---|
+| wholefoodessentials.co.uk | the new homepage |
+| …/collections/powders | Powders on the new domain |
+| …/products/cacao-powder | Raw Cacao Powder on the new domain |
+| …/pages/about-us | About Us on the new domain |
+
+Each one leads to the matching page, not just the homepage. An old product link opens the product, with the new name around it. Registering the old domain isn't enough to get this. It has to stay connected to the store.
+
+## The store today
+
+![Lion's Mane Mushroom Powder on the Yin & Yang store: £7.55 once or £6.80 on subscription](yin-yang-buy.png "The rebranded pack and page. One-time and subscription prices sit side by side.")
+
+The new identity runs through the packs, the photos and the pages, so a customer sees one brand from the advert to the kitchen shelf. There are 29 products now, arranged by type: powders, supplements, herbs, sweeteners, nuts and dried fruit.
+
+The store also sells subscriptions, with one detail worth copying. The delivery schedule matches the product. Lion's Mane powder comes every 2 or 4 weeks. The creatine pack holds 85 servings, so it comes every 6 or 12. A single schedule for everything would have left people with a cupboard full of creatine, and then a cancelled plan.
+
+## If you're renaming your store
+
+1. **Keep the same Shopify store.** Change the name, design and domain. Don't start a new store and lose the orders, customers and addresses.
+2. **Make the new domain primary and keep the old one connected.** Shopify then redirects each page to its match.
+3. **Leave product and page addresses alone.** Changing them at the same time doubles the risk.
+4. **Email customers before the switch.** "Same people, new name", with the new logo, so the next email isn't deleted as spam.
+5. **Change the places people forget.** Order emails, sender name, packing slips, social profiles, Google Business Profile.
+6. **Keep paying for the old domain.** If it lapses, somebody else can buy your old customers.
+
+## What I'd improve next
+
+My recommendations, not finished work.
+
+1. **Show the free item in the cart.** The store gives the cheapest product free when you buy four. "One more and this is free" belongs in the cart.
+2. **Recipes on the product pages.** A new customer's question is what to do with the powder. One recipe answers it.
+3. **"Formerly Wholefood Essentials" in the footer.** For the first year, it reassures anyone who arrives by an old link.
 
 ## In the client's words
 
@@ -44,21 +88,20 @@ Changing a store's name sounds like a logo swap. In practice it touches everythi
 >
 > Yin & Yang Superfoods, Shopify Partners review (5/5)
 
-## What I'd improve next
-
-My recommendations, not finished work.
-
-1. **Subscriptions on the everyday products.** Powders and supplements are used up and reordered. A subscribe option on those products turns a repeat purchase into a regular one.
-2. **Show the multi-buy offer in the cart.** With "buy 4 or more, get the lowest-priced one free", the cart should show how close the customer is to the free item and add it automatically.
-3. **Usage ideas on each product.** A recipe or two ("add a teaspoon to your morning smoothie") answers the question new customers have about an unfamiliar ingredient: what do I actually do with it?
-
 ## Questions store owners ask
 
 **How do I rebrand my Shopify store without losing customers or rankings?**
-Keep the same Shopify store, connect the new domain as the main one, and keep the old domain connected so it redirects. Shopify handles the domain redirect; product and page URLs stay the same, so rankings carry over. Tell customers by email so the new name doesn't look like a different shop.
+Keep the same store, connect the new domain as the primary one and leave the old domain connected, so each old page redirects to the same page on the new domain. Tell customers by email.
 
 **Can I keep my old domain after a rebrand?**
-Yes, and you should. Keep it renewed and connected to the store so every old link, bookmark and search result still lands on the right page.
+Yes, and you should. Keep renewing it, so every old link, bookmark and search result still works.
+
+**How often should a subscription deliver?**
+As often as the product runs out. Work it out from the number of servings, and offer a slower option for people who use less.
+
+## Where these figures come from
+
+Products, prices and subscription plans were read from the public store at yinyangsuperfoods.com on 17 December 2026, and the old links were tested the same day.
 
 ---
 

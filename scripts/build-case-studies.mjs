@@ -102,6 +102,34 @@ async function buildImages(study) {
   return out;
 }
 
+// Pictures inside the text: ![alt](file.png "caption"), with the file in _content/case-studies/images
+async function buildFigures(study) {
+  study.figs = {};
+  for (const [, file] of study.sections.map((s) => s.md).join('\n').matchAll(/!\[[^\]]*\]\(([^\s)]+)/g)) {
+    const src = join(SRC, 'images', file);
+    if (!existsSync(src)) throw new Error(`${study.slug}: picture not found: ${file}`);
+    const meta = await sharp(src).metadata();
+    const width = Math.min(1600, meta.width);
+    const name = file.replace(/\.\w+$/, '.webp');
+    await sharp(src).resize({ width }).webp({ quality: 82 }).toFile(join(IMG_OUT, name));
+    study.figs[file] = { name, width, height: Math.round((meta.height * width) / meta.width) };
+  }
+}
+// columns that hold words read from the left; columns of numbers line up on the right
+const alignText = (table) => {
+  const rows = [...table.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].map(([, r]) => [...r.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map(([, c]) => c.replace(/<[^>]+>/g, '').trim())).filter((r) => r.length);
+  const words = (i) => rows.filter((r) => r[i] && !/^([-+$£€]?\d|n\/a$|free$|paid$|none$)/i.test(r[i])).length > rows.length / 2;
+  return table.replace(/<tr>[\s\S]*?<\/tr>/g, (tr) => { let i = -1; return tr.replace(/<(t[hd])>/g, (m, tag) => (++i && words(i) ? `<${tag} class="cs-text">` : m)); });
+};
+
+const figures = (html, study, root) => html
+  .replace(/<p><img src="([^"]+)" alt="([^"]*)"(?: title="([^"]*)")?><\/p>/g, (m, file, alt, cap) => {
+    const f = study.figs[file];
+    return `<figure class="cs-fig"><a href="${root}images/case-studies/${f.name}" target="_blank" rel="noopener" title="Open the full-size picture"><img src="${root}images/case-studies/${f.name}" width="${f.width}" height="${f.height}" alt="${alt}" loading="lazy"></a>${cap ? `<figcaption>${cap}</figcaption>` : ''}</figure>`;
+  })
+  .replace(/<table>[\s\S]*?<\/table>/g, alignText)
+  .replace(/<table>/g, '<div class="cs-table"><table>').replace(/<\/table>/g, '</table></div>');
+
 /* ---------- shared chrome ---------- */
 const head = ({ title, description, canonical, root, ogImage, ogType = 'website', jsonld, noindex }) => `<!DOCTYPE html>
 <html lang="en">
@@ -160,7 +188,7 @@ const accent = (h1, part) => {
 function studyPage(s, all) {
   const root = '../../';
   const url = `${SITE}/case-studies/${s.slug}/`;
-  const sectionsHtml = s.sections.map((sec) => renderSection(sec, s)).join('\n');
+  const sectionsHtml = figures(s.sections.map((sec) => renderSection(sec, s)).join('\n'), s, root);
   const img = s.img;
   const related = all.filter((o) => o.slug !== s.slug)
     .sort((a, b) => (b.category === s.category) - (a.category === s.category)).slice(0, 2);
@@ -303,7 +331,7 @@ rmSync(IMG_OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
 mkdirSync(IMG_OUT, { recursive: true });
 
-for (const s of studies) s.img = await buildImages(s);
+for (const s of studies) { s.img = await buildImages(s); await buildFigures(s); }
 for (const s of studies) {
   mkdirSync(join(OUT, s.slug), { recursive: true });
   writeFileSync(join(OUT, s.slug, 'index.html'), studyPage(s, studies));

@@ -9,55 +9,81 @@ services: [New Shopify store build, Store design, Coffee subscriptions (Appstle)
 year: 2026
 author: Mark Jason Nastor
 published: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-17
 image: images/website/project/cowboy.jpg
 image_alt: "Cowboy Kenny Coffee homepage on Shopify, with the Round-Up Coffee Club subscription offer"
 image_caption: "The Cowboy Kenny Coffee store, with the subscription club on the homepage."
-accent: "new coffee brand"
-meta_title: "Launching a Coffee Brand on Shopify | Cowboy Kenny Coffee Case Study"
-meta_description: "How I designed and built the Shopify store for Cowboy Kenny Coffee, a new Western-themed coffee brand: subscriptions with Appstle, bag and pod options, landing pages, tracking and discount codes."
-card_line: "A brand-new coffee business, designed and launched on Shopify with subscriptions from day one."
+accent: "16 coffees, five ways each"
+meta_title: "Coffee Subscriptions on Shopify | Cowboy Kenny Coffee Case Study"
+meta_description: "How I set up Cowboy Kenny Coffee's Shopify store: 16 coffees in bags and pods, a monthly club at 10% off, and the pricing that makes each choice clear."
+card_line: "A first store for a new coffee brand: 16 coffees, bags or pods, and a monthly club that saves 10%."
 review:
   quote: "I was launching a new business; selling coffee online. Mark was referred to me by someone that I have trusted and known for over a decade. He said Mark did good work. He was right. Mark was able to put the site together, as well as find solutions to things like setting up unique landing pages, tracking visitors/customers, create discount codes, and more. I would recommend Mark to anyone."
   name: Cowboy Kenny Coffee
   source: Shopify Partners review, 5/5
 ---
 
-# Launching a new coffee brand on Shopify
+# A coffee store with 16 coffees, five ways each
 
-Cowboy Kenny Coffee is an American coffee brand with a Western look and air-roasted coffee. When the founder decided to sell online in 2026, the business didn't have a store yet. I designed and built it, set up coffee subscriptions with Appstle, and added what a new brand needs to start selling: landing pages, visitor and customer tracking, and discount codes.
+Cowboy Kenny Coffee is an American brand selling air-roasted coffee with a Western look. In 2026 the founder was going online for the first time, with no store yet. I designed it, built it on Shopify and set up the subscription club with Appstle, along with landing pages, visitor tracking and discount codes.
 
-## Starting from an empty store
+This page shows how the product page and the club work, with the store's real prices. Most of it applies to any product people use up and buy again.
 
-The founder came to me through a referral from someone they had known for over a decade. They were new to selling online, so the job covered more than building pages. They needed someone to turn a brand idea into a working shop and sort out the practical parts of launching along the way.
+## The problem: one coffee is really five products
 
-## What I set up
+Some people grind their own beans. Some want it ground. Some have a pod machine. If each version gets its own listing, 16 coffees turn into 80 products and the shop page becomes a wall of near-identical bags.
 
-- **Design and build.** I designed the Western look and built the Shopify store from the start.
-- **Product options.** Each roast is sold as a bag or as pods, whole bean or ground, with a choice of pod quantities.
-- **Subscriptions.** Using Appstle, customers can buy once or subscribe on the product page and choose how often their coffee arrives.
-- **Landing pages.** Separate pages for specific campaigns and offers, so traffic from ads or emails lands somewhere made for it.
-- **Visitor and customer tracking.** So the founder can see where visitors come from and what they do on the site.
-- **Discount codes.** Codes for launch offers and promotions.
+So each coffee is one product with two questions: bag or pods, then which kind. Choosing "pods" replaces ground and whole bean with the three pack sizes, so nobody sees an option that doesn't apply.
 
-## What the store sells
+## What one coffee costs, each way
 
-Besides single roasts in bags and pods, there's a Monthly Round-Up Club, variety packs, local pickup, and pages about how the coffee is roasted.
+| High Noon Medium | Price | With the club |
+|---|---|---|
+| Bag, ground | $15.99 | $14.39 |
+| Bag, whole bean | $15.99 | $14.39 |
+| 12 pods | $14.99 | $13.49 |
+| 20 pods | $20.99 | $18.89 |
+| 48 pods | $47.99 | $43.19 |
 
-## What a new coffee store has to get right
+The pod packs get cheaper as they get bigger: about $1.25 a pod in the 12-pack, $1.05 in the 20 and $1.00 in the 48.
 
-A first-time founder has a lot to learn at once, so the launch list was practical: a store that takes orders, pages to send ads and emails to, tracking to see what's working, and codes for launch offers.
+## The subscription sits next to the price
 
-Coffee also has a pattern most products don't. People run out. A customer who likes the first bag will need another in a few weeks, and the store has to be there when they do. That's why the reorder matters as much as the first sale, and why the subscribe option sits on the product page next to the price instead of in a separate section.
+![High Noon Medium on the Cowboy Kenny store, with bag and pod options and a one-time price of $15.99 beside a club price of $14.39](cowboy-kenny-options.png "Container, type and the club price are all decided in one place.")
+
+A subscription is easy to miss when it has its own page. Here it's a choice on the product, under the options and above the cart button: $15.99 once, or $14.39 as a member of the Monthly Round-Up Club.
+
+Both numbers are shown as prices, not only as "10% off", so the customer can see the saving without working it out. On one bag a month, that's $1.60 a time, or $19.20 over a year.
+
+## Explaining the club in four steps
+
+![The Round-Up Club page in four steps: pick your coffee, subscribe and save, get your free mug, save 10% on all shipments](cowboy-kenny-club.png "The club page answers the questions people have before they commit.")
+
+The club also has its own page, for ads and emails to point at. It says what happens, in order: pick a coffee, subscribe, get a free campfire mug with the first order, save 10% on every shipment. The coffees are listed underneath, so a visitor can start there.
+
+## The rest of the launch list
+
+A first-time founder needs more than pages. Before the store could start selling, it also needed:
+
+- **Landing pages,** so an ad or email leads to the offer it mentioned instead of the homepage.
+- **Visitor and customer tracking,** so the founder can see where people come from and what they do.
+- **Discount codes** for launch offers.
+
+## If you sell something people run out of
+
+1. **Put the subscription on the product page.** Show it as a price next to the one-time price.
+2. **Keep one product per item.** Use options for grind, size or pack. Don't make a listing for each.
+3. **Hide choices that don't apply.** Someone buying pods shouldn't be asked about grind.
+4. **Give a reason beyond the discount.** A free mug is a nicer reason to join than 10% alone.
+5. **Check every product in the club has the subscribe option.** It's set per product, so a new one is easy to miss.
 
 ## What I'd improve next
 
-My recommendations for where the store goes from here. These haven't been built.
+My recommendations, not finished work.
 
-- **Help first-time buyers choose a roast.** Names like High Noon Medium and Dust Devil Espresso have character, but a new customer can't tell them apart. A simple light-to-dark scale on each product, or a three-question "find your roast" quiz, would take the guessing out of the first order.
-- **Ask for the subscription at the right moment.** Someone who bought once is the easiest person to turn into a subscriber. An email sent around when their bag would run out, with a one-click subscribe link, asks at the point they're thinking about coffee again.
-- **Show the subscriber saving in dollars.** If subscribers get a discount, "$2.40 off every bag" is easier to weigh up than "10% off".
-- **Tag every landing page link.** With UTM tags on each ad and email, the tracking already in place can show which campaign brought in which orders, not only how many visitors arrived.
+1. **Show the price per pod.** The 48-pack is the best value, but the customer has to do the division to find out.
+2. **A "find your roast" guide.** Each coffee already has boldness, smoothness and bitterness scores. Three questions could use those scores to suggest one.
+3. **An email when the bag runs out.** A few weeks after a first order, with a link that opens the same coffee on the club price.
 
 ## In the client's words
 
@@ -68,13 +94,17 @@ My recommendations for where the store goes from here. These haven't been built.
 ## Questions store owners ask
 
 **Can a new coffee brand sell subscriptions on Shopify?**
-Yes. Subscription apps such as Appstle add a "subscribe" option to the product page, let customers pick a delivery frequency, and give them a page to pause, skip or cancel without emailing the store.
+Yes. A subscription app such as Appstle adds a subscribe option to the product page, handles the repeat billing and gives customers a way to manage their plan.
 
-**Do I need separate landing pages for ads?**
-They help. A page built for one campaign keeps the visitor on that offer, instead of sending them to a homepage with everything on it.
+**How much discount should a subscription have?**
+Enough to notice and small enough to keep paying for. Cowboy Kenny uses 10% plus a free mug on the first order. Work out your margin after shipping before you choose a number.
 
 **What should a new Shopify store track from day one?**
-At minimum: where visitors come from, which pages they land on, and which of those visits become orders. Google Analytics 4 and the ad platform's pixel (Meta, Google Ads) cover most of it, as long as they're installed before the first campaign runs.
+Where visitors come from, which pages they land on and which visits become orders. Google Analytics 4 and your ad platform's pixel cover most of it, if they're installed before the first campaign.
+
+## Where these figures come from
+
+Products, options and prices were read from the public store at cowboykennycoffee.com on 17 December 2026. Club prices are the store's 10% discount applied to each option.
 
 ---
 
