@@ -417,8 +417,9 @@
     .btn-ghost:hover { border-color: #96bf47; color: #96bf47; }
 
     /* Work section: own app, project list, more stores */
-    .wl-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; margin-bottom: 2.25rem; }
-    .wl-all { flex: none; }
+    .wl-head { margin-bottom: 2.25rem; }
+    .wl-side { display: flex; flex-direction: column; gap: 1.25rem; }
+    .wl-all { margin-top: auto; justify-content: center; min-height: 3.75rem; font-size: 1rem; }
     .wl-all-m { display: none; }
     .wl-app { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 2.5rem; align-items: center; padding: 1.5rem; margin-bottom: 2.5rem; border-radius: 1.25rem; border: 1px solid rgba(150,191,71,0.45); background: radial-gradient(circle at 85% 0%, rgba(150,191,71,0.28), transparent 60%), #11160b; }
     .wl-app-img { display: block; border-radius: .8rem; overflow: hidden; }
@@ -429,12 +430,12 @@
     .wl-app-cta { margin-top: 1.4rem; display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; }
     .wl-app-more { color: #e5e5e5; font-size: .9rem; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: rgba(255,255,255,0.3); }
     .wl-app-more:hover { color: #b8db6f; }
-    .wl-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 35rem); gap: 3rem; align-items: start; scroll-margin-top: 6rem; }
+    .wl-grid { display: grid; grid-template-columns: minmax(0, 1.03fr) minmax(0, 1fr); gap: 3rem; scroll-margin-top: 6rem; }
     .wl-rows { border-top: 1px solid rgba(255,255,255,0.1); }
-    .wl-rows a { display: grid; grid-template-columns: 14rem minmax(0, 1fr) 1.25rem; gap: 1rem; align-items: center; padding: .95rem 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .wl-rows a { display: grid; grid-template-columns: 13.2rem minmax(0, 1fr) 1.25rem; gap: 1rem; align-items: center; padding: .95rem 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
     .wl-thumb { display: none; }
     .wl-name { color: #fff; font-weight: 700; font-size: 1.15rem; letter-spacing: -0.01em; transition: color .2s ease; }
-    .wl-line { color: #a3a3a3; font-size: .925rem; line-height: 1.5; }
+    .wl-line { color: #a3a3a3; font-size: .9rem; line-height: 1.5; }
     .wl-arrow { color: #96bf47; transition: transform .25s ease; }
     .wl-rows a:hover .wl-arrow { transform: translateX(4px); }
     .wl-preview { position: relative; aspect-ratio: 16/10; border-radius: .9rem; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); background: #0e0f10; }
@@ -447,10 +448,11 @@
     .wl-more a, .wl-more button { display: inline; padding: 0; border: 0; background: none; font: inherit; color: #d4d4d4; cursor: pointer; }
     .wl-more a:hover, .wl-more button:hover { color: #b8db6f; text-decoration: underline; text-underline-offset: 4px; }
     #projects a:focus-visible, #projects button:focus-visible { outline: 2px solid #b8db6f; outline-offset: 3px; border-radius: 4px; }
-    @media (min-width: 1024px) { .wl-rows a.on .wl-name { color: #b8db6f; } }
-    @media (max-width: 1023px) {
+    @media (min-width: 1280px) { .wl-rows a.on .wl-name { color: #b8db6f; } }
+    @media (max-width: 1279px) {
       .wl-grid { display: block; }
-      .wl-preview { display: none; }
+      .wl-side { display: none; }
+      .wl-all-m { display: flex; justify-content: center; width: fit-content; margin: 1.75rem auto 0; padding: .95rem 1.75rem; font-size: .95rem; }
       .wl-thumb { display: block; width: 5.5rem; height: 3.9rem; object-fit: cover; object-position: top; border-radius: .4rem; grid-row: span 2; }
       .wl-rows a { grid-template-columns: 5.5rem minmax(0, 1fr) 1.25rem; gap: .1rem .9rem; padding: .8rem 0; }
       .wl-name { align-self: end; font-size: 1.05rem; }
@@ -458,8 +460,7 @@
       .wl-arrow { grid-column: 3; grid-row: 1 / span 2; }
     }
     @media (max-width: 767px) {
-      .wl-all { display: none; }
-      .wl-all-m { display: flex; justify-content: center; margin-top: 1.5rem; }
+      .wl-all-m { width: 100%; }
       .wl-app { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; padding: 1rem 1rem 1.4rem; margin-bottom: 1.75rem; }
       .wl-more { margin-top: 2rem; }
     }
@@ -2603,7 +2604,6 @@
       <div class="max-w-7xl mx-auto">
         <div class="wl-head reveal">
           <h2 class="font-sans text-3xl md:text-5xl font-bold text-white tracking-tight">Shopify stores <span class="accent-serif">I&rsquo;ve worked on</span></h2>
-          <a href="case-studies/" class="btn-ghost wl-all"><span>See all <span data-cs-count>17</span> case studies</span> <span aria-hidden="true">&rarr;</span></a>
         </div>
 
         <!-- Own Shopify app -->
@@ -2623,7 +2623,7 @@
 
         <div class="wl-grid reveal">
           <ul class="wl-rows">
-            <li><a href="case-studies/juno-tenders/" class="on"><img class="wl-thumb" src="images/case-studies/juno-tenders-800.webp" alt="" width="800" height="500" loading="lazy" decoding="async" /><span class="wl-name">JUNO Tenders</span><span class="wl-line">Custom boat builder with quotes and down payments</span><span class="wl-arrow" aria-hidden="true">&rarr;</span></a></li>
+            <li><a href="case-studies/juno-tenders/" class="on"><img class="wl-thumb" src="images/case-studies/juno-tenders-800.webp" alt="" width="800" height="500" loading="lazy" decoding="async" /><span class="wl-name">JUNO Tenders</span><span class="wl-line">Boat builder with quotes and down payments</span><span class="wl-arrow" aria-hidden="true">&rarr;</span></a></li>
             <li><a href="case-studies/roam-socks/"><img class="wl-thumb" src="images/case-studies/roam-socks-800.webp" alt="" width="800" height="500" loading="lazy" decoding="async" /><span class="wl-name">ROAM Socks</span><span class="wl-line">PageSpeed score from 58 to 83</span><span class="wl-arrow" aria-hidden="true">&rarr;</span></a></li>
             <li><a href="case-studies/fiesta-furnishings/"><img class="wl-thumb" src="images/case-studies/fiesta-furnishings-800.webp" alt="" width="800" height="500" loading="lazy" decoding="async" /><span class="wl-name">Fiesta Furnishings</span><span class="wl-line">Moved from WooCommerce to Shopify</span><span class="wl-arrow" aria-hidden="true">&rarr;</span></a></li>
             <li><a href="case-studies/malani-perfumes/"><img class="wl-thumb" src="images/case-studies/malani-perfumes-800.webp" alt="" width="800" height="395" loading="lazy" decoding="async" /><span class="wl-name">Malani Perfumes</span><span class="wl-line">Retail and wholesale in one store</span><span class="wl-arrow" aria-hidden="true">&rarr;</span></a></li>
@@ -2632,6 +2632,7 @@
             <li><a href="case-studies/traumapet/"><img class="wl-thumb" src="images/case-studies/traumapet-800.webp" alt="" width="800" height="500" loading="lazy" decoding="async" /><span class="wl-name">TraumaPet</span><span class="wl-line">Conversion work on stores in two countries</span><span class="wl-arrow" aria-hidden="true">&rarr;</span></a></li>
             <li><a href="case-studies/cowboy-kenny-coffee/"><img class="wl-thumb" src="images/case-studies/cowboy-kenny-coffee-800.webp" alt="" width="800" height="398" loading="lazy" decoding="async" /><span class="wl-name">Cowboy Kenny Coffee</span><span class="wl-line">A new coffee brand with subscriptions</span><span class="wl-arrow" aria-hidden="true">&rarr;</span></a></li>
           </ul>
+          <div class="wl-side">
           <div class="wl-preview" aria-hidden="true">
             <img class="on" src="images/case-studies/juno-tenders-800.webp" alt="" width="800" height="500" loading="lazy" decoding="async" />
             <img class="" src="images/case-studies/roam-socks-800.webp" alt="" width="800" height="500" loading="lazy" decoding="async" />
@@ -2642,8 +2643,10 @@
             <img class="" src="images/case-studies/traumapet-800.webp" alt="" width="800" height="500" loading="lazy" decoding="async" />
             <img class="" src="images/case-studies/cowboy-kenny-coffee-800.webp" alt="" width="800" height="398" loading="lazy" decoding="async" />
           </div>
+          <a href="case-studies/" class="btn-download wl-all"><span>See all <span data-cs-count>17</span> case studies</span> <span aria-hidden="true">&rarr;</span></a>
+          </div>
         </div>
-        <a href="case-studies/" class="btn-ghost wl-all-m"><span>See all <span data-cs-count>17</span> case studies</span> <span aria-hidden="true">&rarr;</span></a>
+        <a href="case-studies/" class="btn-download wl-all-m"><span>See all <span data-cs-count>17</span> case studies</span> <span aria-hidden="true">&rarr;</span></a>
 
         <div class="wl-more reveal">
           <h3>More stores I&rsquo;ve worked on:</h3>
