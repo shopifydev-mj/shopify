@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#08090a">
+<meta name="color-scheme" content="dark">
+<title>A Custom Boat Builder on Shopify | JUNO Tenders Case Study</title>
+<meta name="description" content="How I built a custom “Build Your Boat” configurator on Shopify for JUNO Tenders, formerly Fish Whistle: custom code, a running price, quote requests and a down payment system.">
+<meta name="author" content="Mark Jason Nastor">
+<link rel="canonical" href="https://shopifydev-mj.github.io/shopify/case-studies/juno-tenders/">
+<meta property="og:site_name" content="Mark Jason Nastor">
+<meta property="og:title" content="A Custom Boat Builder on Shopify | JUNO Tenders Case Study">
+<meta property="og:description" content="How I built a custom “Build Your Boat” configurator on Shopify for JUNO Tenders, formerly Fish Whistle: custom code, a running price, quote requests and a down payment system.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://shopifydev-mj.github.io/shopify/case-studies/juno-tenders/">
+<meta property="og:image" content="https://shopifydev-mj.github.io/shopify/images/case-studies/juno-tenders-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../../images/jason_logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300..900;1,400..700&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../css/case-study.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://shopifydev-mj.github.io/shopify/case-studies/juno-tenders/#article","headline":"A “Build Your Boat” configurator on Shopify for an aluminium tender maker","name":"A Custom Boat Builder on Shopify | JUNO Tenders Case Study","description":"How I built a custom “Build Your Boat” configurator on Shopify for JUNO Tenders, formerly Fish Whistle: custom code, a running price, quote requests and a down payment system.","url":"https://shopifydev-mj.github.io/shopify/case-studies/juno-tenders/","mainEntityOfPage":"https://shopifydev-mj.github.io/shopify/case-studies/juno-tenders/","datePublished":"2026-12-17","dateModified":"2026-12-17","inLanguage":"en","image":"https://shopifydev-mj.github.io/shopify/images/case-studies/juno-tenders-og.jpg","author":{"@type":"Person","@id":"https://shopifydev-mj.github.io/shopify/#person","name":"Mark Jason Nastor","jobTitle":"Freelance Shopify developer","url":"https://shopifydev-mj.github.io/shopify/","image":"https://shopifydev-mj.github.io/shopify/images/jason-portrait.jpg","sameAs":["https://www.linkedin.com/in/markjasonnastor-shopify","https://www.shopify.com/partners/directory/partner/mark54"]},"publisher":{"@id":"https://shopifydev-mj.github.io/shopify/#person"},"about":{"@type":"Organization","name":"JUNO Tenders","url":"https://junotenders.com/"},"keywords":"Development & Maintenance, Custom \"Build Your Boat\" configurator, Down payment system, Store redesign, Ongoing maintenance, Technical support, Performance optimization, Bug fixes, Development planning"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://shopifydev-mj.github.io/shopify/"},{"@type":"ListItem","position":2,"name":"Case studies","item":"https://shopifydev-mj.github.io/shopify/case-studies/"},{"@type":"ListItem","position":3,"name":"JUNO Tenders","item":"https://shopifydev-mj.github.io/shopify/case-studies/juno-tenders/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can Shopify sell products with lots of custom options, like a boat?","acceptedAnswer":{"@type":"Answer","text":"Yes. Shopify variants cover up to three options, so configurable products with more choices use a custom builder (or a product options app) that collects the choices and sends them with the order or quote as line item properties."}},{"@type":"Question","name":"Should a high-ticket configurator end with “add to cart” or “request a quote”?","acceptedAnswer":{"@type":"Answer","text":"It depends on how the business sells. If the price is final and the product can be paid for online, add to cart. If a sales call usually follows, a quote request that includes the full build saves both sides a round of emails. JUNO offers both, because some buyers are ready to commit and others want to talk first."}},{"@type":"Question","name":"Can Shopify take a deposit or down payment?","acceptedAnswer":{"@type":"Answer","text":"Yes. The usual ways are a separate deposit product, a pre-order or deposit app, or custom code that links the down payment to the order. What matters most is that the buyer can see what they’re paying now and what’s left to pay."}}]}]}</script>
+</head>
+<body>
+<a class="cs-skip" href="#main">Skip to content</a>
+<header class="cs-header"><nav class="cs-nav">
+<a class="cs-logo" href="../../" aria-label="Mark Jason Nastor, home"><img src="../../images/jason_logo.png" alt="" width="32" height="32"><span>Mark Jason</span></a>
+<ul class="cs-links">
+<li><a href="../../#reviews">Reviews</a></li>
+<li><a href="../../#projects">Selected Work</a></li>
+<li><a href="../../case-studies/" aria-current="page">Case Studies</a></li>
+<li><a href="../../#contact">Contact</a></li>
+</ul>
+<a class="cs-btn cs-btn-sm" href="../../#contact">Book a free call</a>
+</nav></header>
+<main id="main" class="cs-article">
+<div class="cs-wrap">
+<nav class="cs-crumbs" aria-label="Breadcrumb"><a href="../../">Home</a><span>/</span><a href="../../case-studies/">Case studies</a><span>/</span><span aria-current="page">JUNO Tenders</span></nav>
+<p class="cs-kicker">Development &amp; Maintenance · Aluminium yacht tenders and boats</p>
+<h1>A “<em class="cs-acc">Build Your Boat</em>” configurator on Shopify for an aluminium tender maker</h1>
+<div class="cs-byline">
+<img src="../../images/jason-avatar.jpg" alt="" width="44" height="44">
+<p><a href="../../" class="cs-byline-name">Mark Jason Nastor</a>, freelance Shopify developer<br>
+<span>Project: 2026 to present · Updated <time datetime="2026-12-17">17 December 2026</time> · <a href="https://junotenders.com/" rel="noopener" target="_blank">junotenders.com ↗</a></span></p>
+</div>
+<div class="cs-lead"><p>JUNO Tenders builds aluminium yacht tenders, the small boats that carry people between a yacht and the shore. The brand used to be called Fish Whistle. A tender isn’t bought off the shelf: buyers choose the model, then the features that suit how they’ll use it. Since 2026 I’ve redesigned their Shopify store, built the custom “Build Your Boat” function and the down payment system behind it, and looked after the store with ongoing maintenance, technical support, performance work, bug fixes and development planning.</p>
+</div>
+<dl class="cs-facts">
+<div><dt>Client</dt><dd>JUNO Tenders</dd></div>
+<div><dt>Industry</dt><dd>Aluminium yacht tenders and boats</dd></div>
+<div><dt>Year</dt><dd>2026 to present</dd></div>
+<div><dt>What I did</dt><dd>Custom &quot;Build Your Boat&quot; configurator, Down payment system, Store redesign, Ongoing maintenance, Technical support, Performance optimization, Bug fixes, Development planning</dd></div>
+</dl>
+</div>
+<figure class="cs-hero"><img src="../../images/case-studies/juno-tenders-1600.webp" srcset="../../images/case-studies/juno-tenders-800.webp 800w, ../../images/case-studies/juno-tenders-1600.webp 1440w" sizes="(min-width: 1120px) 1040px, 100vw" width="1440" height="900" alt="JUNO Tenders homepage on Shopify, showing an aluminium yacht tender on the water" fetchpriority="high"><figcaption>The JUNO Tenders store. “Build Yours” in the menu opens the boat builder.</figcaption></figure>
+<div class="cs-wrap cs-body">
+<section class="cs-sec" id="selling-a-boat-that-s-built-to-order"><h2>Selling a boat that’s built to order</h2>
+<p>A JUNO tender can be specified in more ways than a standard product page can show. Buyers pick a model, then add options such as decking, seating, bow rails and handholds. Each choice changes the boat and the price, and the buyer wants to see the total before talking to anyone.</p>
+<p>Shopify’s variants top out at three options per product, and a boat has more than three things to choose. So the builder had to work outside the standard variant setup.</p>
+</section>
+<section class="cs-sec" id="what-i-built-and-look-after"><h2>What I built and look after</h2>
+<ul>
+<li><strong>The “Build Your Boat” function.</strong> A builder, written as custom code rather than an app, where the buyer chooses a model and its options and watches the estimated price add up. It ends two ways: add to cart, or request a quote with the whole build included.</li>
+<li><strong>A down payment system.</strong> Buyers can put money down to get their boat started instead of paying the full price of a boat at checkout.</li>
+<li><strong>The redesign.</strong> The storefront around the builder, under the JUNO name.</li>
+<li><strong>Ongoing maintenance and technical support.</strong> Theme and app updates, fixes when something breaks, and changes as the range grows.</li>
+<li><strong>Performance optimization.</strong> Boat photography is big, and the store has to stay fast on a phone at the marina, not just on office wifi.</li>
+<li><strong>Bug fixes and development planning.</strong> Working through issues as they come up, and planning what to build next with the team.</li>
+</ul>
+</section>
+<section class="cs-sec" id="the-hard-part-of-a-boat-configurator"><h2>The hard part of a boat configurator</h2>
+<p>The two trickiest pieces were the custom build itself and the down payment. Shopify’s checkout is made for paying the full price of a finished product, and a JUNO boat is neither finished nor usually paid for in one go.</p>
+<ul>
+<li><strong>Options depend on each other.</strong> Some features only fit some models. The builder has to hide or disable choices that don’t apply, rather than let a buyer spec a boat that can’t be built.</li>
+<li><strong>The price has to be honest at every step.</strong> Some options, like a vinyl wrap in the buyer’s own design, can’t be priced until someone looks at them. The builder marks those as quoted separately and keeps them out of the estimate, so the total never pretends to be final.</li>
+<li><strong>The order has to reach the factory complete.</strong> Every choice needs to arrive with the order or quote, in a form the build team can work from.</li>
+</ul>
+</section>
+<section class="cs-sec" id="what-i-d-improve-next"><h2>What I’d improve next</h2>
+<p class="cs-note">My recommendations, not finished work.</p>
+<ol>
+<li><strong>A shareable build link.</strong> A tender is often chosen by the yacht owner, the captain and the crew together. A link that reopens the exact build lets them review it without starting over.</li>
+<li><strong>Compare models side by side.</strong> Length, capacity, weight and engine range in one table answers “which model do I need?” before the buyer starts configuring.</li>
+<li><strong>Lead time next to the total.</strong> For a boat built to order, “ready in about X weeks” is as important as the price, especially before a season starts.</li>
+</ol>
+</section>
+<section class="cs-sec" id="questions-store-owners-ask"><h2>Questions store owners ask</h2>
+<div class="cs-faq"><h3>Can Shopify sell products with lots of custom options, like a boat?</h3>
+<p>Yes. Shopify variants cover up to three options, so configurable products with more choices use a custom builder (or a product options app) that collects the choices and sends them with the order or quote as line item properties.</p>
+
+<h3>Should a high-ticket configurator end with “add to cart” or “request a quote”?</h3>
+<p>It depends on how the business sells. If the price is final and the product can be paid for online, add to cart. If a sales call usually follows, a quote request that includes the full build saves both sides a round of emails. JUNO offers both, because some buyers are ready to commit and others want to talk first.</p>
+
+<h3>Can Shopify take a deposit or down payment?</h3>
+<p>Yes. The usual ways are a separate deposit product, a pre-order or deposit app, or custom code that links the down payment to the order. What matters most is that the buyer can see what they’re paying now and what’s left to pay.</p>
+</div></section>
+<aside class="cs-author" aria-label="About the developer">
+<img src="../../images/jason-avatar.jpg" alt="Mark Jason Nastor" width="64" height="64" loading="lazy">
+<div><p class="cs-author-name">Mark Jason Nastor</p>
+<p>Freelance Shopify developer in the Philippines. I design, build and maintain Shopify stores, working directly with the store owner.</p>
+<a class="cs-btn" href="../../#contact">Book a free call</a></div>
+</aside>
+</div>
+<nav class="cs-related cs-wrap-wide" aria-label="More case studies"><p class="cs-muted">More case studies</p><div class="cs-related-grid">
+<a href="../../case-studies/roam-socks/"><span class="cs-related-name">ROAM Socks</span><span>PageSpeed score from 58 to 83, then keeping a busy sock brand’s store fast and working.</span></a>
+<a href="../../case-studies/future-fans/"><span class="cs-related-name">Future Fans</span><span>Ongoing development for a brand that teaches kids sports, from activity boxes to a B2B route.</span></a>
+</div></nav>
+</main>
+<footer class="cs-footer"><div class="cs-wrap-wide">
+<p><strong>Mark Jason Nastor</strong> · Freelance Shopify developer, Philippines</p>
+<p><a href="../../">Home</a> · <a href="../../case-studies/">Case studies</a> · <a href="../../#contact">Contact</a></p>
+<p class="cs-muted">© 2026 Mark Jason Nastor</p>
+</div></footer>
+</body>
+</html>

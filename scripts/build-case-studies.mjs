@@ -12,6 +12,8 @@ import { marked } from 'marked';
 import YAML from 'yaml';
 import sharp from 'sharp';
 
+// --drafts: also build drafts (marked noindex, left out of the sitemap) to preview them locally. Never commit that output.
+const DRAFTS = process.argv.includes('--drafts');
 const SITE = (process.env.SITE_URL || 'https://shopifydev-mj.github.io/shopify').replace(/\/$/, '');
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const SRC = join(ROOT, '_content/case-studies');
@@ -37,7 +39,8 @@ const smart = (html) => html.replace(/>([^<]+)</g, (m, t) => '>' + t
   .replace(/(\w)'(\w)/g, '$1’$2')
   .replace(/(^|[\s(—])'/g, '$1‘').replace(/'/g, '’')
   .replace(/(^|[\s(—])"/g, '$1“').replace(/"/g, '”') + '<');
-const plain = (s = '') => String(s).replace(/(\w)'(\w)/g, '$1’$2');
+const plain = (s = '') => String(s).replace(/(\w)'(\w)/g, '$1’$2')
+  .replace(/(^|[\s(])"/g, '$1“').replace(/"/g, '”');
 const fmtDate = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const host = (u) => u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
 const md = (s) => smart(marked.parse(s.trim()));
@@ -73,7 +76,7 @@ function renderSection(sec, study) {
 <div class="cs-faq">${pairs.map(({ q, a }) => `<h3>${mdInline(q)}</h3>\n${md(a)}`).join('\n')}</div></section>`;
   }
   if (t.startsWith('in the client')) {
-    return `<section class="cs-sec cs-quote-sec" id="${id}"><h2 class="cs-vh">${mdInline(sec.title)}</h2>${md(sec.md).replace('<blockquote>', '<blockquote class="cs-quote">')}</section>`;
+    return `<section class="cs-sec cs-quote-sec" id="${id}"><h2 class="cs-vh">${mdInline(sec.title)}</h2>${md(sec.md).replaceAll('<blockquote>', '<blockquote class="cs-quote">')}</section>`;
   }
   let html = md(sec.md);
   if (t.startsWith("what i'd improve")) html = html.replace('<p>', '<p class="cs-note">');
@@ -100,7 +103,7 @@ async function buildImages(study) {
 }
 
 /* ---------- shared chrome ---------- */
-const head = ({ title, description, canonical, root, ogImage, ogType = 'website', jsonld }) => `<!DOCTYPE html>
+const head = ({ title, description, canonical, root, ogImage, ogType = 'website', jsonld, noindex }) => `<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -109,7 +112,7 @@ const head = ({ title, description, canonical, root, ogImage, ogType = 'website'
 <meta name="color-scheme" content="dark">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<meta name="author" content="${AUTHOR.name}">
+<meta name="author" content="${AUTHOR.name}">${noindex ? '\n<meta name="robots" content="noindex">' : ''}
 <link rel="canonical" href="${canonical}">
 <meta property="og:site_name" content="${AUTHOR.name}">
 <meta property="og:title" content="${esc(title)}">
@@ -198,7 +201,7 @@ function studyPage(s, all) {
     ].filter(Boolean),
   };
 
-  return head({ title: plain(s.meta_title), description: plain(s.meta_description), canonical: url, root, ogImage: img && `${SITE}/images/case-studies/${img.og}`, ogType: 'article', jsonld })
+  return head({ title: plain(s.meta_title), description: plain(s.meta_description), canonical: url, root, ogImage: img && `${SITE}/images/case-studies/${img.og}`, ogType: 'article', jsonld, noindex: s.status !== 'published' })
 + `<main id="main" class="cs-article">
 <div class="cs-wrap">
 <nav class="cs-crumbs" aria-label="Breadcrumb"><a href="${root}">Home</a><span>/</span><a href="${root}case-studies/">Case studies</a><span>/</span><span aria-current="page">${esc(s.client)}</span></nav>
@@ -263,12 +266,12 @@ function listingPage(all) {
 <span class="cs-card-more">Read case study <span aria-hidden="true">→</span></span>
 </a></li>`;
 
-  return head({ title: 'Shopify Case Studies | Mark Jason Nastor, Freelance Shopify Developer', description: 'Shopify stores I’ve built, redesigned and maintained: what I did, what the client said, and what I’d improve next. By Mark Jason Nastor, freelance Shopify developer in the Philippines.', canonical: url, root, ogImage: all[0]?.img && `${SITE}/images/case-studies/${all[0].img.og}`, jsonld })
+  return head({ title: 'Shopify Case Studies | Mark Jason Nastor, Freelance Shopify Developer', description: 'Shopify stores I’ve built, redesigned and maintained: the problem, what I did, and what I’d improve next. By Mark Jason Nastor, freelance Shopify developer in the Philippines.', canonical: url, root, ogImage: all[0]?.img && `${SITE}/images/case-studies/${all[0].img.og}`, jsonld })
 + `<main id="main" class="cs-list">
 <div class="cs-wrap-wide">
 <nav class="cs-crumbs" aria-label="Breadcrumb"><a href="${root}">Home</a><span>/</span><span aria-current="page">Case studies</span></nav>
 <h1>Shopify case studies, <em class="cs-acc">start to finish.</em></h1>
-<p class="cs-list-intro">Stores I’ve built, redesigned and looked after as a freelance Shopify developer. Each one covers what I did, what the client said about it, and what I’d improve next.</p>
+<p class="cs-list-intro">Stores I’ve built, redesigned and looked after as a freelance Shopify developer. Each one covers the problem, what I did, and what I’d improve next.</p>
 <div class="cs-tabs" role="group" aria-label="Filter by type of work">
 <button type="button" data-filter="all" aria-pressed="true">All <span>${all.length}</span></button>
 ${cats.map((c) => `<button type="button" data-filter="${slugify(c)}" aria-pressed="false">${esc(c)} <span>${all.filter((s) => s.category === c).length}</span></button>`).join('\n')}
@@ -292,10 +295,11 @@ document.querySelectorAll('.cs-tabs button').forEach(function (b) {
 
 /* ---------- build ---------- */
 const files = readdirSync(SRC).filter((f) => f.endsWith('.md'));
-const studies = files.map(readStudy).filter((s) => s.status === 'published')
+const studies = files.map(readStudy).filter((s) => s.status === 'published' || (DRAFTS && s.status === 'draft'))
   .sort((a, b) => String(b.year).localeCompare(String(a.year)) || a.client.localeCompare(b.client));
 
 rmSync(OUT, { recursive: true, force: true });
+rmSync(IMG_OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
 mkdirSync(IMG_OUT, { recursive: true });
 
@@ -312,7 +316,7 @@ const today = new Date().toLocaleDateString('en-CA'); // local YYYY-MM-DD
 const urls = [
   { loc: `${SITE}/`, lastmod: today },
   { loc: `${SITE}/case-studies/`, lastmod: today },
-  ...studies.map((s) => ({ loc: `${SITE}/case-studies/${s.slug}/`, lastmod: s.updated || s.published })),
+  ...studies.filter((s) => s.status === 'published').map((s) => ({ loc: `${SITE}/case-studies/${s.slug}/`, lastmod: s.updated || s.published })),
 ];
 writeFileSync(join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

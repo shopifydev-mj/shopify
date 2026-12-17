@@ -9,7 +9,7 @@ services: [Site audit, Store redesign, Custom Shopify development, Product custo
 year: 2025
 author: Mark Jason Nastor
 published: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-17
 image: images/website/project/gordon.jpg
 image_alt: "Gordon Thread Painting homepage on Shopify, showing framed embroidered thread art"
 image_caption: "The Gordon Thread Painting store."
@@ -37,13 +37,11 @@ Every piece Gordon sells is made to order, so the product page had to work like 
 - several frame types and frame sizes
 - several layout options
 
-Each of those choices multiplies the others. A standard Shopify product with variants can't cover that many combinations, so the options had to be handled outside the normal variant setup while still reaching the order correctly.
+Each of those choices multiplies the others. A standard Shopify product with variants can't cover that many combinations, so the options had to be handled outside the normal variant setup while still reaching the order correctly. I wrote the customizer as custom code rather than using a product options app.
 
 ## Audit first, then the redesign
 
 Before building anything I went through the existing store page by page. The redesign came out of that audit, with the artwork given the space and the product page built around the customizer rather than squeezed in under a standard theme layout.
-
-<!-- OPTIONAL: one or two things the audit found (e.g. "product photos were cropped on mobile", "the design index had no search"). One real finding makes this section much stronger. -->
 
 ## What I built
 
@@ -56,7 +54,7 @@ The customizer walks the customer through the piece in the order they'd think ab
 
 A live preview updates with every choice, so the customer sees the piece take shape before they pay instead of picturing it from a list of options.
 
-Every choice is saved with the order as line item properties. They show up on the order in Shopify admin and on the packing slip, so the workshop knows exactly what to make without anyone retyping them.
+The trickiest part was the ordering. A custom embroidery isn't a product with a stock number, so every choice the customer made had to travel through the cart and checkout with it. Each one is saved with the order as line item properties. They show up on the order in Shopify admin and on the packing slip, so the workshop knows exactly what to make without anyone retyping them.
 
 ## Where a product like this goes wrong
 
@@ -97,9 +95,5 @@ Show the customer exactly what will be made before they pay, and ask them to con
 ---
 
 <!--
-ANSWERED: line item properties yes · live preview yes · audit/redesign yes · 2025 · OK to name yes
-STILL OPEN (optional):
-- One thing the audit found: ____
-- One tricky problem you solved: ____
-- Was the customizer custom code or an app? ____
+ANSWERED: line item properties yes · live preview yes · audit/redesign yes · 2025 · custom coded · trickiest part: ordering custom embroidery · OK to name yes
 -->
