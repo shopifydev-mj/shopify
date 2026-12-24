@@ -932,66 +932,27 @@
       }
       .about-desc.open + .readmore-btn { margin-top: .75rem; }
     }
-    /* Hero scroll invitation */
+    /* Hero scroll cue: light runs down a thin line, arrowhead dips as it lands */
     .scroll-cue {
-      display: flex; flex-direction: column; align-items: center; text-align: center;
-      width: max-content; margin: 2.5rem auto 0; text-decoration: none;
-      opacity: 0; animation: cueIn .9s cubic-bezier(.22,1,.36,1) 2.6s forwards;
-      transition: transform .45s ease;
+      display: flex; flex-direction: column; align-items: center;
+      width: 48px; margin: 1.75rem auto 0; padding: 4px 0 10px; color: #96bf47; text-decoration: none;
+      opacity: 0; animation: cueIn .8s ease-out 1.2s forwards;
+      transition: color .25s ease;
       -webkit-tap-highlight-color: transparent;
     }
-    .invite-kicker { font-size: .62rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: rgba(150,191,71,0.8); }
-    .invite { position: relative; display: grid; place-items: center; width: 120px; height: 120px; margin-top: .8rem; }
-    .invite-orbit { position: absolute; inset: 0; border-radius: 999px; border: 1.5px dashed rgba(150,191,71,0.24); animation: orbitSpin 24s linear infinite; }
-    .invite-ring {
-      position: relative; display: grid; place-items: center; width: 78px; height: 78px; border-radius: 999px;
-      background: rgba(150,191,71,0.04); border: 1px solid rgba(150,191,71,0.3);
-    }
-    .invite-core {
-      display: grid; place-items: center; width: 56px; height: 56px; border-radius: 999px;
-      background: linear-gradient(150deg, #a9cf5c 0%, #86ad3d 100%); color: #0b0d08;
-      box-shadow: inset 0 1px 0 rgba(255,255,255,0.25), 0 0 0 0 rgba(150,191,71,0.35), 0 8px 24px -10px rgba(150,191,71,0.55);
-      transition: transform .4s cubic-bezier(.34,1.56,.64,1), box-shadow .4s ease;
-      animation: corePulse 3s ease-out infinite;
-    }
-    .invite-core svg { animation: arrowFloat 2s ease-in-out infinite; transition: transform .35s ease; }
-    .invite-spark { position: absolute; color: rgba(150,191,71,0.7); animation: sparkFloat 4s ease-in-out infinite; }
-    .invite-plus svg { display: block; width: 11px; height: 11px; stroke: currentColor; stroke-width: 2; stroke-linecap: round; fill: none; }
-    .invite-dot { width: 5px; height: 5px; border-radius: 999px; background: rgba(150,191,71,0.75); box-shadow: 0 0 8px rgba(150,191,71,0.55); }
-    .invite-plus.p1 { top: 11px; right: 5px; }
-    .invite-plus.p2 { bottom: 14px; left: 2px; animation-delay: -2s; }
-    .invite-dot.d1 { top: 37px; left: -6px; animation-delay: -1s; }
-    .invite-dot.d2 { bottom: 42px; right: -5px; width: 4px; height: 4px; animation-delay: -3s; }
-    .scroll-cue:hover .invite-core, .scroll-cue:focus-visible .invite-core { transform: scale(1.08); box-shadow: inset 0 1px 0 rgba(255,255,255,0.3), 0 0 0 0 rgba(150,191,71,0.35), 0 12px 36px -8px rgba(150,191,71,0.8); }
-    .scroll-cue:hover .invite-core svg, .scroll-cue:focus-visible .invite-core svg { animation-play-state: paused; transform: translateY(4px); }
-    .scroll-cue:hover .invite-orbit, .scroll-cue:focus-visible .invite-orbit { animation-duration: 8s; border-color: rgba(150,191,71,0.45); }
-    .scroll-cue:active .invite-core { transform: scale(.95); }
+    .cue-line { position: relative; width: 2px; height: 48px; border-radius: 2px; overflow: hidden; background: rgba(150,191,71,0.28); }
+    .cue-line::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, transparent, #b8db6f); transform: translateY(-100%); animation: cueLight 2.4s ease-in-out infinite; }
+    .cue-arrow { display: block; margin-top: -8px; animation: cueDip 2.4s ease-in-out infinite; }
+    .scroll-cue:hover, .scroll-cue:focus-visible { color: #b8db6f; }
+    .scroll-cue:focus-visible { outline: 2px solid #b8db6f; outline-offset: 2px; border-radius: 8px; }
     .scroll-cue.is-shown { opacity: 1; animation: none; }
     .scroll-cue.is-hidden { pointer-events: none; }
     @keyframes cueIn { to { opacity: 1; } }
-    @keyframes orbitSpin { to { transform: rotate(360deg); } }
-    @keyframes arrowFloat { 0%, 100% { transform: translateY(-3px); } 50% { transform: translateY(5px); } }
-    @keyframes sparkFloat { 0%, 100% { transform: translateY(0); opacity: .9; } 50% { transform: translateY(-6px); opacity: .45; } }
-    @keyframes corePulse {
-      0% { box-shadow: inset 0 1px 0 rgba(255,255,255,0.25), 0 0 0 0 rgba(150,191,71,0.32), 0 8px 24px -10px rgba(150,191,71,0.55); }
-      70% { box-shadow: inset 0 1px 0 rgba(255,255,255,0.25), 0 0 0 14px rgba(150,191,71,0), 0 8px 24px -10px rgba(150,191,71,0.55); }
-      100% { box-shadow: inset 0 1px 0 rgba(255,255,255,0.25), 0 0 0 0 rgba(150,191,71,0), 0 8px 24px -10px rgba(150,191,71,0.55); }
-    }
-    @media (max-width: 640px) {
-      .scroll-cue { margin-top: 2rem; }
-      .invite { width: 102px; height: 102px; margin-top: .7rem; }
-      .invite-ring { width: 67px; height: 67px; }
-      .invite-core { width: 48px; height: 48px; }
-      .invite-core svg { width: 18px; height: 18px; animation-duration: 2.6s; }
-      .invite-plus.p1 { top: 8px; right: 3px; }
-      .invite-dot.d1 { top: 30px; }
-      .invite-dot.d2 { bottom: 34px; }
-      .invite-orbit { animation-duration: 36s; }
-      .invite-core { animation: none; }
-    }
+    @keyframes cueLight { 0% { transform: translateY(-100%); } 65%, 100% { transform: translateY(100%); } }
+    @keyframes cueDip { 0%, 32%, 75%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
     @media (prefers-reduced-motion: reduce) {
       .scroll-cue { opacity: 1; animation: none; }
-      .invite-orbit, .invite-core, .invite-core svg, .invite-spark { animation: none; }
+      .cue-line::after, .cue-arrow { animation: none; }
     }
     #services[hidden], .reviews-masonry[hidden] { display: none !important; }
     .earlier-desc { margin-top: .35rem; color: #737373; line-height: 1.6; }
@@ -1142,21 +1103,10 @@
           </div>
         </div>
 
-        <!-- Scroll invitation: dashed orbit + floating sparkles, green core with floating arrow. Jumps to About; fades as the visitor scrolls -->
+        <!-- Scroll cue: thin line with a small arrowhead. Jumps to About; fades as the visitor scrolls -->
         <a href="#about" class="scroll-cue" data-scroll-cue aria-label="Scroll down to explore my work">
-          <span class="invite-kicker">There&rsquo;s more below</span>
-          <span class="invite">
-            <span class="invite-orbit" aria-hidden="true"></span>
-            <span class="invite-spark invite-plus p1"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10" /></svg></span>
-            <span class="invite-spark invite-plus p2"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10" /></svg></span>
-            <span class="invite-spark invite-dot d1"></span>
-            <span class="invite-spark invite-dot d2"></span>
-            <span class="invite-ring">
-              <span class="invite-core">
-                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M5.5 12.5 12 19l6.5-6.5"/></svg>
-              </span>
-            </span>
-          </span>
+          <span class="cue-line" aria-hidden="true"></span>
+          <svg class="cue-arrow" width="16" height="10" viewBox="0 0 16 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l6 6 6-6"/></svg>
         </a>
       </div>
     </section>
