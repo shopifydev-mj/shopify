@@ -1,0 +1,162 @@
+[
+  {
+    "id": "experience",
+    "faq": true,
+    "question": "What makes Mark Jason Nastor a senior Shopify developer?",
+    "match": ["who is mark", "why hire", "senior shopify developer", "experience", "qualifications", "shopify select partner"],
+    "answer": "Mark is an independent Shopify Select Partner with 10+ years in web development. He’s supported 300+ Shopify stores and works on everything from custom themes and product builders to migrations and ongoing storefront improvements.",
+    "path": "about/",
+    "link": "Meet Mark"
+  },
+  {
+    "id": "international",
+    "faq": true,
+    "question": "Do you work with clients outside the Philippines?",
+    "match": ["outside the philippines", "international", "worldwide", "overseas", "us clients", "uk clients", "australia", "remote clients", "from the us", "in the us", "from the uk", "based in the us", "usa", "united states", "canada", "new york", "california"],
+    "answer": "Yes. Mark works remotely with ecommerce teams in the Philippines and abroad, including the US, UK and Australia. If your team needs live meetings, you can agree on time-zone overlap when you scope the project.",
+    "path": "shopify-developer-philippines/",
+    "link": "How remote projects work"
+  },
+  {
+    "id": "timing",
+    "faq": true,
+    "question": "How long does a typical project take?",
+    "match": ["how long", "how soon", "timeline", "turnaround", "lead time", "how fast can", "start date", "deadline", "weeks", "take to launch"],
+    "answer": "A theme change often takes around 1–2 weeks. A full custom build can take 4–8 weeks, depending on the templates and integrations. If you’re working toward a launch date, share it up front so Mark can scope what’s realistic.",
+    "path": "contact/#inquiry",
+    "link": "Talk through your timeline"
+  },
+  {
+    "id": "maintenance",
+    "faq": true,
+    "question": "Do you offer ongoing maintenance?",
+    "match": ["ongoing maintenance", "ongoing support", "after launch", "existing store", "retainer", "monthly", "maintain", "maintenance", "manage my store", "theme updates", "take over"],
+    "answer": "Yes. You can reach out for a one-off fix or ongoing Shopify support. Mark can help with theme updates, campaign work, app issues and performance checks as your store changes.",
+    "path": "services/shopify-support/",
+    "link": "See Shopify support"
+  },
+  {
+    "id": "location",
+    "faq": true,
+    "question": "Where are you based, and does time zone matter?",
+    "match": ["where are you based", "where is mark", "where are you", "where do you live", "time zone", "timezone", "dagupan", "pangasinan", "utc 8", "gmt 8", "working hours", "your location"],
+    "answer": "Mark is based in Dagupan City, Pangasinan, Philippines (UTC+8). Most project updates can happen asynchronously. If you need live calls, tell him your time zone and preferred hours.",
+    "path": "shopify-developer-philippines/",
+    "link": "Working with Mark from the Philippines"
+  },
+  {
+    "id": "services",
+    "faq": true,
+    "question": "What Shopify services do you offer?",
+    "match": ["what do you offer", "what can you do", "how can you help", "what do you do", "services", "what do you build"],
+    "answer": "Mark builds and redesigns Shopify stores, handles migrations, improves storefront speed and conversion, and provides ongoing development support. He also does the design, SEO and AI work around a store, and manages the project from first call to launch.",
+    "path": "services/",
+    "link": "Explore Shopify services"
+  },
+  {
+    "id": "independent",
+    "faq": true,
+    "question": "Are you a Shopify developer or a Shopify agency?",
+    "match": ["an agency", "shopify agency", "work directly", "a freelancer", "solo developer", "who will i work with", "independent developer", "work with mark"],
+    "answer": "A bit of both. Mark is a senior Shopify developer who also does the design, SEO and AI work around a store, and he works alone. You deal directly with him on scope, progress and handoff.",
+    "path": "about/",
+    "link": "How Mark works"
+  },
+  {
+    "id": "start",
+    "faq": true,
+    "question": "How do we start?",
+    "match": ["how do we start", "get started", "start a project", "what should i send", "what do you need", "reach out", "contact", "hire mark", "book a call", "free call", "calendly", "talk to mark", "speak to someone"],
+    "answer": "Send Mark your store URL, one thing you’d like to fix or build, and your target date. If the store is new, tell him what you sell. You can email, message on WhatsApp or pick a free 30-minute call.",
+    "path": "contact/",
+    "link": "Contact Mark or book a call"
+  },
+  {
+    "id": "pricing",
+    "question": "How much does a Shopify project cost?",
+    "match": ["how much", "cost", "costs", "charge", "price", "pricing", "rates", "budget", "quote", "estimate", "hourly", "magkano", "whats the damage"],
+    "answer": "Mark scopes each project before quoting. The price depends on what’s changing and how much work is involved. Send your store URL, the main problem and your timeline. A budget range is helpful if you already have one.",
+    "path": "contact/#inquiry",
+    "link": "Ask about your project"
+  },
+  {
+    "id": "themes",
+    "question": "Can you build or redesign a Shopify theme?",
+    "match": ["new store", "build a store", "store build", "figma", "redesign", "theme", "liquid", "editable sections", "shopify plus", "custom theme"],
+    "answer": "Yes. Mark builds and updates Shopify and Shopify Plus themes, including reusable sections, product pages and buying flows. If you have a Figma file or an existing theme, share it with the parts you want your team to be able to edit.",
+    "path": "services/shopify-development/",
+    "link": "See theme development"
+  },
+  {
+    "id": "migration",
+    "question": "Can you move my store to Shopify?",
+    "match": ["move to shopify", "moving to shopify", "woocommerce", "migrate", "migration", "platform move", "redirects", "keep my rankings"],
+    "answer": "Yes. Mark can help plan the catalog move, map important URLs and test the new buying flow before launch. He can check redirects after launch too. Search rankings can fluctuate during a move, so it’s worth deciding which URLs matter most early on.",
+    "path": "services/shopify-migrations/",
+    "link": "See migration services"
+  },
+  {
+    "id": "speed",
+    "question": "Can you fix a slow Shopify store?",
+    "match": ["slow", "speed", "loads", "loading", "core web vitals", "lighthouse", "mobile performance", "page performance", "pagespeed"],
+    "answer": "Yes. Mark starts with the pages shoppers actually use, then checks for heavy images, app scripts and theme code that delays loading or interactions. He compares the same pages before and after the changes and retests the buying flow.",
+    "path": "services/shopify-speed-optimization/",
+    "link": "See speed optimization"
+  },
+  {
+    "id": "conversion",
+    "question": "Can you help turn more visits into sales?",
+    "match": ["low sales", "more sales", "higher conversion", "conversion", "cro", "add to cart", "checkout drop", "getting traffic", "improve sales", "not enough sales"],
+    "answer": "Mark can review where shoppers get stuck and prioritize changes. Typical checks include product choices, offer clarity, delivery information and the mobile path to checkout. If you have funnel data, it can help decide which change is worth testing first.",
+    "path": "services/shopify-cro/",
+    "link": "See conversion optimization"
+  },
+  {
+    "id": "ai",
+    "question": "How do you use AI on Shopify projects?",
+    "match": ["use ai", "ai audit", "ai assisted", "artificial intelligence", "chatgpt", "ai workflow", "with ai", "how about ai", "ai"],
+    "answer": "Mark uses AI to investigate bugs, compare possible fixes and plan tests. He reviews changes in a Shopify preview theme before release. He also built ShoptimizePro to turn storefront audit findings into a prioritized list a merchant can work through.",
+    "path": "ai-shopify-development/",
+    "link": "See Mark’s AI workflow"
+  },
+  {
+    "id": "app",
+    "question": "What is ShoptimizePro?",
+    "match": ["shoptimizepro", "shoptimize pro", "cro roadmap", "your shopify app", "your app"],
+    "answer": "ShoptimizePro is the Shopify app Mark built to audit storefronts for conversion friction. It looks at issues such as unclear messaging, trust information and mobile usability, then puts recommendations in priority order.",
+    "path": "ai-shopify-development/",
+    "link": "Read about ShoptimizePro"
+  },
+  {
+    "id": "wholesale",
+    "question": "Can you help with Shopify wholesale and B2B?",
+    "match": ["wholesale", "wholesale pricing", "b2b", "trade pricing", "trade accounts", "retail and wholesale"],
+    "answer": "Yes. One example is Malani Perfumes, where retail shoppers and approved wholesale buyers use the same store. Mark can help scope what changes after sign-in, including catalog access, pricing and the order flow.",
+    "path": "case-studies/malani-perfumes/",
+    "link": "See the Malani Perfumes build"
+  },
+  {
+    "id": "configurators",
+    "question": "Can you build a custom product configurator?",
+    "match": ["configurator", "product builder", "build your own", "custom product options", "personalization", "personalisation", "variants", "quote request", "deposits"],
+    "answer": "Yes. Mark built JUNO Tenders a Shopify tool where buyers can configure a boat, see a running price and send the full build with a quote request. For simpler product options, he can help you compare built-in variants, an app and custom code.",
+    "path": "case-studies/juno-tenders/",
+    "link": "See the JUNO Tenders build"
+  },
+  {
+    "id": "proof",
+    "question": "Can I see some of Mark’s work?",
+    "match": ["case study", "case studies", "examples", "some of your work", "portfolio", "past projects", "client projects", "previous work", "your work"],
+    "answer": "Yes. The case studies include a boat configurator for JUNO Tenders, a WooCommerce migration for Fiesta Furnishings and storefront improvements for ROAM Socks. Each shows the problem and what Mark built or changed.",
+    "path": "case-studies/",
+    "link": "Browse Shopify case studies"
+  },
+  {
+    "id": "reviews",
+    "question": "Where can I read client reviews?",
+    "match": ["client reviews", "testimonials", "reviews", "ratings", "client feedback"],
+    "answer": "The Reviews page includes the original Shopify Partner review screenshots and a link to Mark’s official directory listing. You can browse them by merchant and see the communication and quality-of-work scores.",
+    "path": "reviews/",
+    "link": "Read client reviews"
+  }
+]

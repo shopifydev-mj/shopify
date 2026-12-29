@@ -6,9 +6,12 @@
   "scripts": {
     "build:css": "npx -y tailwindcss@3 -c tailwind.config.js -i css/tailwind.input.css -o css/tailwind.css --minify",
     "watch:css": "npx -y tailwindcss@3 -c tailwind.config.js -i css/tailwind.input.css -o css/tailwind.css --watch",
+    "build:portrait": "node scripts/optimize-portrait.mjs",
     "build:images": "node scripts/optimize-images.mjs",
-    "build": "npm run build:css && npm run build:images && npm run build:case-studies",
-    "build:case-studies": "node scripts/build-case-studies.mjs"
+    "build": "npm run build:case-studies",
+    "build:case-studies": "node scripts/build-case-studies.mjs && npm run build:site",
+    "build:site": "node scripts/build-site.mjs",
+    "preview": "node scripts/preview.mjs"
   },
   "devDependencies": {
     "marked": "^15.0.12",

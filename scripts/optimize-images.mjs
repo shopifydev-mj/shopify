@@ -12,21 +12,7 @@ async function task(name, fn) {
   console.log(`✓ ${name} (${Date.now() - t}ms)`);
 }
 
-// 1. Portrait (used in About — biggest visible)
-await task('jason-portrait.jpg (640x800)', () =>
-  sharp('images/bg_json.png')
-    .resize(640, 800, { fit: 'cover', position: 'top' })
-    .jpeg({ quality: 82, mozjpeg: true })
-    .toFile('images/jason-portrait.jpg')
-);
-
-// 2. Avatar (nav + footer, small circle)
-await task('jason-avatar.jpg (96x96)', () =>
-  sharp('images/bg_json.png')
-    .resize(96, 96, { fit: 'cover', position: 'top' })
-    .jpeg({ quality: 85, mozjpeg: true })
-    .toFile('images/jason-avatar.jpg')
-);
+// 1-2. Portrait and avatar: see optimize-portrait.mjs
 
 // 2b. ShoptimizePro logo (480w max, palette PNG for transparency)
 await task('shoptimize_logo.png (palette optimized)', () =>

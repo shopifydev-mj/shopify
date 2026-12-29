@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Shopify Insights by Mark Jason Nastor</title>
+<link>https://shopifydev-mj.github.io/shopify/insights/</link>
+<description>Practical Shopify guides by Mark Jason Nastor, with examples from client migrations, product configurators and performance work.</description>
+<language>en</language>
+<atom:link href="https://shopifydev-mj.github.io/shopify/insights/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+  <title>A repeatable Shopify mobile speed audit</title>
+  <link>https://shopifydev-mj.github.io/shopify/insights/shopify-mobile-speed-audit/</link>
+  <guid isPermaLink="true">https://shopifydev-mj.github.io/shopify/insights/shopify-mobile-speed-audit/</guid>
+  <description>Run a Shopify speed audit across home, collection and product templates and check that the buying flow still works after each fix.</description>
+  <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Shopify launch checklist for Philippine stores</title>
+  <link>https://shopifydev-mj.github.io/shopify/insights/shopify-launch-checklist-philippines/</link>
+  <guid isPermaLink="true">https://shopifydev-mj.github.io/shopify/insights/shopify-launch-checklist-philippines/</guid>
+  <description>Test payment instructions, courier coverage, mobile checkout, stock and order handling before launching a Shopify store in the Philippines.</description>
+  <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Shopify product configurator app or custom code?</title>
+  <link>https://shopifydev-mj.github.io/shopify/insights/shopify-product-configurator-app-vs-custom/</link>
+  <guid isPermaLink="true">https://shopifydev-mj.github.io/shopify/insights/shopify-product-configurator-app-vs-custom/</guid>
+  <description>Decide between Shopify variants, an options app and a custom configurator by mapping price, dependencies, quotes and order details.</description>
+  <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>When to run Shopify wholesale and retail in one store</title>
+  <link>https://shopifydev-mj.github.io/shopify/insights/shopify-wholesale-and-retail-one-store/</link>
+  <guid isPermaLink="true">https://shopifydev-mj.github.io/shopify/insights/shopify-wholesale-and-retail-one-store/</guid>
+  <description>Use the Malani Perfumes build to compare one Shopify storefront with a separate wholesale store, then test access, pricing and orders.</description>
+  <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>WooCommerce to Shopify migration SEO checklist</title>
+  <link>https://shopifydev-mj.github.io/shopify/insights/woocommerce-to-shopify-seo-checklist/</link>
+  <guid isPermaLink="true">https://shopifydev-mj.github.io/shopify/insights/woocommerce-to-shopify-seo-checklist/</guid>
+  <description>Plan and verify a Shopify migration with a URL map, pre-launch redirect checks and a first-week Search Console review.</description>
+  <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+</channel></rss>

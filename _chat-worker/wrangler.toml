@@ -1,0 +1,15 @@
+name = "heyjson-chat"
+main = "worker.mjs"
+compatibility_date = "2026-12-25"
+
+[vars]
+ALLOWED_ORIGINS = "https://heyjson.dev,https://shopifydev-mj.github.io"
+OPENAI_MODEL = "gpt-5.4-mini"
+
+[[ratelimits]]
+name = "CHAT_RATE_LIMITER"
+namespace_id = "17461"
+
+[ratelimits.simple]
+limit = 8
+period = 60

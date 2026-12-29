@@ -1,43 +1,53 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#08090a">
-<meta name="color-scheme" content="dark">
-<title>Shopify Product Kits Case Study | Noon Chi Skincare</title>
-<meta name="description" content="How I built Noon Chi’s Shopify store: six sheet masks, seven kits, the real price per mask in each, and why a three-mask kit beats buying two.">
-<meta name="author" content="Mark Jason Nastor">
-<meta name="robots" content="max-image-preview:large">
-<link rel="canonical" href="https://shopifydev-mj.github.io/shopify/case-studies/noon-chi-skincare/">
-<meta property="og:site_name" content="Mark Jason Nastor">
-<meta property="og:title" content="Shopify Product Kits Case Study | Noon Chi Skincare">
-<meta property="og:description" content="How I built Noon Chi’s Shopify store: six sheet masks, seven kits, the real price per mask in each, and why a three-mask kit beats buying two.">
-<meta property="og:type" content="article">
-<meta property="og:url" content="https://shopifydev-mj.github.io/shopify/case-studies/noon-chi-skincare/">
-<meta property="og:image" content="https://shopifydev-mj.github.io/shopify/images/case-studies/noon-chi-skincare-og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Noon Chi Skincare homepage on Shopify, selling Korean sheet masks in Italian">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="../../images/jason_logo.png">
-<link rel="preload" href="../../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../../fonts/playfair-display-bold-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../css/case-study.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://shopifydev-mj.github.io/shopify/case-studies/noon-chi-skincare/#article","headline":"Building a skincare store from six masks and seven kits","name":"Shopify Product Kits Case Study | Noon Chi Skincare","description":"How I built Noon Chi’s Shopify store: six sheet masks, seven kits, the real price per mask in each, and why a three-mask kit beats buying two.","url":"https://shopifydev-mj.github.io/shopify/case-studies/noon-chi-skincare/","mainEntityOfPage":"https://shopifydev-mj.github.io/shopify/case-studies/noon-chi-skincare/","datePublished":"2026-12-17","dateModified":"2026-12-17","inLanguage":"en","isPartOf":{"@type":"CollectionPage","@id":"https://shopifydev-mj.github.io/shopify/case-studies/#page","name":"Shopify case studies","url":"https://shopifydev-mj.github.io/shopify/case-studies/"},"image":[{"@type":"ImageObject","url":"https://shopifydev-mj.github.io/shopify/images/case-studies/noon-chi-skincare-og.jpg","width":1200,"height":630},{"@type":"ImageObject","url":"https://shopifydev-mj.github.io/shopify/images/case-studies/noon-chi-skincare-1600.webp","width":1440,"height":900,"caption":"Noon Chi Skincare homepage on Shopify, selling Korean sheet masks in Italian"}],"author":{"@type":"Person","@id":"https://shopifydev-mj.github.io/shopify/#person","name":"Mark Jason Nastor","jobTitle":"Freelance Shopify developer","url":"https://shopifydev-mj.github.io/shopify/","image":"https://shopifydev-mj.github.io/shopify/images/jason-portrait.jpg","sameAs":["https://www.linkedin.com/in/markjasonnastor-shopify","https://www.shopify.com/partners/directory/partner/mark54"]},"publisher":{"@id":"https://shopifydev-mj.github.io/shopify/#person"},"about":{"@type":"Organization","name":"Noon Chi Skincare","url":"https://noonchiskincare.com/"},"mentions":{"@type":"SoftwareApplication","name":"Shopify","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://www.shopify.com/"},"keywords":"CRO, Shopify store build, Conversion rate optimization, Bundles and upsells, Skincare quiz links"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://shopifydev-mj.github.io/shopify/"},{"@type":"ListItem","position":2,"name":"Case studies","item":"https://shopifydev-mj.github.io/shopify/case-studies/"},{"@type":"ListItem","position":3,"name":"Noon Chi Skincare","item":"https://shopifydev-mj.github.io/shopify/case-studies/noon-chi-skincare/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do you sell skincare online when customers don’t know what to buy?","acceptedAnswer":{"@type":"Answer","text":"Let them choose by result. Ready-made kits, a short quiz and a line on who each product suits will all get them there without learning the ingredients."}},{"@type":"Question","name":"Do bundles increase order value on Shopify?","acceptedAnswer":{"@type":"Answer","text":"They can, if the bundle makes sense by itself and the price clears your free delivery threshold. Show the saving, or customers won’t know there is one."}},{"@type":"Question","name":"Where should the free shipping threshold be?","acceptedAnswer":{"@type":"Answer","text":"A little above your most common small order, and just below a bundle you’d like people to buy."}}]}]}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090a">
+  <title>Shopify Product Kits Case Study | Noon Chi Skincare</title>
+  <meta name="description" content="How I built Noon Chi’s Shopify store: six sheet masks, seven kits, the real price per mask in each, and why a three-mask kit beats buying two.">
+  <meta name="author" content="Mark Jason Nastor">
+  <meta name="robots" content="max-image-preview:large">
+  <link rel="canonical" href="https://shopifydev-mj.github.io/shopify/case-studies/noon-chi-skincare/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Hey! JSON">
+  <meta property="og:title" content="Shopify Product Kits Case Study | Noon Chi Skincare">
+  <meta property="og:description" content="How I built Noon Chi’s Shopify store: six sheet masks, seven kits, the real price per mask in each, and why a three-mask kit beats buying two.">
+  <meta property="og:url" content="https://shopifydev-mj.github.io/shopify/case-studies/noon-chi-skincare/">
+  <meta property="og:image" content="https://shopifydev-mj.github.io/shopify/images/case-studies/noon-chi-skincare-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Noon Chi Skincare homepage on Shopify, selling Korean sheet masks in Italian">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../images/jason_logo.png">
+  <link rel="apple-touch-icon" href="../../images/jason_logo.png">
+  <link rel="alternate" type="application/rss+xml" title="Shopify Insights by Mark Jason Nastor" href="../../insights/feed.xml">
+  <link rel="stylesheet" href="../../css/portfolio.css">
+  <link rel="stylesheet" href="../../css/case-study.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://shopifydev-mj.github.io/shopify/case-studies/noon-chi-skincare/#article","headline":"Building a skincare store from six masks and seven kits","name":"Shopify Product Kits Case Study | Noon Chi Skincare","description":"How I built Noon Chi’s Shopify store: six sheet masks, seven kits, the real price per mask in each, and why a three-mask kit beats buying two.","url":"https://shopifydev-mj.github.io/shopify/case-studies/noon-chi-skincare/","mainEntityOfPage":"https://shopifydev-mj.github.io/shopify/case-studies/noon-chi-skincare/","datePublished":"2026-12-17","dateModified":"2026-12-17","inLanguage":"en","isPartOf":{"@type":"CollectionPage","@id":"https://shopifydev-mj.github.io/shopify/case-studies/#page","name":"Shopify case studies","url":"https://shopifydev-mj.github.io/shopify/case-studies/"},"image":[{"@type":"ImageObject","url":"https://shopifydev-mj.github.io/shopify/images/case-studies/noon-chi-skincare-og.jpg","width":1200,"height":630},{"@type":"ImageObject","url":"https://shopifydev-mj.github.io/shopify/images/case-studies/noon-chi-skincare-1600.webp","width":1440,"height":900,"caption":"Noon Chi Skincare homepage on Shopify, selling Korean sheet masks in Italian"}],"author":{"@type":"Person","@id":"https://shopifydev-mj.github.io/shopify/#person","name":"Mark Jason Nastor","jobTitle":"Independent Shopify developer","url":"https://shopifydev-mj.github.io/shopify/about/","image":"https://shopifydev-mj.github.io/shopify/images/jason-portrait.jpg","sameAs":["https://www.shopify.com/partners/directory/partner/mark54","https://www.linkedin.com/in/markjasonnastor-shopify"]},"publisher":{"@id":"https://shopifydev-mj.github.io/shopify/#person"},"about":{"@type":"Organization","name":"Noon Chi Skincare","url":"https://noonchiskincare.com/"},"mentions":{"@type":"SoftwareApplication","name":"Shopify","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://www.shopify.com/"},"keywords":"CRO, Shopify store build, Conversion rate optimization, Bundles and upsells, Skincare quiz links"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://shopifydev-mj.github.io/shopify/"},{"@type":"ListItem","position":2,"name":"Case studies","item":"https://shopifydev-mj.github.io/shopify/case-studies/"},{"@type":"ListItem","position":3,"name":"Noon Chi Skincare","item":"https://shopifydev-mj.github.io/shopify/case-studies/noon-chi-skincare/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do you sell skincare online when customers don’t know what to buy?","acceptedAnswer":{"@type":"Answer","text":"Let them choose by result. Ready-made kits, a short quiz and a line on who each product suits will all get them there without learning the ingredients."}},{"@type":"Question","name":"Do bundles increase order value on Shopify?","acceptedAnswer":{"@type":"Answer","text":"They can, if the bundle makes sense by itself and the price clears your free delivery threshold. Show the saving, or customers won’t know there is one."}},{"@type":"Question","name":"Where should the free shipping threshold be?","acceptedAnswer":{"@type":"Answer","text":"A little above your most common small order, and just below a bundle you’d like people to buy."}}]}]}</script>
+  <script src="../../js/portfolio.js" defer></script>
 </head>
 <body>
-<a class="cs-skip" href="#main">Skip to content</a>
-<header class="cs-header"><nav class="cs-nav">
-<a class="cs-logo" href="../../" aria-label="Mark Jason Nastor, home"><img src="../../images/jason_logo.png" alt="" width="32" height="32"><span>Mark Jason</span></a>
-<ul class="cs-links">
-<li><a href="../../#reviews">Reviews</a></li>
-<li><a href="../../#projects">Selected Work</a></li>
-<li><a href="../../case-studies/" aria-current="page">Case Studies</a></li>
-<li><a href="../../#contact">Contact</a></li>
-</ul>
-<a class="cs-btn cs-btn-sm" href="../../#contact">Book a free call</a>
-</nav></header>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap site-nav" aria-label="Main">
+      <a class="wordmark" href="../../" aria-label="Hey! JSON by Mark Jason Nastor, home"><img src="../../images/jason_logo.png" alt="" width="26" height="26"> <span><em>Hey!</em> JSON<span class="brand-dot">.</span></span></a>
+      <ul class="desktop-links"><li><a href="../../case-studies/" class="current-section">Work</a></li>
+<li><a href="../../services/">Services</a></li>
+<li><a href="../../insights/">Insights</a></li>
+<li><a href="../../about/">About</a></li>
+<li><a href="../../contact/">Contact</a></li></ul>
+      <details class="mobile-menu">
+        <summary>Menu</summary>
+        <ul><li><a href="../../case-studies/" class="current-section">Work</a></li>
+<li><a href="../../services/">Services</a></li>
+<li><a href="../../insights/">Insights</a></li>
+<li><a href="../../about/">About</a></li>
+<li><a href="../../contact/">Contact</a></li></ul>
+      </details>
+      <a class="button button-small header-cta" href="../../contact/#book" data-event="booking_cta_click">Book a call <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
 <main id="main" class="cs-article">
 <div class="cs-wrap">
 <nav class="cs-crumbs" aria-label="Breadcrumb"><a href="../../">Home</a><span>/</span><a href="../../case-studies/">Case studies</a><span>/</span><span aria-current="page">Noon Chi Skincare</span></nav>
@@ -45,7 +55,7 @@
 <h1>Building a skincare store from <em class="cs-acc">six masks and seven kits</em></h1>
 <div class="cs-byline">
 <img src="../../images/jason-avatar.jpg" alt="" width="44" height="44">
-<p><a href="../../" class="cs-byline-name">Mark Jason Nastor</a>, freelance Shopify developer<br>
+<p><a href="../../about/" class="cs-byline-name">Mark Jason Nastor</a>, freelance Shopify developer<br>
 <span>Project: 2026 · Updated <time datetime="2026-12-17">17 December 2026</time> · <a href="https://noonchiskincare.com/" rel="noopener" target="_blank">noonchiskincare.com ↗</a></span></p>
 </div>
 <div class="cs-lead"><p>Noon Chi sells Korean sheet masks to customers in Italy. In 2026 I built their Shopify store: the product pages, the routine kits, the links between masks and kits, and a way into a quiz for people who’d rather be told.</p>
@@ -176,23 +186,52 @@
 <section class="cs-sec" id="where-these-figures-come-from"><h2>Where these figures come from</h2>
 <p>Products, prices and delivery terms were read from the public store at noonchiskincare.com on 17 December 2026. Savings compare each kit with the same number of single masks at €13.</p>
 </section>
+
 <aside class="cs-author" aria-label="About the developer">
 <img src="../../images/jason-avatar.jpg" alt="Mark Jason Nastor" width="64" height="64" loading="lazy">
 <div><p class="cs-author-name">Mark Jason Nastor</p>
 <p>Freelance Shopify developer in the Philippines. I design, build and maintain Shopify stores, working directly with the store owner.</p>
-<a class="cs-btn" href="../../#contact">Book a free call</a></div>
+<a class="button" href="../../contact/#book" data-event="booking_cta_click">Book a call</a></div>
 </aside>
 </div>
 <nav class="cs-related cs-wrap-wide" aria-label="More case studies"><p class="cs-muted">More case studies</p><div class="cs-related-grid">
-<a href="../../case-studies/traumapet/"><span class="cs-related-name">TraumaPet</span><span>Two stores, one menu built around 28 pet care concerns, and care sets priced to reach free delivery.</span></a>
-<a href="../../case-studies/la-petite-creme/"><span class="cs-related-name">La Petite Crème</span><span>Selling French diaper lotion to parents who already have wipes: a menu by need and a first step from $8.99.</span></a>
-<a href="../../case-studies/milouie/"><span class="cs-related-name">Milouie</span><span>A Swedish store for families: name posters with a live preview, and kits that save up to 28%.</span></a>
+<a href="../../case-studies/traumapet/" data-event="case_study_click" data-content-id="traumapet"><span class="cs-related-name">TraumaPet</span><span>Two stores, one menu built around 28 pet care concerns, and care sets priced to reach free delivery.</span></a>
+<a href="../../case-studies/la-petite-creme/" data-event="case_study_click" data-content-id="la-petite-creme"><span class="cs-related-name">La Petite Crème</span><span>Selling French diaper lotion to parents who already have wipes: a menu by need and a first step from $8.99.</span></a>
+<a href="../../case-studies/milouie/" data-event="case_study_click" data-content-id="milouie"><span class="cs-related-name">Milouie</span><span>A Swedish store for families: name posters with a live preview, and kits that save up to 28%.</span></a>
 </div></nav>
 </main>
-<footer class="cs-footer"><div class="cs-wrap-wide">
-<p><strong>Mark Jason Nastor</strong> · Freelance Shopify developer, Philippines</p>
-<p><a href="../../">Home</a> · <a href="../../case-studies/">Case studies</a> · <a href="../../#contact">Contact</a></p>
-<p class="cs-muted">© 2026 Mark Jason Nastor</p>
-</div></footer>
+<footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div><a class="wordmark" href="../../"><span><em>Hey!</em> JSON<span class="brand-dot">.</span></span></a>
+        <p>Mark Jason Nastor · Shopify developer in Dagupan City, Philippines.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="../../shopify-developer-philippines/">Philippines</a>
+        <a href="../../reviews/">Reviews</a>
+        <a href="https://www.linkedin.com/in/markjasonnastor-shopify" data-event="linkedin_click">LinkedIn</a>
+        <a href="../../insights/feed.xml">RSS</a>
+      </nav>
+    </div>
+  </footer>
+  <button class="chat-launch button" type="button" data-chat-open aria-haspopup="dialog" hidden>Ask Hey! JSON <span aria-hidden="true">↗</span></button>
+  <dialog class="site-chat" id="site-chat" aria-labelledby="chat-title" data-root="../../">
+    <header class="chat-header">
+      <div><h2 id="chat-title">Ask Hey! JSON</h2><p>Mark’s portfolio assistant</p></div>
+      <button class="chat-close" type="button" aria-label="Close chat" autofocus>×</button>
+    </header>
+    <div class="chat-log" role="log" aria-label="Chat messages">
+      <div class="chat-message chat-reply"><p>Hey! I’m Mark’s site assistant. What are you working on? You can tell me about your store or ask me a quick Shopify question.</p></div>
+    </div>
+    <div class="chat-tools">
+      <div class="chat-suggestions" aria-label="Suggested questions"></div>
+      <p class="chat-status" role="status"></p>
+      <form class="chat-form">
+        <label class="chat-label" for="chat-question">Your Shopify question</label>
+        <input id="chat-question" name="question" placeholder="Ask a question…" maxlength="350" autocomplete="off" required>
+        <button type="submit">Send</button>
+      </form>
+      <p class="chat-note">Questions about your Shopify project? <a href="../../contact/">Contact Mark</a></p>
+    </div>
+  </dialog>
 </body>
 </html>

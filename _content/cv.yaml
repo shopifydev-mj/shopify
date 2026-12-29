@@ -1,0 +1,165 @@
+# The web CV at /cv/. Edit here, then run `npm run build:site`.
+# The Design, SEO and Project management rows and the last summary sentence are not in the 2026 PDF yet.
+# Keep it in step with the PDF named below, which is what the download button serves.
+# In text fields, **bold** and [links](https://…) work.
+pdf: mark-jason-nastor-cv-2026.pdf
+download_name: Mark Jason Nastor CV - Shopify Developer.pdf
+title: Mark Jason Nastor CV
+meta_title: Mark Jason Nastor CV | Senior Shopify Developer
+description: "CV of Mark Jason Nastor, Senior Shopify Developer and Shopify Select Partner: experience, technical skills and selected Shopify work."
+
+roles: Senior Shopify Developer, Shopify Select Partner & CRO Specialist, AI Application Developer and SaaS Founder
+
+summary: >-
+  Senior Shopify Developer, Shopify Select Partner, and AI Application Developer with **10+ years** of web
+  development experience and **300+ Shopify stores** supported worldwide. Specializes in Shopify Plus, Conversion
+  Rate Optimization (CRO) and Site Speed Optimization, custom theme and app development, AI-assisted software
+  engineering, LLM integrations, and SaaS architecture. Creator of
+  [ShoptimizePro: CRO Roadmap](https://apps.shopify.com/shoptimize-pro), a publicly launched AI-powered Shopify
+  application. Experienced in transforming complex eCommerce and business requirements into scalable,
+  production-ready digital solutions. Also handles design, SEO, and project management, from first call to launch.
+
+achievements:
+  - "**Shopify Select Partner:** Maintained a **5.0 client rating** with 10+ years of web development experience and 300+ Shopify and Shopify Plus stores supported worldwide."
+  - "**AI SaaS Founder & Developer:** Created and launched ShoptimizePro: CRO Roadmap, an AI-powered Shopify application delivering conversion audits, prioritized recommendations, and actionable optimization reports."
+  - "**Shopify Industry Recognition:** Featured in the [Glood.AI Shopify Experts Directory](https://glood.ai/shopify-experts/mark-ecommerce-growth-strategist-web-designer-developer) and [ShopDigest](https://www.shopdigest.com/mark54), and listed as an official [SEOWILL Agency Partner](https://seowill.com/pages/partner/mark-nastor)."
+  - "**Global eCommerce Experience:** Delivered Shopify development, CRO, and performance optimization services for the international brands listed below."
+
+experience:
+  - role: Creator & Lead Developer
+    company: ShoptimizePro
+    dates: 2026 – Present
+    place: Shopify App & AI-Powered CRO Platform
+    points:
+      - Architected, developed, and launched ShoptimizePro, an AI-powered Shopify application for analyzing storefront conversion issues.
+      - Implemented AI-assisted audit workflows to generate structured CRO recommendations, prioritized action plans, and suggested copy improvements.
+      - Developed Shopify-integrated application features, reporting dashboards, audit history, and downloadable PDF reports.
+      - Led the full SaaS product lifecycle, including technical architecture, UI/UX, Shopify App Store deployment, and ongoing improvements.
+  - role: Senior Shopify Developer / Shopify Select Partner
+    company: Independent
+    dates: 2018 – Present
+    place: Remote · Concurrent international client and agency engagements
+    points:
+      - Delivered development, redesign, migration, CRO, performance optimization, and ongoing support across 300+ Shopify and Shopify Plus stores.
+      - Built reusable Online Store 2.0 sections, Liquid components, JSON templates, metafield-driven pages, cart drawers, predictive search, and responsive collection experiences.
+      - Developed conversion-focused features including sticky add-to-cart bars, variant selectors, subscriptions, bundles, quick-buy tools, product galleries, and trust-building UI.
+      - Managed the full delivery lifecycle, from discovery and architecture through development, integrations, QA, launch, troubleshooting, and ongoing optimization.
+  - role: Shopify Developer
+    company: S Software Ltd
+    dates: Aug 2023 – May 2025
+    place: United Kingdom · Remote
+    points:
+      - Developed and maintained custom Shopify themes for agency clients using Liquid, Online Store 2.0, HTML, CSS, and JavaScript.
+      - Converted Figma designs into responsive, production-ready pages and reusable Theme Editor sections, blocks, and templates.
+      - Resolved theme defects, app conflicts, responsive issues, checkout frontend problems, and performance bottlenecks while supporting QA, releases, and post-launch updates.
+  - role: Shopify Developer
+    company: Posh Peanut
+    dates: Jun 2020 – Dec 2023
+    place: California, USA · Remote
+    points:
+      - Supported ongoing Shopify development for a high-volume fashion and lifestyle brand.
+      - Built custom Liquid sections, campaign pages, product-page enhancements, collection templates, and responsive storefront components.
+      - Supported product launches and merchandising updates by creating reusable Theme Editor components for recurring campaigns and content changes.
+  - role: Shopify Developer / Consultant
+    company: I Am Enough LLC
+    dates: Nov 2019 – Jun 2020
+    place: Las Vegas, USA · Remote
+    points:
+      - Consulted on Shopify theme customization, product-page improvements, app setup, merchandising, and e-commerce UX.
+      - Implemented Liquid, CSS, and JavaScript updates and supported store maintenance, bug fixes, responsiveness, and post-launch improvements.
+
+skills:
+  - name: Shopify development
+    text: Shopify Liquid, custom themes, Online Store 2.0, JSON templates, sections and blocks, snippets, metafields, metaobjects, dynamic sources, product and collection templates, AJAX cart, predictive search, Shopify CLI, Theme Check
+  - name: Shopify Plus & commerce
+    text: Shopify Plus, Checkout Extensibility, Shopify Functions, Flow, Launchpad, Shopify Scripts legacy, B2B, Markets, checkout optimization, subscriptions, bundles, and merchandising workflows
+  - name: AI & LLM engineering
+    text: AI-assisted application development, prompt engineering, LLM API integration, structured JSON outputs, AI-powered analysis and recommendations, workflow automation, AI-assisted coding, model evaluation, and token-cost optimization
+  - name: Shopify app & integrations
+    text: Shopify app product development, Admin API, Storefront API, GraphQL, REST, webhooks, third-party APIs, ERP/CRM/fulfillment integrations, Zapier, and Node.js middleware workflows
+  - name: Frontend engineering
+    text: HTML5, CSS3, Sass, JavaScript ES6+, TypeScript, Alpine.js, Tailwind CSS, jQuery, responsive UI, mobile-first development, cross-browser testing, and accessibility-aware implementation
+  - name: Performance & CRO
+    text: Core Web Vitals, Lighthouse, PageSpeed Insights, GTmetrix, app audits, lazy loading, image and JavaScript optimization, technical SEO, UX audits, product-page optimization, and funnel reviews
+  - name: Design
+    text: Graphic design, website mockups, custom visual designs, and responsive layouts, using Figma and Adobe
+  - name: SEO
+    text: Technical SEO, migration planning, URL mapping, and redirects
+  - name: Project management
+    text: Discovery, scoping, development task planning, QA, launch, and post-launch support, using Trello and Asana
+  - name: Workflow
+    text: Git, GitHub, VS Code, and collaborative QA workflows
+
+# case_study links to our own page; url links to the live store. Leave both out for no link.
+work:
+  - name: ShoptimizePro
+    url: https://apps.shopify.com/shoptimize-pro
+    text: Creator and lead developer of a public Shopify app for AI-powered CRO audits, prioritized roadmaps, suggested copy, PDF reporting, and developer-ready implementation guidance.
+  - name: Pippets
+    url: https://pippets.au/
+    text: Built a conversion-focused Shopify storefront for a premium pet brand with custom UX/UI, subscription flow, product education, mobile-first design, and performance optimization.
+  - name: Autrefois Clothing
+    url: https://www.autrefoisclo.com/
+    text: Developed a custom streetwear storefront with branded UI, dynamic product grids, advanced filtering, animations, and Klaviyo integration.
+  - name: Honeyskin
+    url: https://honeyskin.com/
+    text: Developed a custom skincare storefront with product storytelling, frequently-bought-together bundles, subscription functionality, and performance optimization.
+  - name: Body Good Studio
+    text: Delivered a wellness storefront with educational content, product bundling, subscription logic, and mobile-first UX.
+  - name: Stojo
+    text: Created a sustainable-lifestyle storefront experience focused on storytelling, product education, mobile usability, and faster load times.
+  - name: OFFSET YoYo
+    url: https://offsetyoyo.com/
+    text: Global yo-yo storefront with multilingual shopping, product discovery, quick-add merchandising, educational content, and tutorials.
+  - name: Malani Perfumes
+    case_study: malani-perfumes
+    text: Shopify storefront project for a fragrance brand with B2B and B2C setup.
+  - name: VIA Artists
+    case_study: via-artists
+    text: Artist-led fashion and accessories storefront with a large catalog, collaboration-based navigation, and multi-currency shopping.
+  - name: Padel & Co. Retreats
+    url: https://padelcoretreats.com/
+    text: Booking-focused Shopify experience for premium padel retreats, destination discovery, schedules, pricing, and lead capture.
+  - name: Lil Cactus
+    url: https://www.lilcactus.com/
+    text: Children’s apparel storefront with extensive seasonal collections, promotional merchandising, cart incentives, and customer reviews.
+  - name: Cowboy Kenny Coffee
+    case_study: cowboy-kenny-coffee
+    text: Coffee storefront supporting product formats, subscriptions, local pickup, promotions, and brand-led product education.
+  - name: Gordon Thread Painting
+    case_study: gordon-thread-painting
+    text: Handcrafted thread-art and personalized-gift storefront with collection-led merchandising and customization pathways.
+  - name: DNA Packaging
+    case_study: dna-packaging
+    text: Developed website mockups, custom visual designs, and responsive layouts to deliver a consistent, user-friendly storefront experience.
+  - name: ROAM Socks
+    case_study: roam-socks
+    text: Provided ongoing website maintenance, technical support, performance monitoring, speed optimization, responsive design improvements, and troubleshooting.
+  - name: JUNO Tenders
+    case_study: juno-tenders
+    text: Managed website maintenance, technical support, performance optimization, a custom “Build your boat” function, bug fixes, and development task planning.
+  - name: Fiesta Furnishings
+    case_study: fiesta-furnishings
+    text: Led the website redesign and eCommerce migration to Shopify, including CRO improvements, technical SEO, and pre-launch speed optimization.
+
+earlier:
+  - role: Senior Web Developer
+    company: TMDC IT Solutions
+    dates: Mar 2019 – Dec 2019
+    text: Developed responsive websites, custom frontend/backend solutions, and CMS platforms.
+  - role: Web Application Developer
+    company: Primo Collab
+    dates: Apr 2018 – Dec 2018
+    text: Built responsive web applications and supported debugging, improvements, and project delivery.
+  - role: Senior Backend Developer
+    company: iPhiTech IT and Digital Solutions
+    dates: Jan 2018 – May 2018
+    text: Developed database-driven systems, backend functionality, APIs, and administrative tools.
+  - role: Software Developer
+    company: Medisource Healthcare Solutions
+    dates: Dec 2016 – Mar 2018
+    text: Maintained healthcare software features, backend logic, databases, testing, and system reliability.
+  - role: Software Developer
+    company: Geeksnest Inc.
+    dates: Nov 2016 – Dec 2016
+    text: Supported website and web application development, testing, debugging, and implementation.

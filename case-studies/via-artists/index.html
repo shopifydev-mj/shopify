@@ -1,43 +1,53 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#08090a">
-<meta name="color-scheme" content="dark">
-<title>Shopify Collection Filters Case Study | VIA Artists</title>
-<meta name="description" content="How VIA Artists makes a large fashion catalog browsable on Shopify: shop by 35 artists or 19 characters, nine filters, and garment measurements by size.">
-<meta name="author" content="Mark Jason Nastor">
-<meta name="robots" content="max-image-preview:large">
-<link rel="canonical" href="https://shopifydev-mj.github.io/shopify/case-studies/via-artists/">
-<meta property="og:site_name" content="Mark Jason Nastor">
-<meta property="og:title" content="Shopify Collection Filters Case Study | VIA Artists">
-<meta property="og:description" content="How VIA Artists makes a large fashion catalog browsable on Shopify: shop by 35 artists or 19 characters, nine filters, and garment measurements by size.">
-<meta property="og:type" content="article">
-<meta property="og:url" content="https://shopifydev-mj.github.io/shopify/case-studies/via-artists/">
-<meta property="og:image" content="https://shopifydev-mj.github.io/shopify/images/case-studies/via-artists-og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="VIA Artists homepage on Shopify, selling artist-collaboration clothing, bags and accessories">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="../../images/jason_logo.png">
-<link rel="preload" href="../../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../../fonts/playfair-display-bold-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../css/case-study.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://shopifydev-mj.github.io/shopify/case-studies/via-artists/#article","headline":"A fashion store you can browse by 35 artists","name":"Shopify Collection Filters Case Study | VIA Artists","description":"How VIA Artists makes a large fashion catalog browsable on Shopify: shop by 35 artists or 19 characters, nine filters, and garment measurements by size.","url":"https://shopifydev-mj.github.io/shopify/case-studies/via-artists/","mainEntityOfPage":"https://shopifydev-mj.github.io/shopify/case-studies/via-artists/","datePublished":"2026-12-17","dateModified":"2026-12-17","inLanguage":"en","isPartOf":{"@type":"CollectionPage","@id":"https://shopifydev-mj.github.io/shopify/case-studies/#page","name":"Shopify case studies","url":"https://shopifydev-mj.github.io/shopify/case-studies/"},"image":[{"@type":"ImageObject","url":"https://shopifydev-mj.github.io/shopify/images/case-studies/via-artists-og.jpg","width":1200,"height":630},{"@type":"ImageObject","url":"https://shopifydev-mj.github.io/shopify/images/case-studies/via-artists-1600.webp","width":1600,"height":792,"caption":"VIA Artists homepage on Shopify, selling artist-collaboration clothing, bags and accessories"}],"author":{"@type":"Person","@id":"https://shopifydev-mj.github.io/shopify/#person","name":"Mark Jason Nastor","jobTitle":"Freelance Shopify developer","url":"https://shopifydev-mj.github.io/shopify/","image":"https://shopifydev-mj.github.io/shopify/images/jason-portrait.jpg","sameAs":["https://www.linkedin.com/in/markjasonnastor-shopify","https://www.shopify.com/partners/directory/partner/mark54"]},"publisher":{"@id":"https://shopifydev-mj.github.io/shopify/#person"},"about":{"@type":"Organization","name":"VIA Artists","url":"https://viaartists.com/"},"mentions":{"@type":"SoftwareApplication","name":"Shopify","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://www.shopify.com/"},"keywords":"CRO, Theme architecture, Collection filtering, Product discovery, Multi-currency setup, Conversion rate optimization"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://shopifydev-mj.github.io/shopify/"},{"@type":"ListItem","position":2,"name":"Case studies","item":"https://shopifydev-mj.github.io/shopify/case-studies/"},{"@type":"ListItem","position":3,"name":"VIA Artists","item":"https://shopifydev-mj.github.io/shopify/case-studies/via-artists/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I add custom filters to a Shopify collection?","acceptedAnswer":{"@type":"Answer","text":"Store the value, such as the artist, in a product metafield. Shopify’s free Search & Discovery app can then use it as a filter. For unusual layouts, like these panels, the theme needs custom code."}},{"@type":"Question","name":"How many filters should a collection have?","acceptedAnswer":{"@type":"Answer","text":"As many as customers really use to decide, with the important ones first. Long lists should open separately so they don’t bury the others."}},{"@type":"Question","name":"How do I help customers choose a size online?","acceptedAnswer":{"@type":"Answer","text":"List the garment’s measurements in centimetres and inches, and tell people to compare them with something they already wear."}}]}]}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090a">
+  <title>Shopify Collection Filters Case Study | VIA Artists</title>
+  <meta name="description" content="How VIA Artists makes a large fashion catalog browsable on Shopify: shop by 35 artists or 19 characters, nine filters, and garment measurements by size.">
+  <meta name="author" content="Mark Jason Nastor">
+  <meta name="robots" content="max-image-preview:large">
+  <link rel="canonical" href="https://shopifydev-mj.github.io/shopify/case-studies/via-artists/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Hey! JSON">
+  <meta property="og:title" content="Shopify Collection Filters Case Study | VIA Artists">
+  <meta property="og:description" content="How VIA Artists makes a large fashion catalog browsable on Shopify: shop by 35 artists or 19 characters, nine filters, and garment measurements by size.">
+  <meta property="og:url" content="https://shopifydev-mj.github.io/shopify/case-studies/via-artists/">
+  <meta property="og:image" content="https://shopifydev-mj.github.io/shopify/images/case-studies/via-artists-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="VIA Artists homepage on Shopify, selling artist-collaboration clothing, bags and accessories">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../images/jason_logo.png">
+  <link rel="apple-touch-icon" href="../../images/jason_logo.png">
+  <link rel="alternate" type="application/rss+xml" title="Shopify Insights by Mark Jason Nastor" href="../../insights/feed.xml">
+  <link rel="stylesheet" href="../../css/portfolio.css">
+  <link rel="stylesheet" href="../../css/case-study.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://shopifydev-mj.github.io/shopify/case-studies/via-artists/#article","headline":"A fashion store you can browse by 35 artists","name":"Shopify Collection Filters Case Study | VIA Artists","description":"How VIA Artists makes a large fashion catalog browsable on Shopify: shop by 35 artists or 19 characters, nine filters, and garment measurements by size.","url":"https://shopifydev-mj.github.io/shopify/case-studies/via-artists/","mainEntityOfPage":"https://shopifydev-mj.github.io/shopify/case-studies/via-artists/","datePublished":"2026-12-17","dateModified":"2026-12-17","inLanguage":"en","isPartOf":{"@type":"CollectionPage","@id":"https://shopifydev-mj.github.io/shopify/case-studies/#page","name":"Shopify case studies","url":"https://shopifydev-mj.github.io/shopify/case-studies/"},"image":[{"@type":"ImageObject","url":"https://shopifydev-mj.github.io/shopify/images/case-studies/via-artists-og.jpg","width":1200,"height":630},{"@type":"ImageObject","url":"https://shopifydev-mj.github.io/shopify/images/case-studies/via-artists-1600.webp","width":1600,"height":792,"caption":"VIA Artists homepage on Shopify, selling artist-collaboration clothing, bags and accessories"}],"author":{"@type":"Person","@id":"https://shopifydev-mj.github.io/shopify/#person","name":"Mark Jason Nastor","jobTitle":"Independent Shopify developer","url":"https://shopifydev-mj.github.io/shopify/about/","image":"https://shopifydev-mj.github.io/shopify/images/jason-portrait.jpg","sameAs":["https://www.shopify.com/partners/directory/partner/mark54","https://www.linkedin.com/in/markjasonnastor-shopify"]},"publisher":{"@id":"https://shopifydev-mj.github.io/shopify/#person"},"about":{"@type":"Organization","name":"VIA Artists","url":"https://viaartists.com/"},"mentions":{"@type":"SoftwareApplication","name":"Shopify","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://www.shopify.com/"},"keywords":"CRO, Theme architecture, Collection filtering, Product discovery, Multi-currency setup, Conversion rate optimization"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://shopifydev-mj.github.io/shopify/"},{"@type":"ListItem","position":2,"name":"Case studies","item":"https://shopifydev-mj.github.io/shopify/case-studies/"},{"@type":"ListItem","position":3,"name":"VIA Artists","item":"https://shopifydev-mj.github.io/shopify/case-studies/via-artists/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I add custom filters to a Shopify collection?","acceptedAnswer":{"@type":"Answer","text":"Store the value, such as the artist, in a product metafield. Shopify’s free Search & Discovery app can then use it as a filter. For unusual layouts, like these panels, the theme needs custom code."}},{"@type":"Question","name":"How many filters should a collection have?","acceptedAnswer":{"@type":"Answer","text":"As many as customers really use to decide, with the important ones first. Long lists should open separately so they don’t bury the others."}},{"@type":"Question","name":"How do I help customers choose a size online?","acceptedAnswer":{"@type":"Answer","text":"List the garment’s measurements in centimetres and inches, and tell people to compare them with something they already wear."}}]}]}</script>
+  <script src="../../js/portfolio.js" defer></script>
 </head>
 <body>
-<a class="cs-skip" href="#main">Skip to content</a>
-<header class="cs-header"><nav class="cs-nav">
-<a class="cs-logo" href="../../" aria-label="Mark Jason Nastor, home"><img src="../../images/jason_logo.png" alt="" width="32" height="32"><span>Mark Jason</span></a>
-<ul class="cs-links">
-<li><a href="../../#reviews">Reviews</a></li>
-<li><a href="../../#projects">Selected Work</a></li>
-<li><a href="../../case-studies/" aria-current="page">Case Studies</a></li>
-<li><a href="../../#contact">Contact</a></li>
-</ul>
-<a class="cs-btn cs-btn-sm" href="../../#contact">Book a free call</a>
-</nav></header>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap site-nav" aria-label="Main">
+      <a class="wordmark" href="../../" aria-label="Hey! JSON by Mark Jason Nastor, home"><img src="../../images/jason_logo.png" alt="" width="26" height="26"> <span><em>Hey!</em> JSON<span class="brand-dot">.</span></span></a>
+      <ul class="desktop-links"><li><a href="../../case-studies/" class="current-section">Work</a></li>
+<li><a href="../../services/">Services</a></li>
+<li><a href="../../insights/">Insights</a></li>
+<li><a href="../../about/">About</a></li>
+<li><a href="../../contact/">Contact</a></li></ul>
+      <details class="mobile-menu">
+        <summary>Menu</summary>
+        <ul><li><a href="../../case-studies/" class="current-section">Work</a></li>
+<li><a href="../../services/">Services</a></li>
+<li><a href="../../insights/">Insights</a></li>
+<li><a href="../../about/">About</a></li>
+<li><a href="../../contact/">Contact</a></li></ul>
+      </details>
+      <a class="button button-small header-cta" href="../../contact/#book" data-event="booking_cta_click">Book a call <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
 <main id="main" class="cs-article">
 <div class="cs-wrap">
 <nav class="cs-crumbs" aria-label="Breadcrumb"><a href="../../">Home</a><span>/</span><a href="../../case-studies/">Case studies</a><span>/</span><span aria-current="page">VIA Artists</span></nav>
@@ -45,7 +55,7 @@
 <h1>A fashion store you can browse by <em class="cs-acc">35 artists</em></h1>
 <div class="cs-byline">
 <img src="../../images/jason-avatar.jpg" alt="" width="44" height="44">
-<p><a href="../../" class="cs-byline-name">Mark Jason Nastor</a>, freelance Shopify developer<br>
+<p><a href="../../about/" class="cs-byline-name">Mark Jason Nastor</a>, freelance Shopify developer<br>
 <span>Project: 2026 · Updated <time datetime="2026-12-17">17 December 2026</time> · <a href="https://viaartists.com/" rel="noopener" target="_blank">viaartists.com ↗</a></span></p>
 </div>
 <div class="cs-lead"><p>VIA Artists sells clothing and accessories made with Japanese and international artists, online and from stores in Sydney and Melbourne. In 2026 I worked on their Shopify theme’s architecture and the features that help people find things: navigation by artist and character, collection filters, a photo switcher and garment measurements.</p>
@@ -176,23 +186,52 @@
 <section class="cs-sec" id="where-these-figures-come-from"><h2>Where these figures come from</h2>
 <p>Products, filters, artists and measurements were read from the public store at viaartists.com on 17 December 2026.</p>
 </section>
+
 <aside class="cs-author" aria-label="About the developer">
 <img src="../../images/jason-avatar.jpg" alt="Mark Jason Nastor" width="64" height="64" loading="lazy">
 <div><p class="cs-author-name">Mark Jason Nastor</p>
 <p>Freelance Shopify developer in the Philippines. I design, build and maintain Shopify stores, working directly with the store owner.</p>
-<a class="cs-btn" href="../../#contact">Book a free call</a></div>
+<a class="button" href="../../contact/#book" data-event="booking_cta_click">Book a call</a></div>
 </aside>
 </div>
 <nav class="cs-related cs-wrap-wide" aria-label="More case studies"><p class="cs-muted">More case studies</p><div class="cs-related-grid">
-<a href="../../case-studies/malani-perfumes/"><span class="cs-related-name">Malani Perfumes</span><span>668 fragrances from 111 brands in one Shopify store, for shoppers and for wholesale buyers.</span></a>
-<a href="../../case-studies/dna-packaging/"><span class="cs-related-name">DNA Packaging</span><span>A store for 190 fittings that look almost the same, told apart by photos, measured drawings and specs.</span></a>
-<a href="../../case-studies/bubble-hub/"><span class="cs-related-name">Bubble Hub</span><span>143 pool and spa products, a menu that starts with the customer’s problem, and delivery times for each island.</span></a>
+<a href="../../case-studies/malani-perfumes/" data-event="case_study_click" data-content-id="malani-perfumes"><span class="cs-related-name">Malani Perfumes</span><span>668 fragrances from 111 brands in one Shopify store, for shoppers and for wholesale buyers.</span></a>
+<a href="../../case-studies/dna-packaging/" data-event="case_study_click" data-content-id="dna-packaging"><span class="cs-related-name">DNA Packaging</span><span>A store for 190 fittings that look almost the same, told apart by photos, measured drawings and specs.</span></a>
+<a href="../../case-studies/bubble-hub/" data-event="case_study_click" data-content-id="bubble-hub"><span class="cs-related-name">Bubble Hub</span><span>143 pool and spa products, a menu that starts with the customer’s problem, and delivery times for each island.</span></a>
 </div></nav>
 </main>
-<footer class="cs-footer"><div class="cs-wrap-wide">
-<p><strong>Mark Jason Nastor</strong> · Freelance Shopify developer, Philippines</p>
-<p><a href="../../">Home</a> · <a href="../../case-studies/">Case studies</a> · <a href="../../#contact">Contact</a></p>
-<p class="cs-muted">© 2026 Mark Jason Nastor</p>
-</div></footer>
+<footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div><a class="wordmark" href="../../"><span><em>Hey!</em> JSON<span class="brand-dot">.</span></span></a>
+        <p>Mark Jason Nastor · Shopify developer in Dagupan City, Philippines.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="../../shopify-developer-philippines/">Philippines</a>
+        <a href="../../reviews/">Reviews</a>
+        <a href="https://www.linkedin.com/in/markjasonnastor-shopify" data-event="linkedin_click">LinkedIn</a>
+        <a href="../../insights/feed.xml">RSS</a>
+      </nav>
+    </div>
+  </footer>
+  <button class="chat-launch button" type="button" data-chat-open aria-haspopup="dialog" hidden>Ask Hey! JSON <span aria-hidden="true">↗</span></button>
+  <dialog class="site-chat" id="site-chat" aria-labelledby="chat-title" data-root="../../">
+    <header class="chat-header">
+      <div><h2 id="chat-title">Ask Hey! JSON</h2><p>Mark’s portfolio assistant</p></div>
+      <button class="chat-close" type="button" aria-label="Close chat" autofocus>×</button>
+    </header>
+    <div class="chat-log" role="log" aria-label="Chat messages">
+      <div class="chat-message chat-reply"><p>Hey! I’m Mark’s site assistant. What are you working on? You can tell me about your store or ask me a quick Shopify question.</p></div>
+    </div>
+    <div class="chat-tools">
+      <div class="chat-suggestions" aria-label="Suggested questions"></div>
+      <p class="chat-status" role="status"></p>
+      <form class="chat-form">
+        <label class="chat-label" for="chat-question">Your Shopify question</label>
+        <input id="chat-question" name="question" placeholder="Ask a question…" maxlength="350" autocomplete="off" required>
+        <button type="submit">Send</button>
+      </form>
+      <p class="chat-note">Questions about your Shopify project? <a href="../../contact/">Contact Mark</a></p>
+    </div>
+  </dialog>
 </body>
 </html>

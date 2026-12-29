@@ -1,35 +1,24 @@
 // Builds the case study pages from Markdown.
 //   Source:  _content/case-studies/*.md  (underscore folder: GitHub Pages never publishes it)
 //   Output:  case-studies/index.html, case-studies/<slug>/index.html,
-//            images/case-studies/*, sitemap.xml, robots.txt
+//            images/case-studies/*
 // Run: npm run build:case-studies
-// When heyjson.com is live, change SITE below (or set SITE_URL) and rebuild.
+// To switch domains, set SITE_URL and run npm run build.
 
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
-import { fileURLToPath } from 'node:url';
 import { marked } from 'marked';
 import YAML from 'yaml';
 import sharp from 'sharp';
+import { ROOT, SITE, pageHead, pageFoot, person } from './site-layout.mjs';
 
 // --drafts: also build drafts (marked noindex, left out of the sitemap) to preview them locally. Never commit that output.
 const DRAFTS = process.argv.includes('--drafts');
-const SITE = (process.env.SITE_URL || 'https://shopifydev-mj.github.io/shopify').replace(/\/$/, '');
-const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const SRC = join(ROOT, '_content/case-studies');
 const OUT = join(ROOT, 'case-studies');
 const IMG_OUT = join(ROOT, 'images/case-studies');
 
-const AUTHOR = {
-  name: 'Mark Jason Nastor',
-  role: 'Freelance Shopify developer',
-  url: `${SITE}/`,
-  image: `${SITE}/images/jason-portrait.jpg`,
-  sameAs: [
-    'https://www.linkedin.com/in/markjasonnastor-shopify',
-    'https://www.shopify.com/partners/directory/partner/mark54',
-  ],
-};
+const AUTHOR = { ...person, role: 'Independent Shopify developer' };
 
 /* ---------- helpers ---------- */
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -131,52 +120,20 @@ const figures = (html, study, root) => html
   .replace(/<table>/g, '<div class="cs-table"><table>').replace(/<\/table>/g, '</table></div>');
 
 /* ---------- shared chrome ---------- */
-const head = ({ title, description, canonical, root, ogImage, ogAlt = '', ogType = 'website', jsonld, noindex }) => `<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#08090a">
-<meta name="color-scheme" content="dark">
-<title>${esc(title)}</title>
-<meta name="description" content="${esc(description)}">
-<meta name="author" content="${AUTHOR.name}">
-<meta name="robots" content="${noindex ? 'noindex' : 'max-image-preview:large'}">
-<link rel="canonical" href="${canonical}">
-<meta property="og:site_name" content="${AUTHOR.name}">
-<meta property="og:title" content="${esc(title)}">
-<meta property="og:description" content="${esc(description)}">
-<meta property="og:type" content="${ogType}">
-<meta property="og:url" content="${canonical}">
-${ogImage ? `<meta property="og:image" content="${ogImage}">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="${esc(ogAlt)}">\n<meta name="twitter:card" content="summary_large_image">` : ''}
-<link rel="icon" type="image/png" href="${root}images/jason_logo.png">
-<link rel="preload" href="${root}fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="${root}fonts/playfair-display-bold-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${root}css/case-study.css">
-<script type="application/ld+json">${JSON.stringify(jsonld)}</script>
-</head>
-<body>
-<a class="cs-skip" href="#main">Skip to content</a>
-<header class="cs-header"><nav class="cs-nav">
-<a class="cs-logo" href="${root}" aria-label="${AUTHOR.name}, home"><img src="${root}images/jason_logo.png" alt="" width="32" height="32"><span>Mark Jason</span></a>
-<ul class="cs-links">
-<li><a href="${root}#reviews">Reviews</a></li>
-<li><a href="${root}#projects">Selected Work</a></li>
-<li><a href="${root}case-studies/" aria-current="page">Case Studies</a></li>
-<li><a href="${root}#contact">Contact</a></li>
-</ul>
-<a class="cs-btn cs-btn-sm" href="${root}#contact">Book a free call</a>
-</nav></header>
-`;
+const head = ({ title, description, canonical, root, ogImage, ogAlt, ogType, jsonld, noindex }) => pageHead({
+  title, description, url: canonical, root, active: 'work', graph: jsonld['@graph'],
+  image: ogImage?.slice(SITE.length + 1), imageAlt: ogAlt, article: ogType === 'article', noindex,
+  extraHead: `<link rel="stylesheet" href="${root}css/case-study.css">`
+});
 
-const foot = (root) => `<footer class="cs-footer"><div class="cs-wrap-wide">
-<p><strong>${AUTHOR.name}</strong> · Freelance Shopify developer, Philippines</p>
-<p><a href="${root}">Home</a> · <a href="${root}case-studies/">Case studies</a> · <a href="${root}#contact">Contact</a></p>
-<p class="cs-muted">© ${new Date().getFullYear()} ${AUTHOR.name}</p>
-</div></footer>
-</body>
-</html>
-`;
+const guides = {
+  'juno-tenders': ['shopify-product-configurator-app-vs-custom', 'Shopify product configurator app or custom code?'],
+  'gordon-thread-painting': ['shopify-product-configurator-app-vs-custom', 'Shopify product configurator app or custom code?'],
+  'fiesta-furnishings': ['woocommerce-to-shopify-seo-checklist', 'WooCommerce to Shopify migration SEO checklist'],
+  'yin-yang-superfoods': ['woocommerce-to-shopify-seo-checklist', 'WooCommerce to Shopify migration SEO checklist'],
+  'malani-perfumes': ['shopify-wholesale-and-retail-one-store', 'When to run Shopify wholesale and retail in one store'],
+  'roam-socks': ['shopify-mobile-speed-audit', 'A repeatable Shopify mobile speed audit']
+};
 
 const accent = (h1, part) => {
   const safe = esc(plain(h1));
@@ -241,7 +198,7 @@ function studyPage(s, all) {
 <h1>${accent(s.h1, s.accent)}</h1>
 <div class="cs-byline">
 <img src="${root}images/jason-avatar.jpg" alt="" width="44" height="44">
-<p><a href="${root}" class="cs-byline-name">${AUTHOR.name}</a>, freelance Shopify developer<br>
+<p><a href="${root}about/" class="cs-byline-name">${AUTHOR.name}</a>, freelance Shopify developer<br>
 <span>${s.year ? `Project: ${esc(String(s.year))} · ` : ''}Updated <time datetime="${s.updated || s.published}">${fmtDate(s.updated || s.published)}</time>${s.url ? ` · <a href="${esc(s.url)}" rel="noopener" target="_blank">${esc(host(s.url))} ↗</a>` : ''}</span></p>
 </div>
 <div class="cs-lead">${md(s.lead)}</div>
@@ -255,18 +212,19 @@ ${s.year ? `<div><dt>Year</dt><dd>${esc(String(s.year))}</dd></div>` : ''}
 ${img ? `<figure class="cs-hero"><img src="${root}images/case-studies/${img[1600].name}" srcset="${root}images/case-studies/${img[800].name} ${img[800].width}w, ${root}images/case-studies/${img[1600].name} ${img[1600].width}w" sizes="(min-width: 1120px) 1040px, 100vw" width="${img[1600].width}" height="${img[1600].height}" alt="${esc(s.image_alt || '')}" fetchpriority="high">${s.image_caption ? `<figcaption>${esc(plain(s.image_caption))}</figcaption>` : ''}</figure>` : ''}
 <div class="cs-wrap cs-body">
 ${sectionsHtml}
+${guides[s.slug] ? `<p class="cs-guide"><a href="${root}insights/${guides[s.slug][0]}/">Read the guide: ${esc(guides[s.slug][1])}</a></p>` : ''}
 <aside class="cs-author" aria-label="About the developer">
 <img src="${root}images/jason-avatar.jpg" alt="${AUTHOR.name}" width="64" height="64" loading="lazy">
 <div><p class="cs-author-name">${AUTHOR.name}</p>
 <p>Freelance Shopify developer in the Philippines. I design, build and maintain Shopify stores, working directly with the store owner.</p>
-<a class="cs-btn" href="${root}#contact">Book a free call</a></div>
+<a class="button" href="${root}contact/#book" data-event="booking_cta_click">Book a call</a></div>
 </aside>
 </div>
 ${related.length ? `<nav class="cs-related cs-wrap-wide" aria-label="More case studies"><p class="cs-muted">More case studies</p><div class="cs-related-grid">
-${related.map((o) => `<a href="${root}case-studies/${o.slug}/"><span class="cs-related-name">${esc(o.client)}</span><span>${esc(plain(o.card_line))}</span></a>`).join('\n')}
+${related.map((o) => `<a href="${root}case-studies/${o.slug}/" data-event="case_study_click" data-content-id="${o.slug}"><span class="cs-related-name">${esc(o.client)}</span><span>${esc(plain(o.card_line))}</span></a>`).join('\n')}
 </div></nav>` : ''}
 </main>
-` + foot(root);
+` + pageFoot(root);
 }
 
 /* ---------- listing page ---------- */
@@ -290,7 +248,7 @@ function listingPage(all) {
       ] },
     ],
   };
-  const card = (s) => `<li class="cs-card" data-cat="${slugify(s.category)}"><a href="${s.slug}/">
+  const card = (s) => `<li class="cs-card" data-cat="${slugify(s.category)}"><a href="${s.slug}/" data-event="case_study_click" data-content-id="${s.slug}">
 <div class="cs-card-img">${s.img ? `<img src="${root}images/case-studies/${s.img[800].name}" width="${s.img[800].width}" height="${s.img[800].height}" alt="${esc(s.image_alt || '')}" loading="lazy">` : ''}</div>
 <p class="cs-card-cat">${esc(s.category)}</p>
 <h2>${esc(s.client)}</h2>
@@ -304,7 +262,7 @@ function listingPage(all) {
 <nav class="cs-crumbs" aria-label="Breadcrumb"><a href="${root}">Home</a><span>/</span><span aria-current="page">Case studies</span></nav>
 <h1>Shopify case studies, <em class="cs-acc">start to finish.</em></h1>
 <p class="cs-list-intro">Stores I’ve built, redesigned and looked after as a freelance Shopify developer. Each one covers the problem, what I did, and what I’d improve next.</p>
-<div class="cs-tabs" role="group" aria-label="Filter by type of work">
+<div class="cs-tabs" role="group" aria-label="Filter by type of work" hidden>
 <button type="button" data-filter="all" aria-pressed="true">All <span>${all.length}</span></button>
 ${cats.map((c) => `<button type="button" data-filter="${slugify(c)}" aria-pressed="false">${esc(c)} <span>${all.filter((s) => s.category === c).length}</span></button>`).join('\n')}
 </div>
@@ -314,6 +272,7 @@ ${all.map(card).join('\n')}
 </div>
 </main>
 <script>
+document.querySelector('.cs-tabs').hidden = false;
 document.querySelectorAll('.cs-tabs button').forEach(function (b) {
   b.addEventListener('click', function () {
     var f = b.getAttribute('data-filter');
@@ -322,7 +281,7 @@ document.querySelectorAll('.cs-tabs button').forEach(function (b) {
   });
 });
 </script>
-` + foot(root);
+` + pageFoot(root);
 }
 
 /* ---------- build ---------- */
@@ -344,28 +303,5 @@ for (const s of studies) {
 writeFileSync(join(OUT, 'index.html'), listingPage(studies));
 console.log('✓ case-studies/ (listing)');
 
-// Keep the "See all N case studies" buttons on the homepage in step
-const home = join(ROOT, 'index.html');
-const published = studies.filter((s) => s.status === 'published').length;
-writeFileSync(home, readFileSync(home, 'utf8').replace(/(<span data-cs-count>)\d+/g, `$1${published}`));
-
-const today = new Date().toLocaleDateString('en-CA'); // local YYYY-MM-DD
-const urls = [
-  { loc: `${SITE}/`, lastmod: today },
-  { loc: `${SITE}/case-studies/`, lastmod: today },
-  ...studies.filter((s) => s.status === 'published').map((s) => ({ loc: `${SITE}/case-studies/${s.slug}/`, lastmod: s.updated || s.published })),
-];
-writeFileSync(join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod></url>`).join('\n')}
-</urlset>
-`);
-writeFileSync(join(ROOT, 'robots.txt'), `# Search engines and AI assistants are welcome.
-User-agent: *
-Allow: /
-
-Sitemap: ${SITE}/sitemap.xml
-`);
-console.log(`✓ sitemap.xml (${urls.length} URLs), robots.txt`);
 const drafts = files.length - studies.length;
 if (drafts) console.log(`  (${drafts} draft${drafts > 1 ? 's' : ''} skipped)`);
