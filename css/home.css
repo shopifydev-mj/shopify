@@ -18,13 +18,15 @@
 }
 .hero-word-window { display: block; overflow: clip; padding-inline: .06em; margin-inline: -.06em; }
 .hero-word { display: block; }
-.hero-letter-o { position: relative; display: inline-block; }
+/* The photo sits behind the O and is a little larger than its opening, so the letter trims the edge. */
+.hero-letter-o { position: relative; display: inline-block; isolation: isolate; }
 .hero-portrait {
   position: absolute;
+  z-index: -1;
   top: .447em;
   left: calc(50% + .0325em);
-  width: .33em;
-  height: .43em;
+  width: .39em;
+  height: .49em;
   border-radius: 50%;
   overflow: hidden;
   transform: translate(-50%, -50%);
@@ -33,8 +35,8 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transform: scale(1.65);
-  transform-origin: 53% 11%;
+  transform: scale(1.45);
+  transform-origin: 58% 0;
 }
 .hero-hey {
   position: absolute;
