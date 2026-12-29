@@ -43,14 +43,14 @@ const problems = [
 ];
 export const problemPicker = () => `<section class="wrap section" id="problem" aria-labelledby="problem-heading">
   <form class="picker" autocomplete="off">
-    <fieldset>
-      <legend><h2 id="problem-heading">What’s slowing your store <em>down?</em></h2></legend>
+    <div class="picker-group" role="radiogroup" aria-labelledby="problem-heading">
+      <h2 id="problem-heading">What’s slowing your store <em>down?</em></h2>
       <div class="picker-options">${problems.map(([id, label], i) => `
-        <label><input type="radio" name="problem" value="${id}"${i ? '' : ' checked'}><span>${label}</span></label>`).join('')}
+        <label style="--i:${i + 1}"><input type="radio" name="problem" value="${id}"><span>${label}</span></label>`).join('')}
       </div>
-    </fieldset>
-    <div class="picker-answers">${problems.map(([id, , service, plan, checks, study, client, line]) => `
-      <div class="picker-answer" data-answer="${id}">
+    </div>
+    <div class="picker-answers">${problems.map(([id, , service, plan, checks, study, client, line], i) => `
+      <div class="picker-answer" data-answer="${id}" style="--i:${i + 1}">
         <div>
           <h3>${plan}</h3>
           <ul>${checks.map(check => `<li>${check}</li>`).join('')}</ul>

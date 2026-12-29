@@ -106,11 +106,11 @@ export function pageHead({ title, description, url, root, active, graph, article
     <nav class="wrap site-nav" aria-label="Main">
       <a class="wordmark" href="${root}" aria-label="${brand} by ${name}, home"><img src="${root}images/logo-96.png" alt="" width="26" height="26"> <span><em>Hey!</em> JSON<span class="brand-dot">.</span></span></a>
       <ul class="desktop-links">${links}</ul>
+      <a class="button button-small header-cta" href="${root}contact/#book" data-event="booking_cta_click">Book a call <span aria-hidden="true">↗</span></a>
       <details class="mobile-menu">
-        <summary>Menu</summary>
+        <summary aria-label="Menu"><span class="menu-icon" aria-hidden="true"></span></summary>
         <ul>${links}</ul>
       </details>
-      <a class="button button-small header-cta" href="${root}contact/#book" data-event="booking_cta_click">Book a call <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 `;

@@ -152,9 +152,47 @@ function playServiceIcons(cards) {
   });
 }
 
+// On phones the problem picker is a list: a second tap closes an answer, and
+// opening one keeps the tapped row in place when the answer above it closes.
+function addProblemPicker(picker) {
+  const phone = matchMedia('(max-width: 740px)');
+  const choices = [...picker.querySelectorAll('[name="problem"]')];
+  let open = choices.find(choice => choice.checked);
+  let rowTop;
+
+  function rememberRow(event) {
+    if (event.target.name === 'problem') rowTop = event.target.getBoundingClientRect().top;
+  }
+  function showFirst() {
+    if (!phone.matches && !choices.some(choice => choice.checked)) {
+      open = choices[0];
+      open.checked = true;
+    }
+  }
+
+  picker.addEventListener('pointerdown', rememberRow);
+  picker.addEventListener('click', ({ target }) => {
+    if (target.name !== 'problem') return;
+    if (phone.matches && target === open) {
+      target.checked = false;
+      open = undefined;
+    } else {
+      open = target;
+    }
+    if (phone.matches && rowTop !== undefined) {
+      scrollBy({ top: target.getBoundingClientRect().top - rowTop, behavior: 'instant' });
+    }
+    rowTop = undefined;
+  });
+  phone.addEventListener('change', showFirst);
+  showFirst();
+}
+
 const animatedHero = document.querySelector('.hero-body');
 if (animatedHero) addHeroMotion(animatedHero);
 revealHomeSections();
 playServiceIcons(document.querySelectorAll('.home-services .link-list a'));
+const problemPicker = document.querySelector('.picker');
+if (problemPicker) addProblemPicker(problemPicker);
 const projectPreview = document.querySelector('.work-preview');
 if (projectPreview) addWorkPreviews(projectPreview);

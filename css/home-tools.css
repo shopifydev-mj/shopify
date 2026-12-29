@@ -13,8 +13,6 @@
 .partner-quotes a { display: inline-block; padding-block: 8px; }
 
 /* Problem picker */
-.picker fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
-.picker legend { padding: 0; }
 .picker-options { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
 .picker-options label { position: relative; cursor: pointer; }
 .picker-options input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
@@ -24,12 +22,12 @@
 .picker-options input:focus-visible + span { outline: 2px solid var(--green-hover); outline-offset: 3px; }
 .picker-answers { display: grid; margin-top: 30px; padding-top: 30px; border-top: 1px solid var(--line); }
 /* Every answer shares one grid cell, so the page doesn't jump between choices. */
-.picker-answer { grid-area: 1 / 1; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 28px clamp(28px, 6vw, 88px); align-items: center; visibility: hidden; }
+.picker-answer { grid-area: 1 / 1; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 28px clamp(28px, 6vw, 88px); align-items: center; visibility: var(--answer-visibility, hidden); }
 .picker:has([value="speed"]:checked) [data-answer="speed"],
 .picker:has([value="sales"]:checked) [data-answer="sales"],
 .picker:has([value="move"]:checked) [data-answer="move"],
 .picker:has([value="options"]:checked) [data-answer="options"],
-.picker:has([value="care"]:checked) [data-answer="care"] { visibility: visible; }
+.picker:has([value="care"]:checked) [data-answer="care"] { --answer-visibility: visible; --answer-display: grid; }
 .picker-answer h3 { max-width: 30ch; font-size: clamp(1.35rem, 2.3vw, 1.85rem); line-height: 1.25; }
 .picker-answer ul { margin: 18px 0 0; padding-left: 1.15em; color: var(--muted); }
 .picker-answer li + li { margin-top: 6px; }
@@ -39,6 +37,11 @@
 .picker-study strong { display: block; color: var(--green); }
 .picker-study:hover strong { text-decoration: underline; }
 
+@media (min-width: 741px) {
+  /* Nothing is chosen in the page itself, so phones start closed. Wider screens show the first answer. */
+  .picker:not(:has(:checked)) [data-answer="speed"] { --answer-visibility: visible; }
+  .picker:not(:has(:checked)) label:first-child span { border-color: var(--green); background: var(--green); color: #111608; }
+}
 @media (max-width: 900px) {
   .partner-layout, .picker-answer { grid-template-columns: minmax(0, 1fr); }
   .picker-study { grid-template-columns: 116px minmax(0, 1fr); align-items: center; }
@@ -46,8 +49,26 @@
 @media (max-width: 740px) {
   .partner-quotes { grid-template-columns: 1fr; gap: 18px; }
   .partner-quotes li { padding: 0 0 0 16px; }
-  .picker-options { display: grid; }
+  /* Phones: one list, with each answer opening under its problem. */
+  #problem { padding-block: 40px; }
+  .picker { display: flex; flex-direction: column; }
+  .picker-group, .picker-options, .picker-answers { display: contents; }
+  .picker h2 { margin-bottom: 18px; }
+  .picker-options label, .picker-answer { order: var(--i); }
+  .picker-options label { border-top: 1px solid var(--line); }
+  .picker::after { content: ""; order: 9; border-top: 1px solid var(--line); }
+  .picker-options span, .picker-options input:checked + span { justify-content: space-between; min-height: 50px; padding: 8px 0; border: 0; border-radius: 0; background: none; color: var(--ink); font-size: 1rem; }
+  .picker-options input:checked + span { color: var(--green); }
+  .picker-options span::after { content: "+"; content: "+" / ""; color: var(--green); font-size: 1.4rem; font-weight: 400; line-height: 1; }
+  .picker-options input:checked + span::after { content: "–"; content: "–" / ""; }
+  .picker-answer { display: var(--answer-display, none); gap: 18px; padding: 2px 0 22px; visibility: visible; }
+  .picker-answer h3 { font-size: 1.2rem; }
+  .picker-answer ul { margin-top: 10px; font-size: .93rem; }
+  .picker-answer li + li { margin-top: 2px; }
+  .picker-answer .actions { margin-top: 14px; }
+  .picker-study { grid-template-columns: 84px minmax(0, 1fr); font-size: .88rem; line-height: 1.4; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .picker-options span { transition: background-color 160ms ease, border-color 160ms ease; }
+  @media (max-width: 740px) { .picker-answer { animation: section-arrive 260ms var(--motion-ease); } }
 }
