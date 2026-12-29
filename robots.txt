@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shopifydev-mj.github.io/shopify/sitemap.xml
+Sitemap: https://heyjson.dev/sitemap.xml
