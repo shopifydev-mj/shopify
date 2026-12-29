@@ -6,6 +6,7 @@ import sharp from 'sharp';
 import { homepage, hire, linkList, projects, emailLink, profileLinks } from './homepage.mjs';
 import { reviewCarousel } from './review-carousel.mjs';
 import { cvContent, cvPage } from './cv-page.mjs';
+import { themeEditor } from './theme-editor.mjs';
 import { backdrop, portraitSource } from './optimize-portrait.mjs';
 import {
   ROOT, SITE, FORM_URL, brand, name, email, whatsapp, booking, updated,
@@ -91,6 +92,7 @@ function render(page, content, graph, { parent, article = false, extraHead = '',
       '<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>',
       '<link rel="preload" href="fonts/playfair-display-bold-italic-latin.woff2" as="font" type="font/woff2" crossorigin>',
       '<link rel="stylesheet" href="css/home.css">',
+      '<link rel="stylesheet" href="css/home-tools.css">',
       '<script src="js/home-motion.js" defer></script>'
     ].join('\n  ') : extraHead
   }) + content + pageFoot(root, { chat }));
@@ -126,16 +128,17 @@ function writeArticle(page, parent, graph) {
   </main>`, graph, { parent, article: parent === insightIndex });
 }
 
-function writeIndex(page, children) {
+function writeIndex(page, children, { beside, extraHead } = {}) {
+  const list = linkList(children.map(child => ({ ...summary(child), url: '../' + child.path })));
   render(page, `<main id="main">${heading(page, '../')}
-    <div class="wrap reading">${linkList(children.map(child => ({ ...summary(child), url: '../' + child.path })))}</div>
+    ${beside ? `<div class="wrap services-layout"><div>${list}</div>${beside}</div>` : `<div class="wrap reading">${list}</div>`}
     ${hire('../')}
   </main>`, [{
     '@type': 'CollectionPage', '@id': fullUrl(page) + '#page',
     mainEntity: { '@type': 'ItemList', itemListElement: children.map((child, index) => ({
       '@type': 'ListItem', position: index + 1, name: child.title, url: fullUrl(child)
     })) }
-  }]);
+  }], { extraHead });
 }
 
 render(home, homepage(articles, services), [
@@ -162,7 +165,14 @@ write('404.html', pageHead({
   </div>
 </main>` + pageFoot(sitePath));
 
-writeIndex(serviceIndex, services);
+writeIndex(serviceIndex, services, {
+  beside: `<section class="services-try" id="try" aria-labelledby="try-heading">
+      <h2 id="try-heading">Go on, <em>edit it.</em></h2>
+      <p>Drag a section, change the headline, switch on a bundle. This is how easily your team will edit the store I build.</p>
+      ${themeEditor()}
+    </section>`,
+  extraHead: '<link rel="stylesheet" href="../css/theme-editor.css">\n  <script src="../js/theme-editor.js" defer></script>'
+});
 writeIndex(insightIndex, articles);
 
 for (const page of services) {

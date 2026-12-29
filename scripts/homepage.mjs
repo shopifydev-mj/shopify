@@ -1,7 +1,8 @@
 import { readFileSync } from 'node:fs';
 import { app, email, esc, linkedIn, partner, whatsapp } from './site-layout.mjs';
+import { partnerSection, problemPicker } from './home-tools.mjs';
 import { serviceIcons } from './service-icons.mjs';
-import { reviewAverage, reviewCarousel, reviewCount } from './review-carousel.mjs';
+import { reviewCarousel } from './review-carousel.mjs';
 
 export const hire = (root, topic) => `<section class="hire-band" id="contact">
   <div class="wrap section">
@@ -88,14 +89,11 @@ export function homepage(articles, services) {
       ${featuredBy(true)}
       <a class="hero-scroll-cue" href="#projects" aria-label="Scroll to selected work"><span aria-hidden="true"></span></a>
     </div>
-    <div class="hero-proof">
-      <div class="wrap proof-inner">
-        <a href="${partner}" data-event="partner_profile_click" class="partner-name"><img src="images/logos/shopify-bag-white.png" alt="" width="24" height="27">Shopify Select Partner</a>
-        <a href="#reviews"><span class="proof-rating" aria-hidden="true">★</span> ${reviewAverage} from ${reviewCount} Shopify Partner reviews</a>
-        <span>300+ Shopify stores supported</span>
-      </div>
-    </div>
   </section>
+
+  ${partnerSection()}
+
+  ${problemPicker()}
 
   <section class="wrap section work-section" id="projects">
     <div class="section-head" data-reveal>

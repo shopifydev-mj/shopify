@@ -26,6 +26,7 @@
   <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/playfair-display-bold-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/home-tools.css">
   <script src="js/home-motion.js" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://shopifydev-mj.github.io/shopify/#website","url":"https://shopifydev-mj.github.io/shopify/","name":"Hey! JSON","alternateName":"HeyJSON","inLanguage":"en","publisher":{"@id":"https://shopifydev-mj.github.io/shopify/#person"}},{"@type":"ProfilePage","@id":"https://shopifydev-mj.github.io/shopify/#page","url":"https://shopifydev-mj.github.io/shopify/","name":"Shopify Developer Philippines | Hey! JSON","mainEntity":{"@id":"https://shopifydev-mj.github.io/shopify/#person"},"isPartOf":{"@id":"https://shopifydev-mj.github.io/shopify/#website"}},{"@type":"Person","@id":"https://shopifydev-mj.github.io/shopify/#person","name":"Mark Jason Nastor","alternateName":"Mark Jason","jobTitle":"Senior Shopify Developer","url":"https://shopifydev-mj.github.io/shopify/about/","image":"https://shopifydev-mj.github.io/shopify/images/jason-portrait.jpg","address":{"@type":"PostalAddress","addressLocality":"Dagupan City","addressCountry":"PH"},"sameAs":["https://www.shopify.com/partners/directory/partner/mark54","https://www.linkedin.com/in/markjasonnastor-shopify"],"knowsAbout":["Shopify theme development","Shopify Plus","Core Web Vitals","Ecommerce conversion optimization","Store migrations"]}]}</script>
   <script src="./js/portfolio.js" defer></script>
@@ -70,14 +71,95 @@
   </div>
       <a class="hero-scroll-cue" href="#projects" aria-label="Scroll to selected work"><span aria-hidden="true"></span></a>
     </div>
-    <div class="hero-proof">
-      <div class="wrap proof-inner">
-        <a href="https://www.shopify.com/partners/directory/partner/mark54" data-event="partner_profile_click" class="partner-name"><img src="images/logos/shopify-bag-white.png" alt="" width="24" height="27">Shopify Select Partner</a>
-        <a href="#reviews"><span class="proof-rating" aria-hidden="true">★</span> 5.0 from 34 Shopify Partner reviews</a>
-        <span>300+ Shopify stores supported</span>
+  </section>
+
+  <section class="partner-band" aria-labelledby="partner-heading">
+  <div class="wrap partner-layout">
+    <div class="partner-status">
+      <h2 id="partner-heading"><img src="images/logos/shopify-bag-white.png" alt="" width="36" height="41">Shopify Select Partner</h2>
+      <p class="partner-score"><span class="partner-stars" aria-hidden="true">★★★★★</span> <strong>5.0</strong> from 34 Shopify Partner reviews</p>
+      <p>Partner since 2021. 300+ Shopify stores supported.</p>
+      <a class="text-link" href="reviews/">Read the reviews <span aria-hidden="true">↗</span></a>
+    </div>
+    <ul class="partner-quotes">
+      <li><blockquote><p>“Working with Mark has been one of the best decisions I’ve made as a new business owner.”</p></blockquote><p><a href="images/reviews/partners/review-27.webp" target="_blank" rel="noopener" aria-label="Kia and George Pet Kitchen: open the original review in a new tab">Kia and George Pet Kitchen <span aria-hidden="true">↗</span></a></p></li>
+      <li><blockquote><p>“Mark has been with us for years now and I could not recommend him enough!”</p></blockquote><p><a href="images/reviews/partners/review-08.webp" target="_blank" rel="noopener" aria-label="Stojo Products Inc.: open the original review in a new tab">Stojo Products Inc. <span aria-hidden="true">↗</span></a></p></li>
+      <li><blockquote><p>“He made it work: truly an awesome job.”</p></blockquote><p><a href="images/reviews/partners/review-33.webp" target="_blank" rel="noopener" aria-label="Gordon Thread Painting: open the original review in a new tab">Gordon Thread Painting <span aria-hidden="true">↗</span></a></p></li>
+    </ul>
+  </div>
+</section>
+
+  <section class="wrap section" id="problem" aria-labelledby="problem-heading">
+  <form class="picker" autocomplete="off">
+    <fieldset>
+      <legend><h2 id="problem-heading">What’s slowing your store <em>down?</em></h2></legend>
+      <div class="picker-options">
+        <label><input type="radio" name="problem" value="speed" checked><span>My pages load slowly</span></label>
+        <label><input type="radio" name="problem" value="sales"><span>People visit but don’t buy</span></label>
+        <label><input type="radio" name="problem" value="move"><span>I’m moving to Shopify</span></label>
+        <label><input type="radio" name="problem" value="options"><span>My products are hard to configure</span></label>
+        <label><input type="radio" name="problem" value="care"><span>Nobody looks after my store</span></label>
+      </div>
+    </fieldset>
+    <div class="picker-answers">
+      <div class="picker-answer" data-answer="speed">
+        <div>
+          <h3>I’d open the pages your customers use most, on a phone, and find what holds them up.</h3>
+          <ul><li>Images, fonts and scripts that delay the main content</li><li>Apps and tracking that load where nobody uses them</li><li>How fast the cart, filters and variant buttons respond</li></ul>
+          <div class="actions"><a class="button" href="contact/#book" data-event="booking_cta_click" data-content-id="shopify-speed-optimization">Book a free call <span aria-hidden="true">↗</span></a><a class="text-link" href="services/shopify-speed-optimization/">How I do this <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <a class="picker-study" href="case-studies/roam-socks/" data-event="case_study_click" data-content-id="roam-socks">
+          <img src="images/case-studies/roam-socks-800.webp" width="800" height="500" alt="" loading="lazy" decoding="async">
+          <span><strong>ROAM Socks <span aria-hidden="true">↗</span></strong>A store I redesigned and still look after, speed included.</span>
+        </a>
+      </div>
+      <div class="picker-answer" data-answer="sales">
+        <div>
+          <h3>I’d walk the path from product page to checkout the way a new customer would.</h3>
+          <ul><li>Whether the offer, price and delivery are clear</li><li>Bundles and subscriptions that confuse more than they sell</li><li>Where shoppers drop off, if you have the data</li></ul>
+          <div class="actions"><a class="button" href="contact/#book" data-event="booking_cta_click" data-content-id="shopify-cro">Book a free call <span aria-hidden="true">↗</span></a><a class="text-link" href="services/shopify-cro/">How I do this <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <a class="picker-study" href="case-studies/la-petite-creme/" data-event="case_study_click" data-content-id="la-petite-creme">
+          <img src="images/case-studies/la-petite-creme-800.webp" width="800" height="500" alt="" loading="lazy" decoding="async">
+          <span><strong>La Petite Crème <span aria-hidden="true">↗</span></strong>A menu by need, and an easy first order from $8.99.</span>
+        </a>
+      </div>
+      <div class="picker-answer" data-answer="move">
+        <div>
+          <h3>I’d sort out your catalog and old links before anyone touches the design.</h3>
+          <ul><li>Products, collections and apps worth bringing over</li><li>Which old addresses need to lead somewhere new</li><li>Payment, shipping and checkout tests before launch</li></ul>
+          <div class="actions"><a class="button" href="contact/#book" data-event="booking_cta_click" data-content-id="shopify-migrations">Book a free call <span aria-hidden="true">↗</span></a><a class="text-link" href="services/shopify-migrations/">How I do this <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <a class="picker-study" href="case-studies/fiesta-furnishings/" data-event="case_study_click" data-content-id="fiesta-furnishings">
+          <img src="images/case-studies/fiesta-furnishings-800.webp" width="800" height="500" alt="" loading="lazy" decoding="async">
+          <span><strong>Fiesta Furnishings <span aria-hidden="true">↗</span></strong>2,216 products moved from WooCommerce to Shopify.</span>
+        </a>
+      </div>
+      <div class="picker-answer" data-answer="options">
+        <div>
+          <h3>I’d map your options first, then tell you if an app is enough or you need custom code.</h3>
+          <ul><li>How many combinations you really have</li><li>Which options don’t work together</li><li>What can’t be priced until you quote it</li></ul>
+          <div class="actions"><a class="button" href="contact/#book" data-event="booking_cta_click" data-content-id="shopify-development">Book a free call <span aria-hidden="true">↗</span></a><a class="text-link" href="services/shopify-development/">How I do this <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <a class="picker-study" href="case-studies/gordon-thread-painting/" data-event="case_study_click" data-content-id="gordon-thread-painting">
+          <img src="images/case-studies/gordon-thread-painting-800.webp" width="800" height="500" alt="" loading="lazy" decoding="async">
+          <span><strong>Gordon Thread Painting <span aria-hidden="true">↗</span></strong>A product customizer with a live preview.</span>
+        </a>
+      </div>
+      <div class="picker-answer" data-answer="care">
+        <div>
+          <h3>I’d fix what’s broken, then work through a list you and I keep in order.</h3>
+          <ul><li>Theme and app updates that are overdue</li><li>Pages your team can’t edit on their own</li><li>What needs testing before your next sale</li></ul>
+          <div class="actions"><a class="button" href="contact/#book" data-event="booking_cta_click" data-content-id="shopify-support">Book a free call <span aria-hidden="true">↗</span></a><a class="text-link" href="services/shopify-support/">How I do this <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <a class="picker-study" href="case-studies/homestead-supplier/" data-event="case_study_click" data-content-id="homestead-supplier">
+          <img src="images/case-studies/homestead-supplier-800.webp" width="800" height="500" alt="" loading="lazy" decoding="async">
+          <span><strong>Homestead Supplier <span aria-hidden="true">↗</span></strong>Five years of development on a store with 1,057 products.</span>
+        </a>
       </div>
     </div>
-  </section>
+  </form>
+</section>
 
   <section class="wrap section work-section" id="projects">
     <div class="section-head" data-reveal>
