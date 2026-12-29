@@ -246,7 +246,7 @@
 
 @keyframes word-rise { from { transform: translateY(104%); } to { transform: none; } }
 @keyframes hey-arrive { from { opacity: 0; transform: translate(.15em, .22em) rotate(8deg) scale(.8); } }
-@keyframes hey-wave { 50% { transform: translateY(-.09em) rotate(-3deg); } }
+@keyframes hey-wave { 50% { translate: 0 -.09em; rotate: 9deg; } }
 @keyframes section-arrive { from { opacity: .76; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 @keyframes cue-drift { 50% { transform: translateY(6px); } }
 @keyframes ambient-glow { 50% { opacity: .74; transform: scale(1.06); } }

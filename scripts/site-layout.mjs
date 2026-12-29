@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 export const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -42,6 +43,21 @@ export const person = {
   knowsAbout: ['Shopify theme development', 'Shopify Plus', 'Core Web Vitals', 'Ecommerce conversion optimization', 'Store migrations']
 };
 
+// Puts the stylesheets inside the page, so the first paint needs no second round trip.
+// Only for pages at the site root: ../ addresses in the CSS become root-relative.
+export const inlineStyles = (...files) => `<style>${files.map(file => readFileSync(new URL('../css/' + file, import.meta.url), 'utf8')).join('')
+  .replace(/\/\*[\s\S]*?\*\//g, '')
+  .replace(/\s+/g, ' ')
+  .replace(/ ?([{};]) ?/g, '$1')
+  .replaceAll(';}', '}')
+  .replaceAll('url(../', 'url(')}</style>`;
+
+// Fetches a page when the visitor points at its link, so the click feels instant.
+const prefetchRules = json({ prefetch: [{
+  where: { and: [{ href_matches: '/*' }, { not: { selector_matches: 'a[href$=".pdf"], a[href$=".xml"], a[href*="images/"]' } }] },
+  eagerness: 'moderate'
+}] });
+
 const navigation = [
   ['case-studies/', 'Work', 'work'],
   ['services/', 'Services', 'services'],
@@ -50,7 +66,7 @@ const navigation = [
   ['contact/', 'Contact', 'contact']
 ];
 
-export function pageHead({ title, description, url, root, active, graph, article, noindex, canonical = url, image, imageAlt, extraHead = '' }) {
+export function pageHead({ title, description, url, root, active, graph, article, noindex, canonical = url, image, imageAlt, styles, extraHead = '' }) {
   const preview = image || 'images/portfolio-preview.jpg';
   const previewAlt = imageAlt || 'Hey! JSON. Mark Jason Nastor, Shopify developer in the Philippines.';
   const links = navigation.map(([path, label, section]) =>
@@ -76,18 +92,19 @@ export function pageHead({ title, description, url, root, active, graph, article
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="${esc(previewAlt)}">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="${root}images/jason_logo.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="${root}images/logo-96.png">
   <link rel="apple-touch-icon" href="${root}images/jason_logo.png">
   <link rel="alternate" type="application/rss+xml" title="Shopify Insights by Mark Jason Nastor" href="${root}insights/feed.xml">
-  <link rel="stylesheet" href="${root}css/portfolio.css">
+  ${styles || `<link rel="stylesheet" href="${root}css/portfolio.css">`}
   ${extraHead ? extraHead + '\n  ' : ''}<script type="application/ld+json">${json({ '@context': 'https://schema.org', '@graph': graph })}</script>
   <script src="${root}js/portfolio.js" defer${analyticsId && !noindex ? ` data-analytics-id="${analyticsId}"` : ''}></script>
+  <script type="speculationrules">${prefetchRules}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <nav class="wrap site-nav" aria-label="Main">
-      <a class="wordmark" href="${root}" aria-label="${brand} by ${name}, home"><img src="${root}images/jason_logo.png" alt="" width="26" height="26"> <span><em>Hey!</em> JSON<span class="brand-dot">.</span></span></a>
+      <a class="wordmark" href="${root}" aria-label="${brand} by ${name}, home"><img src="${root}images/logo-96.png" alt="" width="26" height="26"> <span><em>Hey!</em> JSON<span class="brand-dot">.</span></span></a>
       <ul class="desktop-links">${links}</ul>
       <details class="mobile-menu">
         <summary>Menu</summary>

@@ -4,10 +4,7 @@
   "description": "Mark Jason Nastor — Senior Shopify Developer portfolio",
   "private": true,
   "scripts": {
-    "build:css": "npx -y tailwindcss@3 -c tailwind.config.js -i css/tailwind.input.css -o css/tailwind.css --minify",
-    "watch:css": "npx -y tailwindcss@3 -c tailwind.config.js -i css/tailwind.input.css -o css/tailwind.css --watch",
     "build:portrait": "node scripts/optimize-portrait.mjs",
-    "build:images": "node scripts/optimize-images.mjs",
     "build": "npm run build:case-studies",
     "build:case-studies": "node scripts/build-case-studies.mjs && npm run build:site",
     "build:site": "node scripts/build-site.mjs",
@@ -16,7 +13,6 @@
   "devDependencies": {
     "marked": "^15.0.12",
     "sharp": "^0.33.0",
-    "tailwindcss": "^3.4.0",
     "yaml": "^2.9.1"
   }
 }

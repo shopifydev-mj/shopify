@@ -10,7 +10,7 @@ import { themeEditor } from './theme-editor.mjs';
 import { backdrop, portraitSource } from './optimize-portrait.mjs';
 import {
   ROOT, SITE, FORM_URL, brand, name, email, whatsapp, booking, updated,
-  person, esc, dateLabel, pageHead, pageFoot, breadcrumbSchema
+  person, esc, dateLabel, pageHead, pageFoot, inlineStyles, breadcrumbSchema
 } from './site-layout.mjs';
 
 function entries(directory, prefix = '') {
@@ -88,11 +88,10 @@ function render(page, content, graph, { parent, article = false, extraHead = '',
   write(page.path + 'index.html', pageHead({
     title: page.meta_title || page.title, description: page.description, url, root, active: parent?.active || page.active,
     graph: [...navigation, ...graph], article, image: page.image, imageAlt: page.image_alt,
+    styles: page === home ? inlineStyles('portfolio.css', 'home.css', 'home-tools.css') : undefined,
     extraHead: page === home ? [
       '<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>',
       '<link rel="preload" href="fonts/playfair-display-bold-italic-latin.woff2" as="font" type="font/woff2" crossorigin>',
-      '<link rel="stylesheet" href="css/home.css">',
-      '<link rel="stylesheet" href="css/home-tools.css">',
       '<script src="js/home-motion.js" defer></script>'
     ].join('\n  ') : extraHead
   }) + content + pageFoot(root, { chat }));

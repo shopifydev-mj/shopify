@@ -1,11 +1,5 @@
 exclude:
   - node_modules/
-  - index-old.html
-  - index-old-11.html
-  - single.html
   - scripts/
-  - scss/
   - README.md
-  - prepros-6.config
   - package.json
-  - tailwind.config.js

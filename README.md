@@ -5,7 +5,7 @@ Run `npm run preview` and open [the local preview](http://127.0.0.1:4173/). The 
 ## Editing the site
 
 - Edit homepage copy and featured work in `scripts/homepage.mjs`.
-- Edit the visual design in `css/home.css`, `css/portfolio.css` and `css/case-study.css`. The additional work examples on the homepage come from `_content/home-more-work.html`.
+- Edit the visual design in `css/home.css`, `css/portfolio.css` and `css/case-study.css`. The build copies the homepage styles into `index.html` so it paints faster, so run `npm run build:site` after changing `home.css`, `home-tools.css` or `portfolio.css`. The additional work examples on the homepage come from `_content/home-more-work.html`.
 - Edit services, profiles, guides and case studies in the corresponding folders under `_content/`.
 - Use `npm run build:site` for homepage, guide and service edits. Use `npm run build` for a complete rebuild of the portfolio pages and case-study images. Commit the generated static output with its source changes.
 - To add an Insights article, copy an existing Markdown file, give it a unique slug, include a publication date and link to the most relevant service and case study. The build adds it to the listing, RSS feed and sitemap. Use `status: draft` for articles still being written. If withdrawing an article that already generated a page, remove its old output directory before publication.

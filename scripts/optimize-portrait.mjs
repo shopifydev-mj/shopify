@@ -14,13 +14,21 @@ export const backdrop = (width, height) => Buffer.from(`<svg xmlns="http://www.w
 
 async function photo(file, { width, height, scaledWidth, left, top }) {
   const person = await sharp(portraitSource).resize({ width: scaledWidth }).extract({ left, top, width, height }).toBuffer();
-  await sharp(backdrop(width, height)).composite([{ input: person }])
-    .jpeg({ quality: 86, mozjpeg: true }).toFile(join(ROOT, 'images', file));
+  const full = await sharp(backdrop(width, height)).composite([{ input: person }]).png().toBuffer();
+  await sharp(full).jpeg({ quality: 86, mozjpeg: true }).toFile(join(ROOT, 'images', file));
   console.log(`Built images/${file} (${width}x${height})`);
+  return full;
 }
 
 if (process.argv[1]?.endsWith('optimize-portrait.mjs')) {
   // The homepage "O" and the phone CV crop both rely on where the face sits in this frame.
-  await photo('jason-portrait.jpg', { width: 640, height: 800, scaledWidth: 690, left: 23, top: 0 });
+  const portrait = await photo('jason-portrait.jpg', { width: 640, height: 800, scaledWidth: 690, left: 23, top: 0 });
+  // Homepage copies: the small face inside the "O", and the About photo.
+  await sharp(portrait).webp({ quality: 80 }).toFile(join(ROOT, 'images/jason-portrait.webp'));
+  for (const width of [160, 320]) {
+    await sharp(portrait).resize({ width }).webp({ quality: 80 }).toFile(join(ROOT, `images/hero-portrait-${width}.webp`));
+  }
+  // Header logo and browser tab icon share one file.
+  await sharp(join(ROOT, 'images/jason_logo.png')).resize(96, 96).png({ palette: true, quality: 90, compressionLevel: 9 }).toFile(join(ROOT, 'images/logo-96.png'));
   await photo('jason-avatar.jpg', { width: 192, height: 192, scaledWidth: 460, left: 143, top: 38 });
 }

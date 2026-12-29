@@ -79,7 +79,7 @@ export function homepage(articles, services) {
   <section class="home-hero" id="top" aria-labelledby="hero-title">
     <div class="wrap hero-body">
       <div class="hero-pointer-glow" aria-hidden="true"></div>
-      <p class="hero-mark"><span class="hero-hey">Hey!</span> <span class="hero-word-window"><span class="hero-word">JS<span class="hero-letter-o">O<span class="hero-portrait"><img src="images/jason-portrait.jpg" width="640" height="800" alt=""></span></span>N<span class="brand-dot">.</span></span></span></p>
+      <p class="hero-mark"><span class="hero-hey">Hey!</span> <span class="hero-word-window"><span class="hero-word">JS<span class="hero-letter-o">O<span class="hero-portrait"><img src="images/hero-portrait-320.webp" srcset="images/hero-portrait-160.webp 160w, images/hero-portrait-320.webp 320w" sizes="(max-width: 560px) 48px, 145px" width="320" height="400" alt=""></span></span>N<span class="brand-dot">.</span></span></span></p>
       <h1 id="hero-title">Shopify and <em>everything around it.</em></h1>
       <p class="home-intro">I’m Mark, a senior Shopify developer. I also do the design, SEO and AI work around your store, and I manage the project from first call to launch.</p>
       <div class="actions hero-actions">
@@ -132,7 +132,7 @@ export function homepage(articles, services) {
   <section class="tinted" id="about">
     <div class="wrap section about-home">
       <figure class="about-photo" data-reveal>
-        <img src="images/jason-portrait.jpg" width="640" height="800" alt="Mark Jason Nastor" loading="lazy" decoding="async">
+        <img src="images/jason-portrait.webp" width="640" height="800" alt="Mark Jason Nastor" loading="lazy" decoding="async">
         <figcaption class="caption">Dagupan City, Philippines · Working worldwide</figcaption>
       </figure>
       <div data-reveal>
